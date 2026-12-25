@@ -1,0 +1,98 @@
+[
+  {
+    "candidate_id": "SYN_CAND_001",
+    "job_id": "SYN_JOB_001",
+    "expected_relevant": 1,
+    "scenario": "no_formal_education_daily_wage",
+    "is_synthetic": true,
+    "data_origin": "synthetic_gramjob_rural_v1"
+  },
+  {
+    "candidate_id": "SYN_CAND_002",
+    "job_id": "SYN_JOB_002",
+    "expected_relevant": 1,
+    "scenario": "farmer_agriculture",
+    "is_synthetic": true,
+    "data_origin": "synthetic_gramjob_rural_v1"
+  },
+  {
+    "candidate_id": "SYN_CAND_003",
+    "job_id": "SYN_JOB_003",
+    "expected_relevant": 1,
+    "scenario": "cook_hotel",
+    "is_synthetic": true,
+    "data_origin": "synthetic_gramjob_rural_v1"
+  },
+  {
+    "candidate_id": "SYN_CAND_004",
+    "job_id": "SYN_JOB_004",
+    "expected_relevant": 1,
+    "scenario": "driver_delivery",
+    "is_synthetic": true,
+    "data_origin": "synthetic_gramjob_rural_v1"
+  },
+  {
+    "candidate_id": "SYN_CAND_005",
+    "job_id": "SYN_JOB_005",
+    "expected_relevant": 1,
+    "scenario": "graduate_it_job",
+    "is_synthetic": true,
+    "data_origin": "synthetic_gramjob_rural_v1"
+  },
+  {
+    "candidate_id": "SYN_CAND_006",
+    "job_id": "SYN_JOB_006",
+    "expected_relevant": 1,
+    "scenario": "tailor_tailoring",
+    "is_synthetic": true,
+    "data_origin": "synthetic_gramjob_rural_v1"
+  },
+  {
+    "candidate_id": "SYN_CAND_007",
+    "job_id": "SYN_JOB_007",
+    "expected_relevant": 1,
+    "scenario": "part_time_retail",
+    "is_synthetic": true,
+    "data_origin": "synthetic_gramjob_rural_v1"
+  },
+  {
+    "candidate_id": "SYN_CAND_008",
+    "job_id": "SYN_JOB_008",
+    "expected_relevant": 1,
+    "scenario": "cross_state_relocation",
+    "is_synthetic": true,
+    "data_origin": "synthetic_gramjob_rural_v1"
+  },
+  {
+    "candidate_id": "SYN_CAND_009",
+    "job_id": "SYN_JOB_006",
+    "expected_relevant": 1,
+    "scenario": "tamil_skill_english_job",
+    "is_synthetic": true,
+    "data_origin": "synthetic_gramjob_rural_v1"
+  },
+  {
+    "candidate_id": "SYN_CAND_010",
+    "job_id": "SYN_JOB_009",
+    "expected_relevant": 1,
+    "scenario": "missing_profile_fields",
+    "is_synthetic": true,
+    "data_origin": "synthetic_gramjob_rural_v1"
+  },
+  {
+    "candidate_id": "SYN_CAND_001",
+    "job_id": "SYN_JOB_005",
+    "expected_relevant": 0,
+    "scenario": "negative_mason_vs_it",
+    "is_synthetic": true,
+    "data_origin": "synthetic_gramjob_rural_v1"
+  },
+  {
+    "candidate_id": "SYN_CAND_002",
+    "job_id": "SYN_JOB_005",
+    "expected_relevant": 0,
+    "scenario": "negative_farmer_vs_it",
+    "is_synthetic": true,
+    "data_origin": "synthetic_gramjob_rural_v1"
+  }
+]
