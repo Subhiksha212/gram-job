@@ -1,0 +1,377 @@
+{
+  "model_verification": {
+    "model_card": {
+      "model_id": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+      "license": "Apache-2.0",
+      "commercial_use_allowed": true,
+      "approx_parameters": "118M",
+      "embedding_dim": 384,
+      "languages": "50+ including Hindi, Tamil, Telugu, Kannada, Malayalam, Bengali, Marathi, Gujarati, English",
+      "paid_api_required": false
+    },
+    "disk_info": {
+      "exists": true,
+      "path": "C:\\Users\\HP\\Downloads\\gramjob\\gramjob-ai\\models\\paraphrase-multilingual-MiniLM-L12-v2",
+      "file_count": 12,
+      "total_size_mb": 476.42,
+      "safetensors_present": true,
+      "safetensors_size_mb": 448.84,
+      "readme_license": "apache-2.0"
+    },
+    "cpu_load_time_seconds": 18.62,
+    "process_rss_before_mb": null,
+    "process_rss_after_mb": null,
+    "estimated_model_ram_delta_mb": null
+  },
+  "latency_1_query_vs_20_jobs_ms": {
+    "tfidf_ms": 1.97,
+    "minilm_cpu_ms": 87.93
+  },
+  "raw_cross_lingual_9_languages": {
+    "total_languages": 9,
+    "tfidf_accuracy": 0.1111,
+    "minilm_accuracy": 1.0,
+    "per_language": [
+      {
+        "language": "Tamil",
+        "tfidf_pos": 0.0,
+        "tfidf_neg": 0.0,
+        "tfidf_correct": false,
+        "minilm_pos": 0.5227,
+        "minilm_neg": 0.0164,
+        "minilm_margin": 0.5063,
+        "minilm_correct": true
+      },
+      {
+        "language": "Hindi",
+        "tfidf_pos": 0.0,
+        "tfidf_neg": 0.0,
+        "tfidf_correct": false,
+        "minilm_pos": 0.8247,
+        "minilm_neg": 0.1942,
+        "minilm_margin": 0.6305,
+        "minilm_correct": true
+      },
+      {
+        "language": "Telugu",
+        "tfidf_pos": 0.0,
+        "tfidf_neg": 0.0,
+        "tfidf_correct": false,
+        "minilm_pos": 0.4153,
+        "minilm_neg": 0.0779,
+        "minilm_margin": 0.3374,
+        "minilm_correct": true
+      },
+      {
+        "language": "Kannada",
+        "tfidf_pos": 0.0,
+        "tfidf_neg": 0.0,
+        "tfidf_correct": false,
+        "minilm_pos": 0.434,
+        "minilm_neg": 0.2915,
+        "minilm_margin": 0.1424,
+        "minilm_correct": true
+      },
+      {
+        "language": "Malayalam",
+        "tfidf_pos": 0.0,
+        "tfidf_neg": 0.0,
+        "tfidf_correct": false,
+        "minilm_pos": 0.1431,
+        "minilm_neg": 0.1159,
+        "minilm_margin": 0.0272,
+        "minilm_correct": true
+      },
+      {
+        "language": "Bengali",
+        "tfidf_pos": 0.0,
+        "tfidf_neg": 0.0,
+        "tfidf_correct": false,
+        "minilm_pos": 0.3727,
+        "minilm_neg": 0.2717,
+        "minilm_margin": 0.1011,
+        "minilm_correct": true
+      },
+      {
+        "language": "Marathi",
+        "tfidf_pos": 0.0,
+        "tfidf_neg": 0.0,
+        "tfidf_correct": false,
+        "minilm_pos": 0.6836,
+        "minilm_neg": 0.1005,
+        "minilm_margin": 0.5831,
+        "minilm_correct": true
+      },
+      {
+        "language": "Gujarati",
+        "tfidf_pos": 0.0,
+        "tfidf_neg": 0.0,
+        "tfidf_correct": false,
+        "minilm_pos": 0.5177,
+        "minilm_neg": 0.0586,
+        "minilm_margin": 0.4591,
+        "minilm_correct": true
+      },
+      {
+        "language": "English",
+        "tfidf_pos": 0.2484,
+        "tfidf_neg": 0.0,
+        "tfidf_correct": true,
+        "minilm_pos": 0.823,
+        "minilm_neg": 0.1052,
+        "minilm_margin": 0.7178,
+        "minilm_correct": true
+      }
+    ]
+  },
+  "synthetic_rural_stress_tfidf_vs_minilm": {
+    "hybrid_tfidf": {
+      "overall_14_rural_and_urban_profiles": {
+        "n": 14,
+        "precision_at_1": 0.9286,
+        "precision_at_3": 0.8929,
+        "precision_at_5": 0.8929,
+        "recall_at_5": 1.0,
+        "ndcg_at_5": 0.9736
+      },
+      "no_formal_education": {
+        "n": 5,
+        "precision_at_1": 1.0,
+        "precision_at_3": 0.9,
+        "precision_at_5": 0.9,
+        "recall_at_5": 1.0,
+        "ndcg_at_5": 1.0
+      },
+      "limited_experience_le_0_5_yrs": {
+        "n": 4,
+        "precision_at_1": 1.0,
+        "precision_at_3": 1.0,
+        "precision_at_5": 1.0,
+        "recall_at_5": 1.0,
+        "ndcg_at_5": 1.0
+      },
+      "regional_indian_languages_8_langs": {
+        "n": 12,
+        "precision_at_1": 0.9167,
+        "precision_at_3": 0.875,
+        "precision_at_5": 0.875,
+        "recall_at_5": 1.0,
+        "ndcg_at_5": 0.9692
+      },
+      "non_smartphone_e_sevai_assisted": {
+        "n": 13,
+        "precision_at_1": 0.9231,
+        "precision_at_3": 0.8846,
+        "precision_at_5": 0.8846,
+        "recall_at_5": 1.0,
+        "ndcg_at_5": 0.9716
+      },
+      "incomplete_profile": {
+        "n": 1,
+        "precision_at_1": 1.0,
+        "precision_at_3": 1.0,
+        "precision_at_5": 1.0,
+        "recall_at_5": 1.0,
+        "ndcg_at_5": 1.0
+      }
+    },
+    "hybrid_minilm": {
+      "overall_14_rural_and_urban_profiles": {
+        "n": 14,
+        "precision_at_1": 0.9286,
+        "precision_at_3": 0.869,
+        "precision_at_5": 0.869,
+        "recall_at_5": 1.0,
+        "ndcg_at_5": 0.9736
+      },
+      "no_formal_education": {
+        "n": 5,
+        "precision_at_1": 1.0,
+        "precision_at_3": 0.8333,
+        "precision_at_5": 0.8333,
+        "recall_at_5": 1.0,
+        "ndcg_at_5": 1.0
+      },
+      "limited_experience_le_0_5_yrs": {
+        "n": 4,
+        "precision_at_1": 1.0,
+        "precision_at_3": 1.0,
+        "precision_at_5": 1.0,
+        "recall_at_5": 1.0,
+        "ndcg_at_5": 1.0
+      },
+      "regional_indian_languages_8_langs": {
+        "n": 12,
+        "precision_at_1": 0.9167,
+        "precision_at_3": 0.8472,
+        "precision_at_5": 0.8472,
+        "recall_at_5": 1.0,
+        "ndcg_at_5": 0.9692
+      },
+      "non_smartphone_e_sevai_assisted": {
+        "n": 13,
+        "precision_at_1": 0.9231,
+        "precision_at_3": 0.859,
+        "precision_at_5": 0.859,
+        "recall_at_5": 1.0,
+        "ndcg_at_5": 0.9716
+      },
+      "incomplete_profile": {
+        "n": 1,
+        "precision_at_1": 1.0,
+        "precision_at_3": 1.0,
+        "precision_at_5": 1.0,
+        "recall_at_5": 1.0,
+        "ndcg_at_5": 1.0
+      }
+    },
+    "ml_ranker_tfidf": {
+      "overall_14_rural_and_urban_profiles": {
+        "n": 14,
+        "precision_at_1": 1.0,
+        "precision_at_3": 0.8214,
+        "precision_at_5": 0.8214,
+        "recall_at_5": 1.0,
+        "ndcg_at_5": 1.0
+      },
+      "no_formal_education": {
+        "n": 5,
+        "precision_at_1": 1.0,
+        "precision_at_3": 0.8,
+        "precision_at_5": 0.8,
+        "recall_at_5": 1.0,
+        "ndcg_at_5": 1.0
+      },
+      "limited_experience_le_0_5_yrs": {
+        "n": 4,
+        "precision_at_1": 1.0,
+        "precision_at_3": 1.0,
+        "precision_at_5": 1.0,
+        "recall_at_5": 1.0,
+        "ndcg_at_5": 1.0
+      },
+      "regional_indian_languages_8_langs": {
+        "n": 12,
+        "precision_at_1": 1.0,
+        "precision_at_3": 0.7917,
+        "precision_at_5": 0.7917,
+        "recall_at_5": 1.0,
+        "ndcg_at_5": 1.0
+      },
+      "non_smartphone_e_sevai_assisted": {
+        "n": 13,
+        "precision_at_1": 1.0,
+        "precision_at_3": 0.8077,
+        "precision_at_5": 0.8077,
+        "recall_at_5": 1.0,
+        "ndcg_at_5": 1.0
+      },
+      "incomplete_profile": {
+        "n": 1,
+        "precision_at_1": 1.0,
+        "precision_at_3": 1.0,
+        "precision_at_5": 1.0,
+        "recall_at_5": 1.0,
+        "ndcg_at_5": 1.0
+      }
+    },
+    "ml_ranker_minilm": {
+      "overall_14_rural_and_urban_profiles": {
+        "n": 14,
+        "precision_at_1": 1.0,
+        "precision_at_3": 0.6429,
+        "precision_at_5": 0.5881,
+        "recall_at_5": 1.0,
+        "ndcg_at_5": 1.0
+      },
+      "no_formal_education": {
+        "n": 5,
+        "precision_at_1": 1.0,
+        "precision_at_3": 0.6,
+        "precision_at_5": 0.5133,
+        "recall_at_5": 1.0,
+        "ndcg_at_5": 1.0
+      },
+      "limited_experience_le_0_5_yrs": {
+        "n": 4,
+        "precision_at_1": 1.0,
+        "precision_at_3": 0.8333,
+        "precision_at_5": 0.725,
+        "recall_at_5": 1.0,
+        "ndcg_at_5": 1.0
+      },
+      "regional_indian_languages_8_langs": {
+        "n": 12,
+        "precision_at_1": 1.0,
+        "precision_at_3": 0.5833,
+        "precision_at_5": 0.5194,
+        "recall_at_5": 1.0,
+        "ndcg_at_5": 1.0
+      },
+      "non_smartphone_e_sevai_assisted": {
+        "n": 13,
+        "precision_at_1": 1.0,
+        "precision_at_3": 0.6154,
+        "precision_at_5": 0.5564,
+        "recall_at_5": 1.0,
+        "ndcg_at_5": 1.0
+      },
+      "incomplete_profile": {
+        "n": 1,
+        "precision_at_1": 1.0,
+        "precision_at_3": 0.6667,
+        "precision_at_5": 0.5,
+        "recall_at_5": 1.0,
+        "ndcg_at_5": 1.0
+      }
+    },
+    "government_guidance_check": {
+      "empty_feed_status": "no_verified_notifications_loaded",
+      "official_portals_count": 5,
+      "rejected_non_gov_domain": true
+    }
+  },
+  "role_radar_gold_tfidf_vs_minilm": {
+    "evaluated_gold_pairs": 89,
+    "hybrid_tfidf": {
+      "pearson_r": 0.4639,
+      "mae": 27.76,
+      "num_eval_groups": 43,
+      "precision_at_1": 0.907,
+      "precision_at_3": 0.8721,
+      "precision_at_5": 0.8779,
+      "recall_at_5": 1.0,
+      "ndcg_at_5": 0.961
+    },
+    "hybrid_minilm": {
+      "pearson_r": 0.4655,
+      "mae": 22.24,
+      "num_eval_groups": 43,
+      "precision_at_1": 0.907,
+      "precision_at_3": 0.8721,
+      "precision_at_5": 0.8779,
+      "recall_at_5": 1.0,
+      "ndcg_at_5": 0.961
+    },
+    "ml_ranker_tfidf": {
+      "pearson_r": 0.6328,
+      "mae": 6.81,
+      "num_eval_groups": 43,
+      "precision_at_1": 0.907,
+      "precision_at_3": 0.8798,
+      "precision_at_5": 0.8779,
+      "recall_at_5": 1.0,
+      "ndcg_at_5": 0.9596
+    },
+    "ml_ranker_minilm": {
+      "pearson_r": 0.6327,
+      "mae": 6.58,
+      "num_eval_groups": 43,
+      "precision_at_1": 0.9302,
+      "precision_at_3": 0.8798,
+      "precision_at_5": 0.8779,
+      "recall_at_5": 1.0,
+      "ndcg_at_5": 0.9712
+    }
+  }
+}
