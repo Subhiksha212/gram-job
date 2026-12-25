@@ -1,0 +1,26 @@
+{
+  "job_stats": {
+    "raw_jobs": 2500,
+    "kept_india_jobs": 2233,
+    "dropped_non_india_jobs": 267
+  },
+  "profile_stats": {
+    "total_profiles": 640,
+    "synthetic_profiles": 438,
+    "public_resume_profiles": 202
+  },
+  "category_distribution_jobs": {
+    "IT and software": 1204,
+    "Office and administration": 785,
+    "Retail and sales": 224,
+    "Healthcare and support services": 11,
+    "Driving and delivery": 9
+  },
+  "split_sizes": {
+    "train_pairs": 2478,
+    "val_pairs": 584,
+    "test_pairs": 535,
+    "gold_eval_isolated": 108
+  },
+  "provenance_policy": "Non-Indian jobs dropped; gold_eval kept strictly isolated; synthetic vs real resume origins preserved."
+}
