@@ -1,0 +1,619 @@
+{
+  "artifacts": {
+    "existing_model_preserved": "C:\\Users\\HP\\Downloads\\gramjob\\gramjob-ai\\models\\gramjob_ml_ranker.joblib",
+    "existing_size_kb": 94.86,
+    "new_tfidf_model": "C:\\Users\\HP\\Downloads\\gramjob\\gramjob-ai\\models\\gramjob_ml_ranker_tfidf_v2.joblib",
+    "new_tfidf_size_kb": 94.9,
+    "new_minilm_model": "C:\\Users\\HP\\Downloads\\gramjob\\gramjob-ai\\models\\gramjob_ml_ranker_minilm.joblib",
+    "new_minilm_size_kb": 96.17
+  },
+  "training_details": {
+    "train_pairs": 2478,
+    "val_pairs": 584,
+    "test_pairs": 535,
+    "gold_pairs_isolated": 89,
+    "tfidf_feature_extraction_s": 25.44,
+    "minilm_feature_extraction_s": 56.06,
+    "new_tfidf_val_tuning": {
+      "params": {
+        "n_estimators": 180,
+        "learning_rate": 0.05,
+        "max_depth": 3,
+        "min_samples_leaf": 10
+      },
+      "val_pearson_r": 0.5611,
+      "val_mae": 4.98,
+      "num_eval_groups": 55,
+      "precision_at_1": 0.7818,
+      "precision_at_3": 0.6303,
+      "precision_at_5": 0.5539,
+      "recall_at_5": 0.8817,
+      "ndcg_at_5": 0.8743
+    },
+    "new_minilm_val_tuning": {
+      "params": {
+        "n_estimators": 180,
+        "learning_rate": 0.05,
+        "max_depth": 3,
+        "min_samples_leaf": 10
+      },
+      "val_pearson_r": 0.5708,
+      "val_mae": 4.96,
+      "num_eval_groups": 55,
+      "precision_at_1": 0.7455,
+      "precision_at_3": 0.6545,
+      "precision_at_5": 0.5612,
+      "recall_at_5": 0.9022,
+      "ndcg_at_5": 0.8829
+    },
+    "new_minilm_feature_importances": {
+      "tfidf_similarity": 0.6899,
+      "granular_token_overlap": 0.1147,
+      "dense_semantic_similarity": 0.0714,
+      "skill_x_semantic": 0.0621,
+      "category_match": 0.0364,
+      "effective_skill_score": 0.0215,
+      "canonical_skill_recall": 0.0034,
+      "location_compatibility": 0.0005,
+      "experience_match": 0.0,
+      "education_compatibility": 0.0,
+      "salary_compatibility": 0.0,
+      "employment_type_compatibility": 0.0
+    }
+  },
+  "real_and_gold_5way_comparison": {
+    "validation_llm_labels": {
+      "1_existing_ml_tfidf": {
+        "pearson_r": 0.5611,
+        "mae": 4.98,
+        "num_eval_groups": 55,
+        "precision_at_1": 0.7818,
+        "precision_at_3": 0.6303,
+        "precision_at_5": 0.5539,
+        "recall_at_5": 0.8817,
+        "ndcg_at_5": 0.8743
+      },
+      "2_existing_ml_minilm": {
+        "pearson_r": 0.559,
+        "mae": 5.94,
+        "num_eval_groups": 55,
+        "precision_at_1": 0.8,
+        "precision_at_3": 0.6121,
+        "precision_at_5": 0.5503,
+        "recall_at_5": 0.8928,
+        "ndcg_at_5": 0.8806
+      },
+      "3_new_ml_tfidf": {
+        "pearson_r": 0.5611,
+        "mae": 4.98,
+        "num_eval_groups": 55,
+        "precision_at_1": 0.7818,
+        "precision_at_3": 0.6303,
+        "precision_at_5": 0.5539,
+        "recall_at_5": 0.8817,
+        "ndcg_at_5": 0.8743
+      },
+      "4_new_ml_minilm": {
+        "pearson_r": 0.5708,
+        "mae": 4.96,
+        "num_eval_groups": 55,
+        "precision_at_1": 0.7455,
+        "precision_at_3": 0.6545,
+        "precision_at_5": 0.5612,
+        "recall_at_5": 0.9022,
+        "ndcg_at_5": 0.8829
+      },
+      "5_hybrid_minilm": {
+        "pearson_r": 0.4978,
+        "mae": 25.31,
+        "num_eval_groups": 55,
+        "precision_at_1": 0.6909,
+        "precision_at_3": 0.6182,
+        "precision_at_5": 0.5321,
+        "recall_at_5": 0.852,
+        "ndcg_at_5": 0.8227
+      }
+    },
+    "test_llm_labels": {
+      "1_existing_ml_tfidf": {
+        "pearson_r": 0.593,
+        "mae": 4.85,
+        "num_eval_groups": 51,
+        "precision_at_1": 0.6863,
+        "precision_at_3": 0.6667,
+        "precision_at_5": 0.5742,
+        "recall_at_5": 0.8711,
+        "ndcg_at_5": 0.824
+      },
+      "2_existing_ml_minilm": {
+        "pearson_r": 0.5973,
+        "mae": 5.7,
+        "num_eval_groups": 51,
+        "precision_at_1": 0.6863,
+        "precision_at_3": 0.6275,
+        "precision_at_5": 0.5585,
+        "recall_at_5": 0.8464,
+        "ndcg_at_5": 0.7987
+      },
+      "3_new_ml_tfidf": {
+        "pearson_r": 0.593,
+        "mae": 4.85,
+        "num_eval_groups": 51,
+        "precision_at_1": 0.6863,
+        "precision_at_3": 0.6667,
+        "precision_at_5": 0.5742,
+        "recall_at_5": 0.8711,
+        "ndcg_at_5": 0.824
+      },
+      "4_new_ml_minilm": {
+        "pearson_r": 0.5997,
+        "mae": 4.82,
+        "num_eval_groups": 51,
+        "precision_at_1": 0.6863,
+        "precision_at_3": 0.6405,
+        "precision_at_5": 0.5703,
+        "recall_at_5": 0.8699,
+        "ndcg_at_5": 0.8214
+      },
+      "5_hybrid_minilm": {
+        "pearson_r": 0.5264,
+        "mae": 24.29,
+        "num_eval_groups": 51,
+        "precision_at_1": 0.5882,
+        "precision_at_3": 0.6013,
+        "precision_at_5": 0.5428,
+        "recall_at_5": 0.8326,
+        "ndcg_at_5": 0.7619
+      }
+    },
+    "gold_eval_human_reviewed": {
+      "1_existing_ml_tfidf": {
+        "pearson_r": 0.6328,
+        "mae": 6.81,
+        "num_eval_groups": 43,
+        "precision_at_1": 0.907,
+        "precision_at_3": 0.8798,
+        "precision_at_5": 0.8779,
+        "recall_at_5": 1.0,
+        "ndcg_at_5": 0.9596
+      },
+      "2_existing_ml_minilm": {
+        "pearson_r": 0.6327,
+        "mae": 6.58,
+        "num_eval_groups": 43,
+        "precision_at_1": 0.9302,
+        "precision_at_3": 0.8798,
+        "precision_at_5": 0.8779,
+        "recall_at_5": 1.0,
+        "ndcg_at_5": 0.9712
+      },
+      "3_new_ml_tfidf": {
+        "pearson_r": 0.6328,
+        "mae": 6.81,
+        "num_eval_groups": 43,
+        "precision_at_1": 0.907,
+        "precision_at_3": 0.8798,
+        "precision_at_5": 0.8779,
+        "recall_at_5": 1.0,
+        "ndcg_at_5": 0.9596
+      },
+      "4_new_ml_minilm": {
+        "pearson_r": 0.6281,
+        "mae": 6.81,
+        "num_eval_groups": 43,
+        "precision_at_1": 0.907,
+        "precision_at_3": 0.8798,
+        "precision_at_5": 0.8779,
+        "recall_at_5": 1.0,
+        "ndcg_at_5": 0.9657
+      },
+      "5_hybrid_minilm": {
+        "pearson_r": 0.4655,
+        "mae": 22.24,
+        "num_eval_groups": 43,
+        "precision_at_1": 0.907,
+        "precision_at_3": 0.8721,
+        "precision_at_5": 0.8779,
+        "recall_at_5": 1.0,
+        "ndcg_at_5": 0.961
+      }
+    }
+  },
+  "synthetic_rural_stress_5way_comparison": {
+    "1_existing_ml_tfidf": {
+      "overall_14_rural_and_urban_profiles": {
+        "n": 14,
+        "precision_at_1": 1.0,
+        "precision_at_3": 0.8214,
+        "precision_at_5": 0.8214,
+        "recall_at_5": 1.0,
+        "ndcg_at_5": 1.0
+      },
+      "no_formal_education": {
+        "n": 5,
+        "precision_at_1": 1.0,
+        "precision_at_3": 0.8,
+        "precision_at_5": 0.8,
+        "recall_at_5": 1.0,
+        "ndcg_at_5": 1.0
+      },
+      "limited_experience_le_0_5_yrs": {
+        "n": 4,
+        "precision_at_1": 1.0,
+        "precision_at_3": 1.0,
+        "precision_at_5": 1.0,
+        "recall_at_5": 1.0,
+        "ndcg_at_5": 1.0
+      },
+      "regional_indian_languages_8_langs": {
+        "n": 12,
+        "precision_at_1": 1.0,
+        "precision_at_3": 0.7917,
+        "precision_at_5": 0.7917,
+        "recall_at_5": 1.0,
+        "ndcg_at_5": 1.0
+      },
+      "non_smartphone_e_sevai_assisted": {
+        "n": 13,
+        "precision_at_1": 1.0,
+        "precision_at_3": 0.8077,
+        "precision_at_5": 0.8077,
+        "recall_at_5": 1.0,
+        "ndcg_at_5": 1.0
+      },
+      "incomplete_profile": {
+        "n": 1,
+        "precision_at_1": 1.0,
+        "precision_at_3": 1.0,
+        "precision_at_5": 1.0,
+        "recall_at_5": 1.0,
+        "ndcg_at_5": 1.0
+      }
+    },
+    "2_existing_ml_minilm": {
+      "overall_14_rural_and_urban_profiles": {
+        "n": 14,
+        "precision_at_1": 1.0,
+        "precision_at_3": 0.869,
+        "precision_at_5": 0.869,
+        "recall_at_5": 1.0,
+        "ndcg_at_5": 1.0
+      },
+      "no_formal_education": {
+        "n": 5,
+        "precision_at_1": 1.0,
+        "precision_at_3": 0.8333,
+        "precision_at_5": 0.8333,
+        "recall_at_5": 1.0,
+        "ndcg_at_5": 1.0
+      },
+      "limited_experience_le_0_5_yrs": {
+        "n": 4,
+        "precision_at_1": 1.0,
+        "precision_at_3": 1.0,
+        "precision_at_5": 1.0,
+        "recall_at_5": 1.0,
+        "ndcg_at_5": 1.0
+      },
+      "regional_indian_languages_8_langs": {
+        "n": 12,
+        "precision_at_1": 1.0,
+        "precision_at_3": 0.8472,
+        "precision_at_5": 0.8472,
+        "recall_at_5": 1.0,
+        "ndcg_at_5": 1.0
+      },
+      "non_smartphone_e_sevai_assisted": {
+        "n": 13,
+        "precision_at_1": 1.0,
+        "precision_at_3": 0.859,
+        "precision_at_5": 0.859,
+        "recall_at_5": 1.0,
+        "ndcg_at_5": 1.0
+      },
+      "incomplete_profile": {
+        "n": 1,
+        "precision_at_1": 1.0,
+        "precision_at_3": 1.0,
+        "precision_at_5": 1.0,
+        "recall_at_5": 1.0,
+        "ndcg_at_5": 1.0
+      }
+    },
+    "3_new_ml_tfidf": {
+      "overall_14_rural_and_urban_profiles": {
+        "n": 14,
+        "precision_at_1": 1.0,
+        "precision_at_3": 0.8214,
+        "precision_at_5": 0.8214,
+        "recall_at_5": 1.0,
+        "ndcg_at_5": 1.0
+      },
+      "no_formal_education": {
+        "n": 5,
+        "precision_at_1": 1.0,
+        "precision_at_3": 0.8,
+        "precision_at_5": 0.8,
+        "recall_at_5": 1.0,
+        "ndcg_at_5": 1.0
+      },
+      "limited_experience_le_0_5_yrs": {
+        "n": 4,
+        "precision_at_1": 1.0,
+        "precision_at_3": 1.0,
+        "precision_at_5": 1.0,
+        "recall_at_5": 1.0,
+        "ndcg_at_5": 1.0
+      },
+      "regional_indian_languages_8_langs": {
+        "n": 12,
+        "precision_at_1": 1.0,
+        "precision_at_3": 0.7917,
+        "precision_at_5": 0.7917,
+        "recall_at_5": 1.0,
+        "ndcg_at_5": 1.0
+      },
+      "non_smartphone_e_sevai_assisted": {
+        "n": 13,
+        "precision_at_1": 1.0,
+        "precision_at_3": 0.8077,
+        "precision_at_5": 0.8077,
+        "recall_at_5": 1.0,
+        "ndcg_at_5": 1.0
+      },
+      "incomplete_profile": {
+        "n": 1,
+        "precision_at_1": 1.0,
+        "precision_at_3": 1.0,
+        "precision_at_5": 1.0,
+        "recall_at_5": 1.0,
+        "ndcg_at_5": 1.0
+      }
+    },
+    "4_new_ml_minilm": {
+      "overall_14_rural_and_urban_profiles": {
+        "n": 14,
+        "precision_at_1": 1.0,
+        "precision_at_3": 0.869,
+        "precision_at_5": 0.869,
+        "recall_at_5": 1.0,
+        "ndcg_at_5": 1.0
+      },
+      "no_formal_education": {
+        "n": 5,
+        "precision_at_1": 1.0,
+        "precision_at_3": 0.8333,
+        "precision_at_5": 0.8333,
+        "recall_at_5": 1.0,
+        "ndcg_at_5": 1.0
+      },
+      "limited_experience_le_0_5_yrs": {
+        "n": 4,
+        "precision_at_1": 1.0,
+        "precision_at_3": 1.0,
+        "precision_at_5": 1.0,
+        "recall_at_5": 1.0,
+        "ndcg_at_5": 1.0
+      },
+      "regional_indian_languages_8_langs": {
+        "n": 12,
+        "precision_at_1": 1.0,
+        "precision_at_3": 0.8472,
+        "precision_at_5": 0.8472,
+        "recall_at_5": 1.0,
+        "ndcg_at_5": 1.0
+      },
+      "non_smartphone_e_sevai_assisted": {
+        "n": 13,
+        "precision_at_1": 1.0,
+        "precision_at_3": 0.859,
+        "precision_at_5": 0.859,
+        "recall_at_5": 1.0,
+        "ndcg_at_5": 1.0
+      },
+      "incomplete_profile": {
+        "n": 1,
+        "precision_at_1": 1.0,
+        "precision_at_3": 1.0,
+        "precision_at_5": 1.0,
+        "recall_at_5": 1.0,
+        "ndcg_at_5": 1.0
+      }
+    },
+    "5_hybrid_minilm": {
+      "overall_14_rural_and_urban_profiles": {
+        "n": 14,
+        "precision_at_1": 0.9286,
+        "precision_at_3": 0.869,
+        "precision_at_5": 0.869,
+        "recall_at_5": 1.0,
+        "ndcg_at_5": 0.9736
+      },
+      "no_formal_education": {
+        "n": 5,
+        "precision_at_1": 1.0,
+        "precision_at_3": 0.8333,
+        "precision_at_5": 0.8333,
+        "recall_at_5": 1.0,
+        "ndcg_at_5": 1.0
+      },
+      "limited_experience_le_0_5_yrs": {
+        "n": 4,
+        "precision_at_1": 1.0,
+        "precision_at_3": 1.0,
+        "precision_at_5": 1.0,
+        "recall_at_5": 1.0,
+        "ndcg_at_5": 1.0
+      },
+      "regional_indian_languages_8_langs": {
+        "n": 12,
+        "precision_at_1": 0.9167,
+        "precision_at_3": 0.8472,
+        "precision_at_5": 0.8472,
+        "recall_at_5": 1.0,
+        "ndcg_at_5": 0.9692
+      },
+      "non_smartphone_e_sevai_assisted": {
+        "n": 13,
+        "precision_at_1": 0.9231,
+        "precision_at_3": 0.859,
+        "precision_at_5": 0.859,
+        "recall_at_5": 1.0,
+        "ndcg_at_5": 0.9716
+      },
+      "incomplete_profile": {
+        "n": 1,
+        "precision_at_1": 1.0,
+        "precision_at_3": 1.0,
+        "precision_at_5": 1.0,
+        "recall_at_5": 1.0,
+        "ndcg_at_5": 1.0
+      }
+    },
+    "government_guidance_check": {
+      "empty_feed_status": "no_verified_notifications_loaded",
+      "official_portals_count": 5,
+      "rejected_non_gov_domain": true
+    }
+  },
+  "synthetic_fp_fn_examples": {
+    "1_existing_ml_tfidf": {
+      "false_positive_count": 6,
+      "false_negative_count": 0,
+      "false_positives": [
+        {
+          "candidate_id": "STR_CAND_CO",
+          "predicted_job_id": "STR_JOB_AG1",
+          "score": 66.41,
+          "reason": "ML Ranker Score 66.41/100 (ML=71.7, Hybrid=54.11): matched skills (Construction, Masonry, Painting & Daily Wage); location: nearby pin region Villupuram; employment type: exact daily wage; no formal degree required (practical skills valued); missing skills: harvesting, irrigation, farming."
+        },
+        {
+          "candidate_id": "STR_CAND_CO",
+          "predicted_job_id": "STR_JOB_CO2",
+          "score": 60.27,
+          "reason": "ML Ranker Score 60.27/100 (ML=71.0, Hybrid=35.2): semantic/category fit with Construction and daily-wage work; location: outside preferred distance Maharashtra; employment type: mismatch wants daily wage job is full time; no formal degree required (practical skills valued); missing skills: electrical, plumbing."
+        },
+        {
+          "candidate_id": "STR_CAND_FA_BN",
+          "predicted_job_id": "STR_JOB_FA2",
+          "score": 71.77,
+          "reason": "ML Ranker Score 71.77/100 (ML=72.2, Hybrid=70.82): matched skills (Factory Machine Operation, Welding & Packaging); location: outside preferred distance Karnataka; employment type: compatible permanent; no formal degree required (practical skills valued)."
+        },
+        {
+          "candidate_id": "STR_CAND_CO_MR",
+          "predicted_job_id": "STR_JOB_CO1",
+          "score": 60.65,
+          "reason": "ML Ranker Score 60.65/100 (ML=71.0, Hybrid=36.45): semantic/category fit with Construction and daily-wage work; location: outside preferred distance Tamil Nadu; employment type: mismatch wants full time job is daily wage; no formal degree required (practical skills valued); missing skills: mason, brickwork, site cleaning."
+        },
+        {
+          "candidate_id": "STR_CAND_TA_TA",
+          "predicted_job_id": "STR_JOB_FA1",
+          "score": 63.64,
+          "reason": "ML Ranker Score 63.64/100 (ML=72.2, Hybrid=43.64): matched skills (Tailoring, Stitching, Weaving & Handicrafts); location: outside preferred distance West Bengal; employment type: exact full time; no formal degree required (practical skills valued); missing skills: packaging, quality check, factory."
+        }
+      ],
+      "false_negatives": []
+    },
+    "2_existing_ml_minilm": {
+      "false_positive_count": 4,
+      "false_negative_count": 0,
+      "false_positives": [
+        {
+          "candidate_id": "STR_CAND_CO",
+          "predicted_job_id": "STR_JOB_AG1",
+          "score": 67.76,
+          "reason": "ML Ranker Score 67.76/100 (ML=71.7, Hybrid=58.6): matched skills (Construction, Masonry, Painting & Daily Wage); location: nearby pin region Villupuram; employment type: exact daily wage; no formal degree required (practical skills valued); missing skills: harvesting, irrigation, farming."
+        },
+        {
+          "candidate_id": "STR_CAND_FA_BN",
+          "predicted_job_id": "STR_JOB_FA2",
+          "score": 74.45,
+          "reason": "ML Ranker Score 74.45/100 (ML=72.2, Hybrid=79.74): matched skills (Factory Machine Operation, Welding & Packaging); location: outside preferred distance Karnataka; employment type: compatible permanent; no formal degree required (practical skills valued)."
+        },
+        {
+          "candidate_id": "STR_CAND_TA_TA",
+          "predicted_job_id": "STR_JOB_FA1",
+          "score": 65.13,
+          "reason": "ML Ranker Score 65.13/100 (ML=71.7, Hybrid=49.85): matched skills (Tailoring, Stitching, Weaving & Handicrafts); location: outside preferred distance West Bengal; employment type: exact full time; no formal degree required (practical skills valued); missing skills: packaging, quality check, factory."
+        },
+        {
+          "candidate_id": "STR_CAND_FA_KN",
+          "predicted_job_id": "STR_JOB_FA1",
+          "score": 71.0,
+          "reason": "ML Ranker Score 71.0/100 (ML=72.2, Hybrid=68.26): matched skills (Factory Machine Operation, Welding & Packaging); location: relocation compatible West Bengal; employment type: exact full time; no formal degree required (practical skills valued); missing skills: Tailoring, Stitching, Weaving & Handicrafts."
+        }
+      ],
+      "false_negatives": []
+    },
+    "4_new_ml_minilm": {
+      "false_positive_count": 4,
+      "false_negative_count": 0,
+      "false_positives": [
+        {
+          "candidate_id": "STR_CAND_CO",
+          "predicted_job_id": "STR_JOB_AG1",
+          "score": 67.04,
+          "reason": "ML Ranker Score 67.04/100 (ML=70.7, Hybrid=58.6): matched skills (Construction, Masonry, Painting & Daily Wage); location: nearby pin region Villupuram; employment type: exact daily wage; no formal degree required (practical skills valued); missing skills: harvesting, irrigation, farming."
+        },
+        {
+          "candidate_id": "STR_CAND_FA_BN",
+          "predicted_job_id": "STR_JOB_FA2",
+          "score": 74.49,
+          "reason": "ML Ranker Score 74.49/100 (ML=72.2, Hybrid=79.74): matched skills (Factory Machine Operation, Welding & Packaging); location: outside preferred distance Karnataka; employment type: compatible permanent; no formal degree required (practical skills valued)."
+        },
+        {
+          "candidate_id": "STR_CAND_TA_TA",
+          "predicted_job_id": "STR_JOB_FA1",
+          "score": 65.06,
+          "reason": "ML Ranker Score 65.06/100 (ML=71.6, Hybrid=49.85): matched skills (Tailoring, Stitching, Weaving & Handicrafts); location: outside preferred distance West Bengal; employment type: exact full time; no formal degree required (practical skills valued); missing skills: packaging, quality check, factory."
+        },
+        {
+          "candidate_id": "STR_CAND_FA_KN",
+          "predicted_job_id": "STR_JOB_FA1",
+          "score": 71.6,
+          "reason": "ML Ranker Score 71.6/100 (ML=73.0, Hybrid=68.26): matched skills (Factory Machine Operation, Welding & Packaging); location: relocation compatible West Bengal; employment type: exact full time; no formal degree required (practical skills valued); missing skills: Tailoring, Stitching, Weaving & Handicrafts."
+        }
+      ],
+      "false_negatives": []
+    },
+    "5_hybrid_minilm": {
+      "false_positive_count": 4,
+      "false_negative_count": 0,
+      "false_positives": [
+        {
+          "candidate_id": "STR_CAND_CO",
+          "predicted_job_id": "STR_JOB_AG1",
+          "score": 58.6,
+          "reason": "Score 58.6/100: matched skills (Construction, Masonry, Painting & Daily Wage); location: nearby pin region Villupuram; employment type: exact daily wage; no formal degree required (practical skills valued); missing skills: harvesting, irrigation, farming."
+        },
+        {
+          "candidate_id": "STR_CAND_FA_BN",
+          "predicted_job_id": "STR_JOB_FA2",
+          "score": 79.74,
+          "reason": "Score 79.74/100: matched skills (Factory Machine Operation, Welding & Packaging); location: outside preferred distance Karnataka; employment type: compatible permanent; no formal degree required (practical skills valued)."
+        },
+        {
+          "candidate_id": "STR_CAND_TA_TA",
+          "predicted_job_id": "STR_JOB_FA1",
+          "score": 49.85,
+          "reason": "Score 49.85/100: matched skills (Tailoring, Stitching, Weaving & Handicrafts); location: outside preferred distance West Bengal; employment type: exact full time; no formal degree required (practical skills valued); missing skills: packaging, quality check, factory."
+        },
+        {
+          "candidate_id": "STR_CAND_FA_KN",
+          "predicted_job_id": "STR_JOB_FA1",
+          "score": 68.26,
+          "reason": "Score 68.26/100: matched skills (Factory Machine Operation, Welding & Packaging); location: relocation compatible West Bengal; employment type: exact full time; no formal degree required (practical skills valued); missing skills: Tailoring, Stitching, Weaving & Handicrafts."
+        }
+      ],
+      "false_negatives": []
+    }
+  },
+  "optimization_and_latency": {
+    "cache_stats": {
+      "loaded_models": 1,
+      "cached_embeddings": 19
+    },
+    "new_minilm_cold_1_cand_18_jobs_ms": 528.82,
+    "new_minilm_warm_cached_1_cand_18_jobs_ms": 5.49
+  }
+}
