@@ -1,0 +1,489 @@
+{
+  "role_classification_check": {
+    "linkedin_4238704831_title": "Frontend Software Engineer",
+    "linkedin_4238704831_category_after_fix": "IT and software"
+  },
+  "artifacts": {
+    "existing_ml_tfidf": "C:\\Users\\HP\\Downloads\\gramjob\\gramjob-ai\\models\\gramjob_ml_ranker.joblib",
+    "existing_ml_minilm": "C:\\Users\\HP\\Downloads\\gramjob\\gramjob-ai\\models\\gramjob_ml_ranker_minilm.joblib",
+    "improved_ml_tfidf": "C:\\Users\\HP\\Downloads\\gramjob\\gramjob-ai\\models\\gramjob_ml_ranker_improved_tfidf.joblib",
+    "improved_ml_tfidf_size_kb": 93.52,
+    "improved_ml_minilm": "C:\\Users\\HP\\Downloads\\gramjob\\gramjob-ai\\models\\gramjob_ml_ranker_improved_minilm.joblib",
+    "improved_ml_minilm_size_kb": 141.97
+  },
+  "real_and_gold_4way_comparison": {
+    "validation_llm_labels": {
+      "1_existing_ml_tfidf": {
+        "pearson_r": 0.5433,
+        "mae": 5.07,
+        "num_eval_groups": 55,
+        "precision_at_1": 0.7818,
+        "precision_at_3": 0.6424,
+        "precision_at_5": 0.5612,
+        "recall_at_5": 0.9012,
+        "ndcg_at_5": 0.8899
+      },
+      "2_existing_ml_minilm": {
+        "pearson_r": 0.5545,
+        "mae": 5.04,
+        "num_eval_groups": 55,
+        "precision_at_1": 0.7636,
+        "precision_at_3": 0.6485,
+        "precision_at_5": 0.5612,
+        "recall_at_5": 0.9012,
+        "ndcg_at_5": 0.8867
+      },
+      "3_improved_ml_tfidf": {
+        "pearson_r": 0.556,
+        "mae": 4.99,
+        "num_eval_groups": 55,
+        "precision_at_1": 0.7818,
+        "precision_at_3": 0.6545,
+        "precision_at_5": 0.5648,
+        "recall_at_5": 0.8867,
+        "ndcg_at_5": 0.8851
+      },
+      "4_improved_ml_minilm": {
+        "pearson_r": 0.5601,
+        "mae": 4.99,
+        "num_eval_groups": 55,
+        "precision_at_1": 0.7636,
+        "precision_at_3": 0.6364,
+        "precision_at_5": 0.5576,
+        "recall_at_5": 0.8998,
+        "ndcg_at_5": 0.8767
+      }
+    },
+    "test_llm_labels": {
+      "1_existing_ml_tfidf": {
+        "pearson_r": 0.5811,
+        "mae": 4.92,
+        "num_eval_groups": 51,
+        "precision_at_1": 0.7059,
+        "precision_at_3": 0.634,
+        "precision_at_5": 0.5703,
+        "recall_at_5": 0.8639,
+        "ndcg_at_5": 0.8243
+      },
+      "2_existing_ml_minilm": {
+        "pearson_r": 0.5912,
+        "mae": 4.88,
+        "num_eval_groups": 51,
+        "precision_at_1": 0.8235,
+        "precision_at_3": 0.6471,
+        "precision_at_5": 0.5624,
+        "recall_at_5": 0.8552,
+        "ndcg_at_5": 0.8551
+      },
+      "3_improved_ml_tfidf": {
+        "pearson_r": 0.5707,
+        "mae": 4.99,
+        "num_eval_groups": 51,
+        "precision_at_1": 0.7451,
+        "precision_at_3": 0.634,
+        "precision_at_5": 0.5663,
+        "recall_at_5": 0.8564,
+        "ndcg_at_5": 0.8206
+      },
+      "4_improved_ml_minilm": {
+        "pearson_r": 0.5901,
+        "mae": 4.89,
+        "num_eval_groups": 51,
+        "precision_at_1": 0.7451,
+        "precision_at_3": 0.6471,
+        "precision_at_5": 0.5507,
+        "recall_at_5": 0.8382,
+        "ndcg_at_5": 0.8186
+      }
+    },
+    "gold_eval_human_reviewed": {
+      "1_existing_ml_tfidf": {
+        "pearson_r": 0.6252,
+        "mae": 6.74,
+        "num_eval_groups": 43,
+        "precision_at_1": 0.907,
+        "precision_at_3": 0.8798,
+        "precision_at_5": 0.8779,
+        "recall_at_5": 1.0,
+        "ndcg_at_5": 0.9626
+      },
+      "2_existing_ml_minilm": {
+        "pearson_r": 0.6106,
+        "mae": 6.86,
+        "num_eval_groups": 43,
+        "precision_at_1": 0.907,
+        "precision_at_3": 0.8798,
+        "precision_at_5": 0.8779,
+        "recall_at_5": 1.0,
+        "ndcg_at_5": 0.9626
+      },
+      "3_improved_ml_tfidf": {
+        "pearson_r": 0.6391,
+        "mae": 6.76,
+        "num_eval_groups": 43,
+        "precision_at_1": 0.907,
+        "precision_at_3": 0.8798,
+        "precision_at_5": 0.8779,
+        "recall_at_5": 1.0,
+        "ndcg_at_5": 0.9626
+      },
+      "4_improved_ml_minilm": {
+        "pearson_r": 0.6484,
+        "mae": 6.66,
+        "num_eval_groups": 43,
+        "precision_at_1": 0.907,
+        "precision_at_3": 0.8798,
+        "precision_at_5": 0.8779,
+        "recall_at_5": 1.0,
+        "ndcg_at_5": 0.9626
+      }
+    }
+  },
+  "synthetic_rural_stress_4way": {
+    "1_existing_ml_tfidf": {
+      "overall_14_rural_and_urban_profiles": {
+        "n": 14,
+        "precision_at_1": 1.0,
+        "precision_at_3": 1.0,
+        "precision_at_5": 1.0,
+        "recall_at_5": 1.0,
+        "ndcg_at_5": 1.0
+      },
+      "no_formal_education": {
+        "n": 5,
+        "precision_at_1": 1.0,
+        "precision_at_3": 1.0,
+        "precision_at_5": 1.0,
+        "recall_at_5": 1.0,
+        "ndcg_at_5": 1.0
+      },
+      "limited_experience_le_0_5_yrs": {
+        "n": 4,
+        "precision_at_1": 1.0,
+        "precision_at_3": 1.0,
+        "precision_at_5": 1.0,
+        "recall_at_5": 1.0,
+        "ndcg_at_5": 1.0
+      },
+      "regional_indian_languages_8_langs": {
+        "n": 12,
+        "precision_at_1": 1.0,
+        "precision_at_3": 1.0,
+        "precision_at_5": 1.0,
+        "recall_at_5": 1.0,
+        "ndcg_at_5": 1.0
+      },
+      "non_smartphone_e_sevai_assisted": {
+        "n": 13,
+        "precision_at_1": 1.0,
+        "precision_at_3": 1.0,
+        "precision_at_5": 1.0,
+        "recall_at_5": 1.0,
+        "ndcg_at_5": 1.0
+      },
+      "incomplete_profile": {
+        "n": 1,
+        "precision_at_1": 1.0,
+        "precision_at_3": 1.0,
+        "precision_at_5": 1.0,
+        "recall_at_5": 1.0,
+        "ndcg_at_5": 1.0
+      }
+    },
+    "2_existing_ml_minilm": {
+      "overall_14_rural_and_urban_profiles": {
+        "n": 14,
+        "precision_at_1": 1.0,
+        "precision_at_3": 1.0,
+        "precision_at_5": 1.0,
+        "recall_at_5": 1.0,
+        "ndcg_at_5": 1.0
+      },
+      "no_formal_education": {
+        "n": 5,
+        "precision_at_1": 1.0,
+        "precision_at_3": 1.0,
+        "precision_at_5": 1.0,
+        "recall_at_5": 1.0,
+        "ndcg_at_5": 1.0
+      },
+      "limited_experience_le_0_5_yrs": {
+        "n": 4,
+        "precision_at_1": 1.0,
+        "precision_at_3": 1.0,
+        "precision_at_5": 1.0,
+        "recall_at_5": 1.0,
+        "ndcg_at_5": 1.0
+      },
+      "regional_indian_languages_8_langs": {
+        "n": 12,
+        "precision_at_1": 1.0,
+        "precision_at_3": 1.0,
+        "precision_at_5": 1.0,
+        "recall_at_5": 1.0,
+        "ndcg_at_5": 1.0
+      },
+      "non_smartphone_e_sevai_assisted": {
+        "n": 13,
+        "precision_at_1": 1.0,
+        "precision_at_3": 1.0,
+        "precision_at_5": 1.0,
+        "recall_at_5": 1.0,
+        "ndcg_at_5": 1.0
+      },
+      "incomplete_profile": {
+        "n": 1,
+        "precision_at_1": 1.0,
+        "precision_at_3": 1.0,
+        "precision_at_5": 1.0,
+        "recall_at_5": 1.0,
+        "ndcg_at_5": 1.0
+      }
+    },
+    "3_improved_ml_tfidf": {
+      "overall_14_rural_and_urban_profiles": {
+        "n": 14,
+        "precision_at_1": 1.0,
+        "precision_at_3": 1.0,
+        "precision_at_5": 1.0,
+        "recall_at_5": 1.0,
+        "ndcg_at_5": 1.0
+      },
+      "no_formal_education": {
+        "n": 5,
+        "precision_at_1": 1.0,
+        "precision_at_3": 1.0,
+        "precision_at_5": 1.0,
+        "recall_at_5": 1.0,
+        "ndcg_at_5": 1.0
+      },
+      "limited_experience_le_0_5_yrs": {
+        "n": 4,
+        "precision_at_1": 1.0,
+        "precision_at_3": 1.0,
+        "precision_at_5": 1.0,
+        "recall_at_5": 1.0,
+        "ndcg_at_5": 1.0
+      },
+      "regional_indian_languages_8_langs": {
+        "n": 12,
+        "precision_at_1": 1.0,
+        "precision_at_3": 1.0,
+        "precision_at_5": 1.0,
+        "recall_at_5": 1.0,
+        "ndcg_at_5": 1.0
+      },
+      "non_smartphone_e_sevai_assisted": {
+        "n": 13,
+        "precision_at_1": 1.0,
+        "precision_at_3": 1.0,
+        "precision_at_5": 1.0,
+        "recall_at_5": 1.0,
+        "ndcg_at_5": 1.0
+      },
+      "incomplete_profile": {
+        "n": 1,
+        "precision_at_1": 1.0,
+        "precision_at_3": 1.0,
+        "precision_at_5": 1.0,
+        "recall_at_5": 1.0,
+        "ndcg_at_5": 1.0
+      }
+    },
+    "4_improved_ml_minilm": {
+      "overall_14_rural_and_urban_profiles": {
+        "n": 14,
+        "precision_at_1": 1.0,
+        "precision_at_3": 1.0,
+        "precision_at_5": 1.0,
+        "recall_at_5": 1.0,
+        "ndcg_at_5": 1.0
+      },
+      "no_formal_education": {
+        "n": 5,
+        "precision_at_1": 1.0,
+        "precision_at_3": 1.0,
+        "precision_at_5": 1.0,
+        "recall_at_5": 1.0,
+        "ndcg_at_5": 1.0
+      },
+      "limited_experience_le_0_5_yrs": {
+        "n": 4,
+        "precision_at_1": 1.0,
+        "precision_at_3": 1.0,
+        "precision_at_5": 1.0,
+        "recall_at_5": 1.0,
+        "ndcg_at_5": 1.0
+      },
+      "regional_indian_languages_8_langs": {
+        "n": 12,
+        "precision_at_1": 1.0,
+        "precision_at_3": 1.0,
+        "precision_at_5": 1.0,
+        "recall_at_5": 1.0,
+        "ndcg_at_5": 1.0
+      },
+      "non_smartphone_e_sevai_assisted": {
+        "n": 13,
+        "precision_at_1": 1.0,
+        "precision_at_3": 1.0,
+        "precision_at_5": 1.0,
+        "recall_at_5": 1.0,
+        "ndcg_at_5": 1.0
+      },
+      "incomplete_profile": {
+        "n": 1,
+        "precision_at_1": 1.0,
+        "precision_at_3": 1.0,
+        "precision_at_5": 1.0,
+        "recall_at_5": 1.0,
+        "ndcg_at_5": 1.0
+      }
+    },
+    "government_guidance_check": {
+      "empty_feed_status": "no_verified_notifications_loaded",
+      "official_portals_count": 5,
+      "rejected_non_gov_domain": true
+    }
+  },
+  "synthetic_fp_fn_4way": {
+    "1_existing_ml_tfidf": {
+      "false_positive_count": 0,
+      "false_negative_count": 0,
+      "false_positives": [],
+      "false_negatives": []
+    },
+    "2_existing_ml_minilm": {
+      "false_positive_count": 0,
+      "false_negative_count": 0,
+      "false_positives": [],
+      "false_negatives": []
+    },
+    "3_improved_ml_tfidf": {
+      "false_positive_count": 0,
+      "false_negative_count": 0,
+      "false_positives": [],
+      "false_negatives": []
+    },
+    "4_improved_ml_minilm": {
+      "false_positive_count": 0,
+      "false_negative_count": 0,
+      "false_positives": [],
+      "false_negatives": []
+    }
+  },
+  "controlled_negative_and_nomatch_4way": {
+    "1_existing_ml_tfidf": {
+      "negative_rejection_rate": 1.0,
+      "rejected_count": 10,
+      "total_negative_pairs": 10,
+      "leaked_false_positives": [],
+      "by_negative_type": {
+        "same_location_unrelated_skills": {
+          "total": 2,
+          "rejected": 2
+        },
+        "same_employment_type_unrelated_skills": {
+          "total": 2,
+          "rejected": 2
+        },
+        "same_category_unrelated_practical_skills": {
+          "total": 3,
+          "rejected": 3
+        },
+        "similar_wording_different_responsibilities": {
+          "total": 3,
+          "rejected": 3
+        }
+      },
+      "no_match_detection_accuracy": 1.0,
+      "no_match_passed": 2,
+      "total_no_match_cases": 2,
+      "no_match_leaks": []
+    },
+    "2_existing_ml_minilm": {
+      "negative_rejection_rate": 1.0,
+      "rejected_count": 10,
+      "total_negative_pairs": 10,
+      "leaked_false_positives": [],
+      "by_negative_type": {
+        "same_location_unrelated_skills": {
+          "total": 2,
+          "rejected": 2
+        },
+        "same_employment_type_unrelated_skills": {
+          "total": 2,
+          "rejected": 2
+        },
+        "same_category_unrelated_practical_skills": {
+          "total": 3,
+          "rejected": 3
+        },
+        "similar_wording_different_responsibilities": {
+          "total": 3,
+          "rejected": 3
+        }
+      },
+      "no_match_detection_accuracy": 1.0,
+      "no_match_passed": 2,
+      "total_no_match_cases": 2,
+      "no_match_leaks": []
+    },
+    "3_improved_ml_tfidf": {
+      "negative_rejection_rate": 1.0,
+      "rejected_count": 10,
+      "total_negative_pairs": 10,
+      "leaked_false_positives": [],
+      "by_negative_type": {
+        "same_location_unrelated_skills": {
+          "total": 2,
+          "rejected": 2
+        },
+        "same_employment_type_unrelated_skills": {
+          "total": 2,
+          "rejected": 2
+        },
+        "same_category_unrelated_practical_skills": {
+          "total": 3,
+          "rejected": 3
+        },
+        "similar_wording_different_responsibilities": {
+          "total": 3,
+          "rejected": 3
+        }
+      },
+      "no_match_detection_accuracy": 1.0,
+      "no_match_passed": 2,
+      "total_no_match_cases": 2,
+      "no_match_leaks": []
+    },
+    "4_improved_ml_minilm": {
+      "negative_rejection_rate": 1.0,
+      "rejected_count": 10,
+      "total_negative_pairs": 10,
+      "leaked_false_positives": [],
+      "by_negative_type": {
+        "same_location_unrelated_skills": {
+          "total": 2,
+          "rejected": 2
+        },
+        "same_employment_type_unrelated_skills": {
+          "total": 2,
+          "rejected": 2
+        },
+        "same_category_unrelated_practical_skills": {
+          "total": 3,
+          "rejected": 3
+        },
+        "similar_wording_different_responsibilities": {
+          "total": 3,
+          "rejected": 3
+        }
+      },
+      "no_match_detection_accuracy": 1.0,
+      "no_match_passed": 2,
+      "total_no_match_cases": 2,
+      "no_match_leaks": []
+    }
+  }
+}
