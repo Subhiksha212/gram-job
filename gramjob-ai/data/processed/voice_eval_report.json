@@ -1,0 +1,695 @@
+{
+  "models_and_sizes_mb": {
+    "faster_whisper_small_int8": 463.69,
+    "indicconformer_8_langs_total_mb": 1050.43,
+    "kokoro_82m_hindi_mb": 313.06,
+    "piper_voices_total_mb": 648.0999999999999
+  },
+  "licensing_audit": {
+    "stt_models": {
+      "Systran/faster-whisper-small": {
+        "license": "MIT",
+        "commercial_use_allowed": true
+      },
+      "OpenVoiceOS-Model-Exports/ai4bharat-indicconformer-*-onnx": {
+        "license": "MIT (converted from AI4Bharat IndicConformer MIT)",
+        "commercial_use_allowed": true
+      }
+    },
+    "tts_runtimes": {
+      "piper-tts (OHF-voice/piper1-gpl)": {
+        "license": "GPL-3.0-or-later",
+        "redistribution_obligation": "Distributing or modifying Piper binaries/linked espeak-ng code triggers GPL-3.0-or-later obligations; OpenSLR CC BY-SA 4.0 voices also require attribution & ShareAlike."
+      },
+      "kokoro (hexgrad/Kokoro-82M) + espeakng-loader": {
+        "model_and_python_package_license": "Apache-2.0",
+        "g2p_dependency_license": "espeak-ng / espeakng-loader (GPL-3.0-or-later for non-English G2P)"
+      }
+    },
+    "tts_voices_by_language": {
+      "ta": {
+        "voice_id": "ta_IN-google-medium",
+        "voice_weights_license": "CC BY-SA 4.0 (OpenSLR-65)",
+        "commercial_use_allowed": true
+      },
+      "hi": {
+        "voice_id": "kokoro-82m:hf_alpha",
+        "voice_weights_license": "Apache-2.0 (hexgrad/Kokoro-82M weights; G2P uses espeakng-loader GPL-3.0-or-later)",
+        "commercial_use_allowed": true,
+        "non_commercial_fallback": {
+          "voice_id": "hi_IN-rohan-medium",
+          "license": "IITM IndicTTS License (Research / Non-Commercial)",
+          "commercial_use_allowed": false
+        }
+      },
+      "te": {
+        "voice_id": "te_IN-google-medium",
+        "voice_weights_license": "CC BY-SA 4.0 (OpenSLR-66)",
+        "commercial_use_allowed": true
+      },
+      "kn": {
+        "voice_id": "kn_IN-google-medium",
+        "voice_weights_license": "CC BY-SA 4.0 (OpenSLR-79)",
+        "commercial_use_allowed": true
+      },
+      "ml": {
+        "voice_id": "ml_IN-google-medium",
+        "voice_weights_license": "CC BY-SA 4.0 (OpenSLR-63)",
+        "commercial_use_allowed": true
+      },
+      "bn": {
+        "voice_id": "bn_BD-google-medium",
+        "voice_weights_license": "CC BY-SA 4.0 (OpenSLR-37) + CMU Indic License",
+        "commercial_use_allowed": true
+      },
+      "mr": {
+        "voice_id": "mr_IN-google-medium",
+        "voice_weights_license": "CC BY-SA 4.0 (OpenSLR-64)",
+        "commercial_use_allowed": true
+      },
+      "gu": {
+        "voice_id": "gu_IN-google-medium",
+        "voice_weights_license": "CC BY-SA 4.0 (OpenSLR-78)",
+        "commercial_use_allowed": true
+      },
+      "en": {
+        "voice_id": "en_US-libritts_r-medium",
+        "voice_weights_license": "CC BY 4.0 (OpenSLR-141)",
+        "commercial_use_allowed": true
+      }
+    }
+  },
+  "memory_mb": {
+    "baseline_rss_mb": 44.45,
+    "after_tts_rss_mb": 1845.7,
+    "after_stt_rss_mb": 1813.99,
+    "peak_rss_mb": 1134.39
+  },
+  "tts_9_languages_eval": {
+    "en": {
+      "language_name": "English",
+      "voice_id": "en_US-libritts_r-medium",
+      "license": "CC BY 4.0 (OpenSLR-141)",
+      "commercial_use_allowed": true,
+      "sample_rate": 22050,
+      "duration_seconds": 4.569,
+      "cold_latency_ms": 4107.63,
+      "warm_latency_ms": 275.75,
+      "wav_bytes": 201532
+    },
+    "ta": {
+      "language_name": "Tamil",
+      "voice_id": "ta_IN-google-medium",
+      "license": "CC BY-SA 4.0 (OpenSLR-65)",
+      "commercial_use_allowed": true,
+      "sample_rate": 22050,
+      "duration_seconds": 6.775,
+      "cold_latency_ms": 3043.57,
+      "warm_latency_ms": 399.88,
+      "wav_bytes": 298812
+    },
+    "hi": {
+      "language_name": "Hindi",
+      "voice_id": "kokoro-82m:hf_alpha",
+      "license": "Apache-2.0 (hexgrad/Kokoro-82M weights; G2P uses espeakng-loader GPL-3.0-or-later)",
+      "commercial_use_allowed": true,
+      "sample_rate": 24000,
+      "duration_seconds": 8.6,
+      "cold_latency_ms": 25230.2,
+      "warm_latency_ms": 4206.01,
+      "wav_bytes": 412844
+    },
+    "te": {
+      "language_name": "Telugu",
+      "voice_id": "te_IN-google-medium",
+      "license": "CC BY-SA 4.0 (OpenSLR-66)",
+      "commercial_use_allowed": true,
+      "sample_rate": 22050,
+      "duration_seconds": 5.66,
+      "cold_latency_ms": 2863.79,
+      "warm_latency_ms": 342.39,
+      "wav_bytes": 249660
+    },
+    "kn": {
+      "language_name": "Kannada",
+      "voice_id": "kn_IN-google-medium",
+      "license": "CC BY-SA 4.0 (OpenSLR-79)",
+      "commercial_use_allowed": true,
+      "sample_rate": 22050,
+      "duration_seconds": 5.997,
+      "cold_latency_ms": 3363.92,
+      "warm_latency_ms": 412.15,
+      "wav_bytes": 264508
+    },
+    "ml": {
+      "language_name": "Malayalam",
+      "voice_id": "ml_IN-google-medium",
+      "license": "CC BY-SA 4.0 (OpenSLR-63)",
+      "commercial_use_allowed": true,
+      "sample_rate": 22050,
+      "duration_seconds": 4.012,
+      "cold_latency_ms": 3096.21,
+      "warm_latency_ms": 243.02,
+      "wav_bytes": 176956
+    },
+    "bn": {
+      "language_name": "Bengali",
+      "voice_id": "bn_BD-google-medium",
+      "license": "CC BY-SA 4.0 (OpenSLR-37) + CMU Indic License",
+      "commercial_use_allowed": true,
+      "sample_rate": 22050,
+      "duration_seconds": 4.163,
+      "cold_latency_ms": 2983.17,
+      "warm_latency_ms": 262.37,
+      "wav_bytes": 183612
+    },
+    "mr": {
+      "language_name": "Marathi",
+      "voice_id": "mr_IN-google-medium",
+      "license": "CC BY-SA 4.0 (OpenSLR-64)",
+      "commercial_use_allowed": true,
+      "sample_rate": 22050,
+      "duration_seconds": 5.625,
+      "cold_latency_ms": 2993.75,
+      "warm_latency_ms": 333.23,
+      "wav_bytes": 248124
+    },
+    "gu": {
+      "language_name": "Gujarati",
+      "voice_id": "gu_IN-google-medium",
+      "license": "CC BY-SA 4.0 (OpenSLR-78)",
+      "commercial_use_allowed": true,
+      "sample_rate": 22050,
+      "duration_seconds": 5.637,
+      "cold_latency_ms": 3307.77,
+      "warm_latency_ms": 335.46,
+      "wav_bytes": 248636
+    }
+  },
+  "synthetic_tts_to_stt_roundtrip": {
+    "is_synthetic": true,
+    "data_origin": "synthetic_piper_kokoro_roundtrip_v2",
+    "per_language": {
+      "en": {
+        "reference": "We need five hotel kitchen helpers near Villupuram. Pay is 700 rupees per day.",
+        "hypothesis": "We need five hotel kitchen helpers near Villupuram, pay seven, hundred rupees per day.",
+        "model_used": "faster-whisper-small",
+        "wer": 0.1429,
+        "cer": 0.1579,
+        "native_script_ratio": 1.0,
+        "status": "ok",
+        "detected_language": "en",
+        "confidence_score": 0.6926,
+        "cold_latency_ms": 4933.37,
+        "warm_latency_ms": 2707.24
+      },
+      "ta": {
+        "reference": "எனக்கு விவசாயம் மற்றும் டிராக்டர் ஓட்டுதல் தெரியும். விழுப்புரம் அருகே வேலை வேண்டும்.",
+        "hypothesis": "விவசாயம் மற்றும் டாக்டர் ஓட்டுதல் தெரியும் அருகே வேலை வேண்டும்",
+        "model_used": "ai4bharat-indicconformer-ta-onnx-int8",
+        "wer": 0.3,
+        "cer": 0.253,
+        "native_script_ratio": 1.0,
+        "status": "ok",
+        "detected_language": "ta",
+        "confidence_score": 0.9639,
+        "cold_latency_ms": 5433.33,
+        "warm_latency_ms": 2098.55
+      },
+      "hi": {
+        "reference": "मुझे खेती और ट्रैक्टर चलाना आता है। विल्लुपुरम के पास दैनिक वेतन का काम चाहिए।",
+        "hypothesis": "मुझे खेती और ट्रैक्टर चलाना आता है विल्लुपुरम के पास दैनिक वेतन का काम चाहिए",
+        "model_used": "ai4bharat-indicconformer-hi-onnx-int8",
+        "wer": 0.0,
+        "cer": 0.0,
+        "native_script_ratio": 1.0,
+        "status": "ok",
+        "detected_language": "hi",
+        "confidence_score": 0.9465,
+        "cold_latency_ms": 6125.91,
+        "warm_latency_ms": 2615.6
+      },
+      "te": {
+        "reference": "నాకు వ్యవసాయం మరియు ట్రాక్టర్ నడపడం తెలుసు. నెల్లూరు దగ్గర పని కావాలి.",
+        "hypothesis": "నాకు వ్యవసాయం మరియు ట్రాక్టర్ నడపడం తెలుసు నెల్లూరు దగ్గర పని కావాలి",
+        "model_used": "ai4bharat-indicconformer-te-onnx-int8",
+        "wer": 0.0,
+        "cer": 0.0,
+        "native_script_ratio": 1.0,
+        "status": "ok",
+        "detected_language": "te",
+        "confidence_score": 0.9499,
+        "cold_latency_ms": 5367.94,
+        "warm_latency_ms": 1627.17
+      },
+      "kn": {
+        "reference": "ನನಗೆ ಕೃಷಿ ಮತ್ತು ಟ್ರ್ಯಾಕ್ಟರ್ ಚಾಲನೆ ಗೊತ್ತು. ಹೊಸದುರ್ಗ ಹತ್ತಿರ ಕೆಲಸ ಬೇಕು.",
+        "hypothesis": "ಕೃಷಿ ಮತ್ತು ಟ್ರ್ಯಾಕ್ಟರ್ ಚಾಲನೆ ಗೊತ್ತು ಹೊಸದುರ್ಗ ಹತ್ತಿರ ಕೆಲಸ ಬೇಕು",
+        "model_used": "ai4bharat-indicconformer-kn-onnx-int8",
+        "wer": 0.1,
+        "cer": 0.0758,
+        "native_script_ratio": 1.0,
+        "status": "ok",
+        "detected_language": "kn",
+        "confidence_score": 0.9024,
+        "cold_latency_ms": 5316.95,
+        "warm_latency_ms": 1833.41
+      },
+      "ml": {
+        "reference": "എനിക്ക് കൃഷിയും ട്രാക്ടർ ഓടിക്കലും അറിയാം. തൃശ്ശൂർ അടുത്ത് ജോലി വേണം.",
+        "hypothesis": "കൃഷിയും ട്രാക്ടർ ഓടിക്കലും അറിയാം തൃശൂർ അടുത്ത് ജോലി വേണം",
+        "model_used": "ai4bharat-indicconformer-ml-onnx-int8",
+        "wer": 0.2222,
+        "cer": 0.1493,
+        "native_script_ratio": 1.0,
+        "status": "ok",
+        "detected_language": "ml",
+        "confidence_score": 0.9348,
+        "cold_latency_ms": 4703.72,
+        "warm_latency_ms": 1225.21
+      },
+      "bn": {
+        "reference": "আমি কারখানার প্যাকেজিং কাজ জানি। হাওড়া এলাকায় কাজ চাই।",
+        "hypothesis": "কারখানার প্যাকেজিং কাজ জানি এলাকায় কাজ চাই",
+        "model_used": "ai4bharat-indicconformer-bn-onnx-int8",
+        "wer": 0.2222,
+        "cer": 0.2037,
+        "native_script_ratio": 1.0,
+        "status": "ok",
+        "detected_language": "bn",
+        "confidence_score": 0.9618,
+        "cold_latency_ms": 6975.37,
+        "warm_latency_ms": 2719.45
+      },
+      "mr": {
+        "reference": "मला इलेक्ट्रिशियन आणि प्लंबरचे काम येते. नागपूर जवळ काम हवे आहे.",
+        "hypothesis": "इलेक्ट्रिशिया आणि प्लंबरचे काम येते नाूरजवळ काम हवे आहे",
+        "model_used": "ai4bharat-indicconformer-mr-onnx-int8",
+        "wer": 0.3636,
+        "cer": 0.129,
+        "native_script_ratio": 1.0,
+        "status": "ok",
+        "detected_language": "mr",
+        "confidence_score": 0.931,
+        "cold_latency_ms": 9110.23,
+        "warm_latency_ms": 3721.09
+      },
+      "gu": {
+        "reference": "મને ઘરકામ અને સંભાળનું કામ આવડે છે. સુરત પાસે કામ જોઈએ છે.",
+        "hypothesis": "ઘરકામ અને સંભાળનું કામ આવડે છે સુરત પાસે કામ જોઈએ છે",
+        "model_used": "ai4bharat-indicconformer-gu-onnx-int8",
+        "wer": 0.0833,
+        "cer": 0.0714,
+        "native_script_ratio": 1.0,
+        "status": "ok",
+        "detected_language": "gu",
+        "confidence_score": 0.9338,
+        "cold_latency_ms": 9056.37,
+        "warm_latency_ms": 3750.36
+      }
+    },
+    "low_ram_whisper_fallback_te_model": "faster-whisper-small"
+  },
+  "synthetic_tamil_english_code_mixed": {
+    "is_synthetic": true,
+    "cases": [
+      {
+        "expected": "எனக்கு farming வேலை வேண்டும்.",
+        "transcript": "எனக்கு farming, வேலை வேண்டும்.",
+        "detected_language": "ta-en",
+        "preserves_both_scripts": true,
+        "extracted_skills": [
+          "farming"
+        ],
+        "extracted_categories": [
+          "Agriculture and farming"
+        ],
+        "extracted_emp_types": [],
+        "confidence": 0.6205,
+        "latency_ms": 5246.62
+      },
+      {
+        "expected": "எனக்கு factory job வேண்டும்.",
+        "transcript": "எனக்கு factory job வேலை வேண்டும்.",
+        "detected_language": "ta-en",
+        "preserves_both_scripts": true,
+        "extracted_skills": [
+          "factory work"
+        ],
+        "extracted_categories": [
+          "Factory and manufacturing"
+        ],
+        "extracted_emp_types": [],
+        "confidence": 0.5553,
+        "latency_ms": 5132.4
+      },
+      {
+        "expected": "I know tractor ஓட்டுவது.",
+        "transcript": "I know tractor. ஓட்டுவது…",
+        "detected_language": "ta-en",
+        "preserves_both_scripts": true,
+        "extracted_skills": [
+          "tractor operation"
+        ],
+        "extracted_categories": [
+          "Agriculture and farming"
+        ],
+        "extracted_emp_types": [],
+        "confidence": 0.5305,
+        "latency_ms": 4917.31
+      },
+      {
+        "expected": "எனக்கு daily wage work வேண்டும்.",
+        "transcript": "எனக்கு daily wage work வேலை வேண்டும்.",
+        "detected_language": "ta-en",
+        "preserves_both_scripts": true,
+        "extracted_skills": [],
+        "extracted_categories": [],
+        "extracted_emp_types": [
+          "daily_wage"
+        ],
+        "confidence": 0.571,
+        "latency_ms": 5055.59
+      }
+    ]
+  },
+  "public_real_human_speech_eval": {
+    "dataset": "google/fleurs (dev split, streamed tar|gz)",
+    "license": "CC-BY-4.0",
+    "data_origin": "public_real_human_speech",
+    "is_synthetic": false,
+    "languages": {
+      "en": {
+        "samples_evaluated": 2,
+        "mean_wer": 0.5333,
+        "mean_cer": 0.5064,
+        "mean_native_script_ratio": 0.5,
+        "mean_confidence": 0.3769,
+        "mean_latency_ms": 5521.73,
+        "examples": [
+          {
+            "file": "10010138729160973689.wav",
+            "reference": "When you call someone who is thousands of miles away, you are using a satellite.",
+            "hypothesis": "When you call someone who is thousands of miles away, you're using a satellite.",
+            "model_used": "faster-whisper-small",
+            "wer": 0.0667,
+            "cer": 0.0128,
+            "native_script_ratio": 1.0,
+            "whisper_auto_lang_id": "en",
+            "confidence": 0.7537,
+            "status": "ok"
+          },
+          {
+            "file": "10035998729701048400.wav",
+            "reference": "Now widely available throughout the archipelago, Javanese cuisine features an array of simply seasoned dishes, the predominant flavorings th",
+            "hypothesis": "",
+            "model_used": "faster-whisper-small",
+            "wer": 1.0,
+            "cer": 1.0,
+            "native_script_ratio": 0.0,
+            "whisper_auto_lang_id": "en",
+            "confidence": 0.0,
+            "status": "needs_repeat"
+          }
+        ]
+      },
+      "ta": {
+        "samples_evaluated": 2,
+        "mean_wer": 0.1268,
+        "mean_cer": 0.0273,
+        "mean_native_script_ratio": 1.0,
+        "mean_confidence": 0.9317,
+        "mean_latency_ms": 7936.49,
+        "examples": [
+          {
+            "file": "10105741974673023255.wav",
+            "reference": "இந்த விதிகள் திருத்தப்படுவதற்கு முன்னர் அனைத்து மாநிலங்களின் ஒருமித்த ஒப்புதலையும் கோரியது மற்றும் பெரும்பாலும் அவர்களின் பிரதிநிதிகள் அங்கு",
+            "hypothesis": "இந்த விதிகள் திருத்தப்படுவதற்கு முன்னர் அனைத்து மாநிலங்களின் ஒருமித்த ஒப்புதலை கோரியது மற்றும் பெரும்பாலும் அவர்களின் பிரதிநிதிகள் அங்கு இல்",
+            "model_used": "ai4bharat-indicconformer-ta-onnx-int8",
+            "wer": 0.087,
+            "cer": 0.0286,
+            "native_script_ratio": 1.0,
+            "whisper_auto_lang_id": null,
+            "confidence": 0.9569,
+            "status": "ok"
+          },
+          {
+            "file": "10229295588311841863.wav",
+            "reference": "கருத்து கேட்டபோது, \"விசாரணையின் போது மைக் அதிகளவு பேசுகிறார்.. நான் விசாரணைக்காக தயாராகி கொண்டிருந்ததால் அவர் கூறியதை நான் கேட்கவில்லை\", என்",
+            "hypothesis": "கருத்து கேட்டபோது விசாரணையின்பது மைக் அதிகளவு பேசுகிறார் நான் விசாரணைக்காக தயாராகிக் கொண்டிருந்ததால் அவர் கூறியதை நான் கேட்கவில்லை என்று மில",
+            "model_used": "ai4bharat-indicconformer-ta-onnx-int8",
+            "wer": 0.1667,
+            "cer": 0.0261,
+            "native_script_ratio": 1.0,
+            "whisper_auto_lang_id": null,
+            "confidence": 0.9066,
+            "status": "ok"
+          }
+        ]
+      },
+      "hi": {
+        "samples_evaluated": 2,
+        "mean_wer": 0.2315,
+        "mean_cer": 0.0707,
+        "mean_native_script_ratio": 1.0,
+        "mean_confidence": 0.9073,
+        "mean_latency_ms": 5799.26,
+        "examples": [
+          {
+            "file": "10003386135529782184.wav",
+            "reference": "मेजरकेन खाना, भूमध्य सागर में समान क्षेत्रों की तरह, रोटी, सब्जियों और मांस (विशेष रूप से सूअर का मांस) पर आधारित है, और जैतून के तेल का उपय",
+            "hypothesis": "मेजरकन खाना भूमध्यसागर में सान क्षेत्रों की तरह रोटी सब्जियों और मांस विशेष रूप से सुूअर का मांस पर आधारित है और जैतून के तेल का उपयोग करता ",
+            "model_used": "ai4bharat-indicconformer-hi-onnx-int8",
+            "wer": 0.1667,
+            "cer": 0.0278,
+            "native_script_ratio": 1.0,
+            "whisper_auto_lang_id": null,
+            "confidence": 0.909,
+            "status": "ok"
+          },
+          {
+            "file": "10028896103651079035.wav",
+            "reference": "वैज्ञानिकों का मानना है कि ओसेलोट्स गंध के द्वारा जानवरों का पीछा करते और खाते (शिकार) हैं, यह सूँघते हुए कि वे ज़मीन पर कहाँ रहे होंगे।",
+            "hypothesis": "वैज्ञानिकों का मानना है कि ओसे लोड् स् गध के द्वारा जानवरों का पीछा करते और खाते हैं यह सूनते हुए कि वह ज़मीन पर कहां रहे होंगे",
+            "model_used": "ai4bharat-indicconformer-hi-onnx-int8",
+            "wer": 0.2963,
+            "cer": 0.1136,
+            "native_script_ratio": 1.0,
+            "whisper_auto_lang_id": null,
+            "confidence": 0.9056,
+            "status": "ok"
+          }
+        ]
+      },
+      "te": {
+        "samples_evaluated": 2,
+        "mean_wer": 0.2406,
+        "mean_cer": 0.0385,
+        "mean_native_script_ratio": 1.0,
+        "mean_confidence": 0.9304,
+        "mean_latency_ms": 4234.66,
+        "examples": [
+          {
+            "file": "1011590415238839102.wav",
+            "reference": "చాలా సందర్భాల్లో, విదేశాల్లో ఒక గ్యాప్ ఇయర్ కోర్సులో చేరడం వల్ల మీ స్వంత దేశంలో తిరిగి ఉన్నత విద్యకు వెళ్లే మీ అవకాశాలను మెరుగుపరుచుకోవచ్చు.",
+            "hypothesis": "చాలా సందర్భాల్లో విదేశాల్లో ఒక గ్యాప్ ఇయర్ కోర్సులో చేరడం వల్ల మీ స్వంత దేశంలో తిరిగి ఉన్నత విద్యకు వెళ్ళే మీ అవకాశాలను మెరుగుపరుచుకోవచ్చు",
+            "model_used": "ai4bharat-indicconformer-te-onnx-int8",
+            "wer": 0.0526,
+            "cer": 0.0072,
+            "native_script_ratio": 1.0,
+            "whisper_auto_lang_id": null,
+            "confidence": 0.9534,
+            "status": "ok"
+          },
+          {
+            "file": "10153315959864382944.wav",
+            "reference": "అది నాకు అర్థం కాలేదు. ఖచ్చితంగా న్యాయం కాదు.",
+            "hypothesis": "అది నాకు అర్థం కాలేదుఖచ్చితంగా న్యాయము కాదు",
+            "model_used": "ai4bharat-indicconformer-te-onnx-int8",
+            "wer": 0.4286,
+            "cer": 0.0698,
+            "native_script_ratio": 1.0,
+            "whisper_auto_lang_id": null,
+            "confidence": 0.9074,
+            "status": "ok"
+          }
+        ]
+      },
+      "kn": {
+        "samples_evaluated": 2,
+        "mean_wer": 0.2364,
+        "mean_cer": 0.0666,
+        "mean_native_script_ratio": 1.0,
+        "mean_confidence": 0.9107,
+        "mean_latency_ms": 8372.0,
+        "examples": [
+          {
+            "file": "10042618008895891646.wav",
+            "reference": "ಸರಳ ಸುವಾಸನೆ ಭಕ್ಷ್ಯಗಳನ್ನು ಒದಗಿಸುವ ಜಾವಾನೀಸ್ ಪಾಕಪದ್ಧತಿಯನ್ನು ಈಗ ದ್ವೀಪಸಮೂಹದಾದ್ಯಂತ ವ್ಯಾಪಕವಾಗಿ ಬಳಸಲಾಗುತ್ತದೆ. ಜಾವಾನೀಸ್‌ನ ನೆಚ್ಚಿನ ಮಸಾಲೆಗಳು ಕಡಲೆಕಾಯಿ, ",
+            "hypothesis": "ಸರಳ ಸುವಾಸನ ಭಕ್ಷ್ಯ ಒದಗಿಸುವ ಜಾವಾನೀಸ್ ಪಾಕಪದ್ಧತಿಯನ್ನು ಈಗ ದ್ವೀಪ ಸಮೂಹದಾದ್ಯಂತ ವ್ಯಾಪಕವಾಗಿ ಬಳಸಲಾಗುತ್ತದೆ ಜಾವಾನೀಸ್ನ ನೆಚ್ಚಿನ ಮಸಾಲೆಗಳು ಕಡಲೆಕಾಯಿ ಮೆಣಸಿನಕಾಯ",
+            "model_used": "ai4bharat-indicconformer-kn-onnx-int8",
+            "wer": 0.2963,
+            "cer": 0.1004,
+            "native_script_ratio": 1.0,
+            "whisper_auto_lang_id": null,
+            "confidence": 0.9005,
+            "status": "ok"
+          },
+          {
+            "file": "10182398996502272326.wav",
+            "reference": "ಸ್ಥಳಕ್ಕೆ ಸಲ್ಲಬೇಕಾದ ಎಲ್ಲ ಘನತೆ, ಸಮಗ್ರತೆ ಮತ್ತು ಗೌರವವನ್ನು ದಯವಿಟ್ಟು ನೀಡಿ. ಹೋಲೋಕಾಸ್ಟ್ ಅಥವಾ  ನಾಜಿಗಳ ಬಗ್ಗೆ ಯಾವುದೇ ಜೋಕ್‌ಗಳನ್ನು ಮಾಡಬೇಡಿ.",
+            "hypothesis": "ಸ್ಥಳಕ್ಕೆ ಸಲ್ಲಬೇಕಾದ ಎಲ್ಲ ಘನತೆ ಸಮಗ್ರತೆ ಮತ್ತು ಗೌರವವನ್ನು ದಯವಿಟ್ಟು ನೀಡಿ ಹೋಲೋಕಾಸ್ಟ್ ಅಥವಾ ನಾಸಿಗಳ ಬಗ್ಗೆ ಯಾವುದೇ ಜೋಗಳನ್ನು ಮಾಡಬೇಡಿ",
+            "model_used": "ai4bharat-indicconformer-kn-onnx-int8",
+            "wer": 0.1765,
+            "cer": 0.0328,
+            "native_script_ratio": 1.0,
+            "whisper_auto_lang_id": null,
+            "confidence": 0.921,
+            "status": "ok"
+          }
+        ]
+      },
+      "ml": {
+        "samples_evaluated": 2,
+        "mean_wer": 0.4103,
+        "mean_cer": 0.0716,
+        "mean_native_script_ratio": 1.0,
+        "mean_confidence": 0.9014,
+        "mean_latency_ms": 8669.03,
+        "examples": [
+          {
+            "file": "10132261924607763748.wav",
+            "reference": "പോയിന്റ് മരിയനും ഫെയർ‌മോണ്ടും തമ്മിലുള്ള ദൂരം ഒറ്റപ്പെട്ട ബാക്ക്‌വുഡ് ഭൂപ്രദേശങ്ങളിലൂടെ കടന്നുപോകുന്ന ബഫല്ലോ-പിറ്റ്സ്ബർഗ് ഹൈവേയിലെ ഏറ്റവും വ",
+            "hypothesis": "പോയിൻറ് മരിയനും പേർമോണ്ടും തമ്മിലുള്ള ദൂരം ഒറ്റപ്പെട്ട ബാക്ക്വുഡ് ഭൂപ്രദേശങ്ങളിലൂടെ കടന്നുപോകുന്ന ബഫല്ലോ പെറ്റ്സ്ബർഗ് ഹൈവേയിലെ ഏറ്റവും വെല്ല",
+            "model_used": "ai4bharat-indicconformer-ml-onnx-int8",
+            "wer": 0.35,
+            "cer": 0.0466,
+            "native_script_ratio": 1.0,
+            "whisper_auto_lang_id": null,
+            "confidence": 0.9066,
+            "status": "ok"
+          },
+          {
+            "file": "10150508008933154143.wav",
+            "reference": "ഈ തത്വങ്ങള്‍ അഭിപ്രായപ്പെടുന്നത് ചില നിശ്ചിത ആവശ്യങ്ങള്‍ കൂടാതെ/അല്ലെങ്കില്‍ സ്വപങ്ങളുള്ളവരാണ്‌ അത് ആന്തരികവല്‍ക്കരിക്കുകയും പ്രായപൂര്‍ത്തിയ",
+            "hypothesis": "ഈ തത്വങ്ങൾ അഭിപ്രായപ്പെടുന്നത് ചില നിശ്ചിത ആവശ്യങ്ങൾ കൂടാതെ അല്ലെങ്കിൽ സ്വപ്നങ്ങളുള്ളവരാണ് അത് ആന്തരികവത്കരിക്കുകയും പ്രായപൂർത്തിയിലേക്ക് എത",
+            "model_used": "ai4bharat-indicconformer-ml-onnx-int8",
+            "wer": 0.4706,
+            "cer": 0.0966,
+            "native_script_ratio": 1.0,
+            "whisper_auto_lang_id": null,
+            "confidence": 0.8963,
+            "status": "ok"
+          }
+        ]
+      },
+      "bn": {
+        "samples_evaluated": 2,
+        "mean_wer": 0.2475,
+        "mean_cer": 0.0895,
+        "mean_native_script_ratio": 1.0,
+        "mean_confidence": 0.9081,
+        "mean_latency_ms": 5046.23,
+        "examples": [
+          {
+            "file": "10040842285215808423.wav",
+            "reference": "বাঁধের উপর 100 ফুট চওড়া একটি জায়গা থেকে জল ছিটকে বেরোচ্ছে।",
+            "hypothesis": "বাঁধ উপর একশো ফুট চওড়া একটি জায়গা থেকে জল ছিটকে বেরোচ্",
+            "model_used": "ai4bharat-indicconformer-bn-onnx-int8",
+            "wer": 0.2727,
+            "cer": 0.1356,
+            "native_script_ratio": 1.0,
+            "whisper_auto_lang_id": null,
+            "confidence": 0.8967,
+            "status": "ok"
+          },
+          {
+            "file": "10048936086716497230.wav",
+            "reference": "যদিও অধিকাংশ চিহ্ন শুধুমাত্র কাতালানে নির্দেশ করে কারণ এটি আইন এর মাধ্যমে প্রথম দাপ্তরিক ভাষা হিসাবে প্রতিষ্ঠিত হয়।",
+            "hypothesis": "যদিও অধিকাংশ চীহন শুধুমাত্র কাতালান নির্দেশ করে কারণ এটি আইনের মাধ্যমে প্রথম দাপ্তরিক ভাষা হিসাবে প্রতিষ্ঠিত হয়",
+            "model_used": "ai4bharat-indicconformer-bn-onnx-int8",
+            "wer": 0.2222,
+            "cer": 0.0435,
+            "native_script_ratio": 1.0,
+            "whisper_auto_lang_id": null,
+            "confidence": 0.9194,
+            "status": "ok"
+          }
+        ]
+      },
+      "mr": {
+        "samples_evaluated": 2,
+        "mean_wer": 0.2344,
+        "mean_cer": 0.0678,
+        "mean_native_script_ratio": 1.0,
+        "mean_confidence": 0.8897,
+        "mean_latency_ms": 5581.84,
+        "examples": [
+          {
+            "file": "10020154943353133064.wav",
+            "reference": "एखादी संस्था नाविन्यपूर्ण होण्यापूर्वी, त्यातील प्रमुखांनी नाविन्यतेची एक संस्कृती निर्माण केली पाहिजे तसेच ज्ञानाची देवाण-घेवाण आणि संस्थात",
+            "hypothesis": "एखादी संस्था नावीन्यपूर्ण होण्यापूर्वी त्यातील प्रामुख्याने नावीन्यतेची एक संस्कृती निर्माण केली पाहिजे तसेच ज्ञानाची देवाणघेवाण आणि संस्थात",
+            "model_used": "ai4bharat-indicconformer-mr-onnx-int8",
+            "wer": 0.2381,
+            "cer": 0.0497,
+            "native_script_ratio": 1.0,
+            "whisper_auto_lang_id": null,
+            "confidence": 0.916,
+            "status": "ok"
+          },
+          {
+            "file": "10023639670089300637.wav",
+            "reference": "तुम्ही अंधारामध्ये पिरॅमिड्स पाहू शकता आणि शो सुरू होण्यापूर्वी शांतपणे त्यांना न्याहाळू शकता.",
+            "hypothesis": "तुम्ही आधारांमध्ये पॅरामिड्स पाहू शकता आणि शो सुरू होण्यापूर्वी शांतपणे त्यांना नेहाळू शकता",
+            "model_used": "ai4bharat-indicconformer-mr-onnx-int8",
+            "wer": 0.2308,
+            "cer": 0.086,
+            "native_script_ratio": 1.0,
+            "whisper_auto_lang_id": null,
+            "confidence": 0.8633,
+            "status": "ok"
+          }
+        ]
+      },
+      "gu": {
+        "samples_evaluated": 2,
+        "mean_wer": 0.1146,
+        "mean_cer": 0.0223,
+        "mean_native_script_ratio": 1.0,
+        "mean_confidence": 0.9617,
+        "mean_latency_ms": 4574.8,
+        "examples": [
+          {
+            "file": "10105378935172238407.wav",
+            "reference": "તીબેટનો બૌદ્ધવાદ બુદ્ધનાં ઉપદેશો ઉપર આધારિત છે, પરંતુ તેનો પ્રેમના મહાયાન પંથ દ્વારા અને ભારતીય યોગની ઘણી બધી પ્રયુક્તિઓ દ્વારા વિસ્તાર કરવા",
+            "hypothesis": "તિબેટનો બૌદ્ધવાદ બૌદ્ધના ઉપદેશો પર આધારિત છે પરંતુ તેનો પ્રેમના મહયાન પંથ દ્વારા અને ભારતીય યોગની ઘણી બધી પ્રયુક્તિઓ દ્વારા વિસ્તાર કરવામાં ",
+            "model_used": "ai4bharat-indicconformer-gu-onnx-int8",
+            "wer": 0.1667,
+            "cer": 0.0331,
+            "native_script_ratio": 1.0,
+            "whisper_auto_lang_id": null,
+            "confidence": 0.9457,
+            "status": "ok"
+          },
+          {
+            "file": "10175145172467691870.wav",
+            "reference": "તમે પ્રવાહમાંથી બહાર આવો પછી, પાછા તરવું એ સામાન્ય રીતે હોય તેના કરતાં વધારે મુશ્કેલ નથી.",
+            "hypothesis": "તમે પ્રવાહમાંથી બહાર આવો પછી પાછા તરવું એ સામાન્ય રીતે હોય તેના કરતા વધારે મુશ્કેલ નથી",
+            "model_used": "ai4bharat-indicconformer-gu-onnx-int8",
+            "wer": 0.0625,
+            "cer": 0.0115,
+            "native_script_ratio": 1.0,
+            "whisper_auto_lang_id": null,
+            "confidence": 0.9778,
+            "status": "ok"
+          }
+        ]
+      }
+    }
+  },
+  "privacy_and_safety": {
+    "consent_required_by_default": true,
+    "raw_audio_retained": false,
+    "in_memory_processing": true
+  }
+}
