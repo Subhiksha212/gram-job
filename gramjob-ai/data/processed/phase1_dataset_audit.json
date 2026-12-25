@@ -1,0 +1,420 @@
+{
+  "environment": {
+    "pandas": "2.2.3",
+    "numpy": "2.3.5",
+    "sklearn": "1.5.1",
+    "sentence_transformers": "5.7.0",
+    "datasets": "4.8.4",
+    "huggingface_hub": "1.27.0",
+    "fastapi": "0.141.1",
+    "uvicorn": "0.52.1",
+    "joblib": "1.4.2",
+    "pytest": "8.0.2"
+  },
+  "role_radar_metadata": null,
+  "role_radar_files": [
+    {
+      "file": "benchmarks.json",
+      "rows": 25,
+      "columns": 10,
+      "column_names": [
+        "id",
+        "title",
+        "company",
+        "location",
+        "seniority_hint",
+        "role_family_hint",
+        "domain_hint",
+        "experience_years_hint",
+        "remote_hint",
+        "description"
+      ],
+      "missing_values": {},
+      "top_distributions": {
+        "location": {
+          "Bangalore, India": 7,
+          "Remote": 7,
+          "Mumbai, India": 2,
+          "Delhi, India (On-site)": 1,
+          "Hyderabad, India": 1,
+          "Pune, India": 1,
+          "Chennai, India": 1,
+          "Detroit, USA": 1,
+          "Bangalore, India (Hybrid)": 1,
+          "Singapore": 1
+        },
+        "seniority_hint": {
+          "Senior": 7,
+          "Junior": 7,
+          "Mid": 7,
+          "Staff": 4
+        },
+        "role_family_hint": {
+          "fullstack": 7,
+          "backend": 5,
+          "systems": 3,
+          "data": 3,
+          "devops": 2,
+          "frontend": 2,
+          "mobile": 2,
+          "non-tech": 1
+        }
+      }
+    },
+    {
+      "file": "gold_labels.json",
+      "rows": 108,
+      "columns": 13,
+      "column_names": [
+        "pair_id",
+        "skills",
+        "seniority",
+        "domain",
+        "location",
+        "composite",
+        "overqualified",
+        "reasoning",
+        "matches",
+        "gaps",
+        "job_family",
+        "strategy",
+        "review_status"
+      ],
+      "missing_values": {
+        "reasoning": 60,
+        "matches": 48,
+        "gaps": 48,
+        "job_family": 48,
+        "strategy": 48,
+        "review_status": 48
+      },
+      "top_distributions": {
+        "job_family": {
+          "frontend": 7,
+          "sales": 6,
+          "hr": 6,
+          "operations": 6,
+          "customer_success": 6,
+          "backend": 5,
+          "marketing": 5,
+          "finance": 5,
+          "product": 4,
+          "data": 4
+        }
+      }
+    },
+    {
+      "file": "phase2_labels.json",
+      "rows": 4945,
+      "columns": 11,
+      "column_names": [
+        "pair_id",
+        "skills",
+        "seniority",
+        "domain",
+        "location",
+        "composite",
+        "overqualified",
+        "matches",
+        "gaps",
+        "label_source",
+        "confidence"
+      ],
+      "missing_values": {},
+      "top_distributions": {
+        "label_source": {
+          "gemini-2.5-flash-lite+static": 4945
+        }
+      }
+    },
+    {
+      "file": "phase2_pairs.json",
+      "rows": 5000,
+      "columns": 7,
+      "column_names": [
+        "pair_id",
+        "profile_id",
+        "job_id",
+        "pair_type",
+        "profile_role_family",
+        "job_role_family",
+        "profile_seniority"
+      ],
+      "missing_values": {},
+      "top_distributions": {
+        "pair_type": {
+          "hard_negative": 2000,
+          "positive": 1500,
+          "negative": 1500
+        },
+        "profile_role_family": {
+          "fullstack": 667,
+          "mobile": 667,
+          "frontend": 663,
+          "devops": 645,
+          "backend": 629,
+          "non-tech": 626,
+          "data": 611,
+          "product": 492
+        },
+        "job_role_family": {
+          "fullstack": 733,
+          "backend": 657,
+          "mobile": 654,
+          "non-tech": 654,
+          "frontend": 635,
+          "devops": 615,
+          "data": 600,
+          "product": 452
+        },
+        "profile_seniority": {
+          "Junior": 1402,
+          "Senior": 1241,
+          "Staff": 1188,
+          "Mid": 1169
+        }
+      }
+    },
+    {
+      "file": "phase3_labels.json",
+      "rows": 22465,
+      "columns": 11,
+      "column_names": [
+        "pair_id",
+        "skills",
+        "seniority",
+        "domain",
+        "location",
+        "composite",
+        "overqualified",
+        "matches",
+        "gaps",
+        "label_source",
+        "confidence"
+      ],
+      "missing_values": {},
+      "top_distributions": {
+        "label_source": {
+          "gemini-2.5-flash-lite+static": 22465
+        }
+      }
+    },
+    {
+      "file": "phase3_pairs.json",
+      "rows": 5000,
+      "columns": 8,
+      "column_names": [
+        "pair_id",
+        "profile_id",
+        "job_id",
+        "pair_type",
+        "profile_role_family",
+        "job_role_family",
+        "profile_seniority",
+        "skill_overlap"
+      ],
+      "missing_values": {},
+      "top_distributions": {
+        "pair_type": {
+          "hard_negative": 2000,
+          "positive": 1500,
+          "negative": 1500
+        },
+        "profile_role_family": {
+          "devops": 553,
+          "data": 452,
+          "frontend": 441,
+          "backend": 397,
+          "fullstack": 366,
+          "product": 356,
+          "mobile": 349,
+          "finance": 341,
+          "sales": 333,
+          "hr": 330
+        },
+        "job_role_family": {
+          "data": 459,
+          "devops": 442,
+          "frontend": 416,
+          "backend": 389,
+          "fullstack": 367,
+          "mobile": 326,
+          "marketing": 325,
+          "finance": 314,
+          "operations": 309,
+          "product": 299
+        },
+        "profile_seniority": {
+          "Mid": 1782,
+          "Senior": 1422,
+          "Junior": 1041,
+          "Staff": 755
+        }
+      }
+    },
+    {
+      "file": "scraped_jobs.json",
+      "rows": 2500,
+      "columns": 16,
+      "column_names": [
+        "id",
+        "title",
+        "company",
+        "location",
+        "description",
+        "seniority_level",
+        "employment_type",
+        "job_function",
+        "industry",
+        "url",
+        "posted_at",
+        "scraped_at",
+        "role_family_hint",
+        "domain_hint",
+        "experience_years_hint",
+        "remote_hint"
+      ],
+      "missing_values": {
+        "location": 1,
+        "job_function": 7,
+        "posted_at": 2500,
+        "domain_hint": 2500,
+        "experience_years_hint": 2500
+      },
+      "top_distributions": {
+        "location": {
+          "Bengaluru, Karnataka, India": 354,
+          "Hyderabad, Telangana, India": 343,
+          "Mumbai, Maharashtra, India": 188,
+          "Mumbai Metropolitan Region": 184,
+          "Chennai, Tamil Nadu, India": 163,
+          "Pune Division, Maharashtra, India": 134,
+          "Ahmedabad, Gujarat, India": 133,
+          "Cincinnati, OH": 125,
+          "Jaipur, Rajasthan, India": 113,
+          "Kolkata, West Bengal, India": 94
+        },
+        "seniority_level": {
+          "Not Applicable": 969,
+          "Mid-Senior level": 562,
+          "Associate": 458,
+          "Director": 224,
+          "Entry level": 176,
+          "Internship": 100,
+          "Executive": 11
+        },
+        "employment_type": {
+          "Full-time": 2269,
+          "Contract": 104,
+          "Internship": 90,
+          "Part-time": 19,
+          "Volunteer": 16,
+          "Temporary": 1,
+          "Other": 1
+        },
+        "industry": {
+          "IT Services and IT Consulting": 523,
+          "Software Development": 184,
+          "Financial Services": 145,
+          "Technology, Information and Internet": 143,
+          "Business Consulting and Services": 91,
+          "Advertising Services": 71,
+          "Staffing and Recruiting": 59,
+          "Hospitals and Health Care": 39,
+          "Information Technology &amp; Services": 36,
+          "Retail": 33
+        },
+        "role_family_hint": {
+          "fullstack": 312,
+          "data": 244,
+          "backend": 235,
+          "operations": 196,
+          "product": 189,
+          "marketing": 181,
+          "hr": 169,
+          "frontend": 164,
+          "finance": 160,
+          "devops": 145
+        }
+      }
+    },
+    {
+      "file": "synthetic_profiles.json",
+      "rows": 640,
+      "columns": 11,
+      "column_names": [
+        "profile_id",
+        "roles",
+        "skills_primary",
+        "skills_secondary",
+        "experience_years",
+        "seniority",
+        "domains",
+        "preferences",
+        "career_intent",
+        "dealbreakers",
+        "data_origin"
+      ],
+      "missing_values": {
+        "data_origin": 438
+      },
+      "top_distributions": {
+        "seniority": {
+          "Mid": 269,
+          "Senior": 170,
+          "Junior": 107,
+          "Staff": 94
+        }
+      }
+    }
+  ],
+  "gramjob_target_categories": [
+    "Agriculture and farming",
+    "Hotel and catering",
+    "Household and domestic work",
+    "Factory and manufacturing",
+    "Construction and daily-wage work",
+    "Driving and delivery",
+    "Tailoring and handicrafts",
+    "Retail and sales",
+    "Office and administration",
+    "IT and software",
+    "Healthcare and support services",
+    "Government employment"
+  ],
+  "dataset_catalog": [
+    {
+      "name": "oksomu/role-radar-dataset",
+      "source": "Hugging Face",
+      "license": "Apache-2.0",
+      "commercial_use_allowed": true,
+      "provenance": "Mixed: 2,500 scraped real Indian job postings + 640 profiles (438 synthetic + 202 from public resumes) + LLM/rule-scored pairs + 108 human gold labels",
+      "languages": [
+        "English"
+      ],
+      "suitability_for_gramjob": "Good starting point for urban white-collar/tech/sales/ops matching and ranking metrics, but lacks rural, daily-wage, informal, and regional-language jobs."
+    },
+    {
+      "name": "muhammetakkurt/naukri-jobs-dataset",
+      "source": "Hugging Face",
+      "license": "CC-BY-NC-4.0",
+      "commercial_use_allowed": false,
+      "provenance": "Real scraped Indian job postings (Naukri.com)",
+      "languages": [
+        "English"
+      ],
+      "suitability_for_gramjob": "Non-commercial license (NC) prohibits commercial deployment; white-collar/urban bias. Inspected for reference only, excluded from commercial training."
+    },
+    {
+      "name": "India NCO-2015 (National Classification of Occupations) / Gokulakrishnxn/Jobs",
+      "source": "Ministry of Labour & Employment (GoI) / GitHub MIT wrapper",
+      "license": "Public sector framework / MIT (for GitHub JSON/CSV parser)",
+      "commercial_use_allowed": true,
+      "provenance": "Official Government of India occupational taxonomy aligned with ISCO-08",
+      "languages": [
+        "English (official codes map across Indian languages)"
+      ],
+      "suitability_for_gramjob": "Ideal backbone for language-independent occupation/skill identifiers across agriculture, construction, tailoring, domestic work, and services."
+    }
+  ]
+}
