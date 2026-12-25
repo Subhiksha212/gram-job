@@ -1,0 +1,1299 @@
+{
+  "is_synthetic": true,
+  "data_origin": "synthetic_gramjob_stress_v1",
+  "jobs": [
+    {
+      "job_id": "STR_JOB_AG1",
+      "title": "Paddy Harvesting & Irrigation Worker",
+      "description": "Daily wage farm worker for paddy harvesting, weeding, and irrigation.",
+      "responsibilities": "",
+      "category": "Agriculture and farming",
+      "required_skills": [
+        "harvesting",
+        "irrigation",
+        "farming"
+      ],
+      "preferred_skills": [],
+      "canonical_required_skills": [
+        "SKILL_AGRI_FARMING"
+      ],
+      "minimum_education": "none",
+      "requires_formal_education": false,
+      "required_experience_years": 0.0,
+      "employer_name": "Cauvery Delta Farmers Co-op",
+      "employer_verified": true,
+      "village_or_city": "Gingee",
+      "district": "Villupuram",
+      "state": "Tamil Nadu",
+      "pin_code": "604202",
+      "remote_allowed": false,
+      "salary_monthly_inr": null,
+      "daily_wage_inr": 650.0,
+      "employment_type": "daily_wage",
+      "working_hours": "6 AM - 2 PM",
+      "num_vacancies": 3,
+      "preferred_languages": [
+        "Tamil"
+      ],
+      "application_deadline": "2027-01-31",
+      "posted_via_voice": true,
+      "data_origin": "synthetic_gramjob_rural_v1",
+      "is_synthetic": true
+    },
+    {
+      "job_id": "STR_JOB_AG2",
+      "title": "Tractor & Farm Machinery Operator",
+      "description": "Operate tractor and rotavator for seasonal land preparation.",
+      "responsibilities": "",
+      "category": "Agriculture and farming",
+      "required_skills": [
+        "tractor operator",
+        "farming"
+      ],
+      "preferred_skills": [],
+      "canonical_required_skills": [
+        "SKILL_AGRI_TRACTOR_MACHINERY",
+        "SKILL_AGRI_FARMING"
+      ],
+      "minimum_education": "none",
+      "requires_formal_education": false,
+      "required_experience_years": 1.0,
+      "employer_name": "Kaveri Agro Farms",
+      "employer_verified": true,
+      "village_or_city": "Tindivanam",
+      "district": "Villupuram",
+      "state": "Tamil Nadu",
+      "pin_code": "604001",
+      "remote_allowed": false,
+      "salary_monthly_inr": null,
+      "daily_wage_inr": 800.0,
+      "employment_type": "contract",
+      "working_hours": "7 AM - 3 PM",
+      "num_vacancies": 3,
+      "preferred_languages": [
+        "Tamil"
+      ],
+      "application_deadline": "2027-01-31",
+      "posted_via_voice": true,
+      "data_origin": "synthetic_gramjob_rural_v1",
+      "is_synthetic": true
+    },
+    {
+      "job_id": "STR_JOB_CO1",
+      "title": "Building Mason & Brickwork Helper",
+      "description": "Brickwork, plastering, and site cleaning daily wage construction work.",
+      "responsibilities": "",
+      "category": "Construction and daily-wage work",
+      "required_skills": [
+        "mason",
+        "brickwork",
+        "site cleaning"
+      ],
+      "preferred_skills": [],
+      "canonical_required_skills": [
+        "SKILL_CONSTRUCTION_MASONRY"
+      ],
+      "minimum_education": "none",
+      "requires_formal_education": false,
+      "required_experience_years": 0.5,
+      "employer_name": "Sri Murugan Builders",
+      "employer_verified": true,
+      "village_or_city": "Kannalam",
+      "district": "Villupuram",
+      "state": "Tamil Nadu",
+      "pin_code": "604204",
+      "remote_allowed": false,
+      "salary_monthly_inr": null,
+      "daily_wage_inr": 800.0,
+      "employment_type": "daily_wage",
+      "working_hours": "8 AM - 5 PM",
+      "num_vacancies": 3,
+      "preferred_languages": [
+        "Tamil"
+      ],
+      "application_deadline": "2027-01-31",
+      "posted_via_voice": true,
+      "data_origin": "synthetic_gramjob_rural_v1",
+      "is_synthetic": true
+    },
+    {
+      "job_id": "STR_JOB_CO2",
+      "title": "House Wiring & Plumbing Technician",
+      "description": "Residential electrical wiring and plumbing pipe fitting.",
+      "responsibilities": "",
+      "category": "Construction and daily-wage work",
+      "required_skills": [
+        "electrical",
+        "plumbing"
+      ],
+      "preferred_skills": [],
+      "canonical_required_skills": [
+        "SKILL_ELECTRICAL_PLUMBING"
+      ],
+      "minimum_education": "none",
+      "requires_formal_education": false,
+      "required_experience_years": 1.0,
+      "employer_name": "Deccan Contractors",
+      "employer_verified": true,
+      "village_or_city": "Nagpur",
+      "district": "Nagpur",
+      "state": "Maharashtra",
+      "pin_code": "440001",
+      "remote_allowed": false,
+      "salary_monthly_inr": 18000.0,
+      "daily_wage_inr": null,
+      "employment_type": "full_time",
+      "working_hours": "9 AM - 6 PM",
+      "num_vacancies": 3,
+      "preferred_languages": [
+        "Marathi",
+        "Hindi"
+      ],
+      "application_deadline": "2027-01-31",
+      "posted_via_voice": true,
+      "data_origin": "synthetic_gramjob_rural_v1",
+      "is_synthetic": true
+    },
+    {
+      "job_id": "STR_JOB_HO1",
+      "title": "Dhaba & Hotel Cook",
+      "description": "Prepare meals, rotis, and curries for highway hotel.",
+      "responsibilities": "",
+      "category": "Hotel and catering",
+      "required_skills": [
+        "cook",
+        "catering"
+      ],
+      "preferred_skills": [],
+      "canonical_required_skills": [
+        "SKILL_COOKING_CATERING"
+      ],
+      "minimum_education": "none",
+      "requires_formal_education": false,
+      "required_experience_years": 1.0,
+      "employer_name": "Annapoorna Highway Hotel",
+      "employer_verified": true,
+      "village_or_city": "Dharmapuri",
+      "district": "Dharmapuri",
+      "state": "Tamil Nadu",
+      "pin_code": "636701",
+      "remote_allowed": false,
+      "salary_monthly_inr": 17000.0,
+      "daily_wage_inr": null,
+      "employment_type": "full_time",
+      "working_hours": "7 AM - 4 PM",
+      "num_vacancies": 3,
+      "preferred_languages": [
+        "Hindi",
+        "Tamil"
+      ],
+      "application_deadline": "2027-01-31",
+      "posted_via_voice": true,
+      "data_origin": "synthetic_gramjob_rural_v1",
+      "is_synthetic": true
+    },
+    {
+      "job_id": "STR_JOB_HO2",
+      "title": "Catering Kitchen Helper & Server",
+      "description": "Assist head cook and serve food at functions.",
+      "responsibilities": "",
+      "category": "Hotel and catering",
+      "required_skills": [
+        "kitchen helper",
+        "hotel server",
+        "catering"
+      ],
+      "preferred_skills": [],
+      "canonical_required_skills": [
+        "SKILL_COOKING_CATERING"
+      ],
+      "minimum_education": "none",
+      "requires_formal_education": false,
+      "required_experience_years": 0.0,
+      "employer_name": "Malabar Catering Guild",
+      "employer_verified": true,
+      "village_or_city": "Thrissur",
+      "district": "Thrissur",
+      "state": "Kerala",
+      "pin_code": "680001",
+      "remote_allowed": false,
+      "salary_monthly_inr": 13000.0,
+      "daily_wage_inr": null,
+      "employment_type": "temporary",
+      "working_hours": "8 AM - 6 PM",
+      "num_vacancies": 3,
+      "preferred_languages": [
+        "Malayalam"
+      ],
+      "application_deadline": "2027-01-31",
+      "posted_via_voice": true,
+      "data_origin": "synthetic_gramjob_rural_v1",
+      "is_synthetic": true
+    },
+    {
+      "job_id": "STR_JOB_HD1",
+      "title": "Home Care & Domestic Housekeeping",
+      "description": "House cleaning, sweeping, and elder care assistance.",
+      "responsibilities": "",
+      "category": "Household and domestic work",
+      "required_skills": [
+        "housekeeping",
+        "house cleaning",
+        "elder care"
+      ],
+      "preferred_skills": [],
+      "canonical_required_skills": [
+        "SKILL_HOUSEKEEPING_DOMESTIC"
+      ],
+      "minimum_education": "none",
+      "requires_formal_education": false,
+      "required_experience_years": 0.0,
+      "employer_name": "Verified Family Residence",
+      "employer_verified": true,
+      "village_or_city": "Nagercoil",
+      "district": "Kanyakumari",
+      "state": "Tamil Nadu",
+      "pin_code": "629001",
+      "remote_allowed": false,
+      "salary_monthly_inr": 11500.0,
+      "daily_wage_inr": null,
+      "employment_type": "full_time",
+      "working_hours": "8 AM - 4 PM",
+      "num_vacancies": 3,
+      "preferred_languages": [
+        "Tamil"
+      ],
+      "application_deadline": "2027-01-31",
+      "posted_via_voice": true,
+      "data_origin": "synthetic_gramjob_rural_v1",
+      "is_synthetic": true
+    },
+    {
+      "job_id": "STR_JOB_HD2",
+      "title": "Part-Time Childcare & Domestic Helper",
+      "description": "Morning domestic help and childcare support.",
+      "responsibilities": "",
+      "category": "Household and domestic work",
+      "required_skills": [
+        "childcare",
+        "domestic help"
+      ],
+      "preferred_skills": [],
+      "canonical_required_skills": [
+        "SKILL_HOUSEKEEPING_DOMESTIC"
+      ],
+      "minimum_education": "none",
+      "requires_formal_education": false,
+      "required_experience_years": 0.0,
+      "employer_name": "Verified Local Household",
+      "employer_verified": true,
+      "village_or_city": "Surat",
+      "district": "Surat",
+      "state": "Gujarat",
+      "pin_code": "395003",
+      "remote_allowed": false,
+      "salary_monthly_inr": 9500.0,
+      "daily_wage_inr": null,
+      "employment_type": "part_time",
+      "working_hours": "8 AM - 1 PM",
+      "num_vacancies": 3,
+      "preferred_languages": [
+        "Gujarati"
+      ],
+      "application_deadline": "2027-01-31",
+      "posted_via_voice": true,
+      "data_origin": "synthetic_gramjob_rural_v1",
+      "is_synthetic": true
+    },
+    {
+      "job_id": "STR_JOB_FA1",
+      "title": "Garment Factory Packaging & QC Helper",
+      "description": "Fold, inspect, and pack finished cotton shirts.",
+      "responsibilities": "",
+      "category": "Factory and manufacturing",
+      "required_skills": [
+        "packaging",
+        "quality check",
+        "factory"
+      ],
+      "preferred_skills": [],
+      "canonical_required_skills": [
+        "SKILL_FACTORY_PACKAGING_ASSEMBLY"
+      ],
+      "minimum_education": "none",
+      "requires_formal_education": false,
+      "required_experience_years": 0.0,
+      "employer_name": "Bengal Loom Works",
+      "employer_verified": true,
+      "village_or_city": "Howrah",
+      "district": "Howrah",
+      "state": "West Bengal",
+      "pin_code": "711101",
+      "remote_allowed": false,
+      "salary_monthly_inr": 13500.0,
+      "daily_wage_inr": null,
+      "employment_type": "full_time",
+      "working_hours": "9 AM - 6 PM",
+      "num_vacancies": 3,
+      "preferred_languages": [
+        "Bengali"
+      ],
+      "application_deadline": "2027-01-31",
+      "posted_via_voice": true,
+      "data_origin": "synthetic_gramjob_rural_v1",
+      "is_synthetic": true
+    },
+    {
+      "job_id": "STR_JOB_FA2",
+      "title": "CNC & Machine Operator",
+      "description": "Operate workshop lathe and metal assembly unit.",
+      "responsibilities": "",
+      "category": "Factory and manufacturing",
+      "required_skills": [
+        "machine operator",
+        "welder"
+      ],
+      "preferred_skills": [],
+      "canonical_required_skills": [
+        "SKILL_FACTORY_MACHINE_WELDING"
+      ],
+      "minimum_education": "iti_diploma",
+      "requires_formal_education": false,
+      "required_experience_years": 2.0,
+      "employer_name": "Precision Auto Parts",
+      "employer_verified": true,
+      "village_or_city": "Bengaluru",
+      "district": "Bengaluru Urban",
+      "state": "Karnataka",
+      "pin_code": "560058",
+      "remote_allowed": false,
+      "salary_monthly_inr": 22000.0,
+      "daily_wage_inr": null,
+      "employment_type": "permanent",
+      "working_hours": "8 AM - 5 PM",
+      "num_vacancies": 3,
+      "preferred_languages": [
+        "Kannada",
+        "Tamil"
+      ],
+      "application_deadline": "2027-01-31",
+      "posted_via_voice": true,
+      "data_origin": "synthetic_gramjob_rural_v1",
+      "is_synthetic": true
+    },
+    {
+      "job_id": "STR_JOB_DR1",
+      "title": "Local Two-Wheeler Grocery Delivery Rider",
+      "description": "Deliver groceries and parcels within town limits.",
+      "responsibilities": "",
+      "category": "Driving and delivery",
+      "required_skills": [
+        "delivery",
+        "two wheeler",
+        "driving"
+      ],
+      "preferred_skills": [],
+      "canonical_required_skills": [
+        "SKILL_DRIVING_DELIVERY"
+      ],
+      "minimum_education": "none",
+      "requires_formal_education": false,
+      "required_experience_years": 0.0,
+      "employer_name": "Nellai Express",
+      "employer_verified": true,
+      "village_or_city": "Tirunelveli",
+      "district": "Tirunelveli",
+      "state": "Tamil Nadu",
+      "pin_code": "627001",
+      "remote_allowed": false,
+      "salary_monthly_inr": 16000.0,
+      "daily_wage_inr": null,
+      "employment_type": "part_time",
+      "working_hours": "4 PM - 9 PM",
+      "num_vacancies": 3,
+      "preferred_languages": [
+        "Tamil"
+      ],
+      "application_deadline": "2027-01-31",
+      "posted_via_voice": true,
+      "data_origin": "synthetic_gramjob_rural_v1",
+      "is_synthetic": true
+    },
+    {
+      "job_id": "STR_JOB_DR2",
+      "title": "Auto & Light Commercial Van Driver",
+      "description": "Local goods transport and shop delivery driving.",
+      "responsibilities": "",
+      "category": "Driving and delivery",
+      "required_skills": [
+        "auto driver",
+        "van driver",
+        "loading"
+      ],
+      "preferred_skills": [],
+      "canonical_required_skills": [
+        "SKILL_DRIVING_DELIVERY"
+      ],
+      "minimum_education": "none",
+      "requires_formal_education": false,
+      "required_experience_years": 1.0,
+      "employer_name": "Vellore Traders",
+      "employer_verified": true,
+      "village_or_city": "Vellore",
+      "district": "Vellore",
+      "state": "Tamil Nadu",
+      "pin_code": "632001",
+      "remote_allowed": false,
+      "salary_monthly_inr": 18500.0,
+      "daily_wage_inr": null,
+      "employment_type": "full_time",
+      "working_hours": "8 AM - 6 PM",
+      "num_vacancies": 3,
+      "preferred_languages": [
+        "Tamil"
+      ],
+      "application_deadline": "2027-01-31",
+      "posted_via_voice": true,
+      "data_origin": "synthetic_gramjob_rural_v1",
+      "is_synthetic": true
+    },
+    {
+      "job_id": "STR_JOB_TA1",
+      "title": "Garment Tailor & Stitching Operator",
+      "description": "Operate sewing machine for cotton garments.",
+      "responsibilities": "",
+      "category": "Tailoring and handicrafts",
+      "required_skills": [
+        "tailoring",
+        "stitching",
+        "sewing machine"
+      ],
+      "preferred_skills": [],
+      "canonical_required_skills": [
+        "SKILL_TAILORING_HANDICRAFTS"
+      ],
+      "minimum_education": "none",
+      "requires_formal_education": false,
+      "required_experience_years": 0.5,
+      "employer_name": "Kongu Garments",
+      "employer_verified": true,
+      "village_or_city": "Tiruppur",
+      "district": "Tiruppur",
+      "state": "Tamil Nadu",
+      "pin_code": "641601",
+      "remote_allowed": false,
+      "salary_monthly_inr": 15000.0,
+      "daily_wage_inr": null,
+      "employment_type": "full_time",
+      "working_hours": "9 AM - 6 PM",
+      "num_vacancies": 3,
+      "preferred_languages": [
+        "Tamil"
+      ],
+      "application_deadline": "2027-01-31",
+      "posted_via_voice": true,
+      "data_origin": "synthetic_gramjob_rural_v1",
+      "is_synthetic": true
+    },
+    {
+      "job_id": "STR_JOB_TA2",
+      "title": "Handloom Weaving & Embroidery Artisan",
+      "description": "Traditional handloom weaving and embroidery piecework.",
+      "responsibilities": "",
+      "category": "Tailoring and handicrafts",
+      "required_skills": [
+        "weaving",
+        "embroidery",
+        "handicrafts"
+      ],
+      "preferred_skills": [],
+      "canonical_required_skills": [
+        "SKILL_TAILORING_HANDICRAFTS"
+      ],
+      "minimum_education": "none",
+      "requires_formal_education": false,
+      "required_experience_years": 1.0,
+      "employer_name": "Kanchipuram Weavers Society",
+      "employer_verified": true,
+      "village_or_city": "Kanchipuram",
+      "district": "Kanchipuram",
+      "state": "Tamil Nadu",
+      "pin_code": "631501",
+      "remote_allowed": false,
+      "salary_monthly_inr": 14500.0,
+      "daily_wage_inr": null,
+      "employment_type": "contract",
+      "working_hours": "9 AM - 5 PM",
+      "num_vacancies": 3,
+      "preferred_languages": [
+        "Tamil"
+      ],
+      "application_deadline": "2027-01-31",
+      "posted_via_voice": true,
+      "data_origin": "synthetic_gramjob_rural_v1",
+      "is_synthetic": true
+    },
+    {
+      "job_id": "STR_JOB_RE1",
+      "title": "Supermarket Counter Billing & Sales Helper",
+      "description": "Assist walk-in shoppers and manage billing counter.",
+      "responsibilities": "",
+      "category": "Retail and sales",
+      "required_skills": [
+        "shop sales",
+        "billing",
+        "store helper"
+      ],
+      "preferred_skills": [],
+      "canonical_required_skills": [
+        "SKILL_RETAIL_SALES"
+      ],
+      "minimum_education": "middle_or_high_school",
+      "requires_formal_education": false,
+      "required_experience_years": 0.0,
+      "employer_name": "Meenakshi Bazaar",
+      "employer_verified": true,
+      "village_or_city": "Madurai",
+      "district": "Madurai",
+      "state": "Tamil Nadu",
+      "pin_code": "625001",
+      "remote_allowed": false,
+      "salary_monthly_inr": 11000.0,
+      "daily_wage_inr": null,
+      "employment_type": "part_time",
+      "working_hours": "4 PM - 9 PM",
+      "num_vacancies": 3,
+      "preferred_languages": [
+        "Tamil",
+        "English"
+      ],
+      "application_deadline": "2027-01-31",
+      "posted_via_voice": true,
+      "data_origin": "synthetic_gramjob_rural_v1",
+      "is_synthetic": true
+    },
+    {
+      "job_id": "STR_JOB_HC1",
+      "title": "Clinic Ward & Patient Care Assistant",
+      "description": "Support nurses with patient care and ward hygiene.",
+      "responsibilities": "",
+      "category": "Healthcare and support services",
+      "required_skills": [
+        "patient care",
+        "nursing",
+        "hospital"
+      ],
+      "preferred_skills": [],
+      "canonical_required_skills": [
+        "SKILL_HEALTHCARE_SUPPORT"
+      ],
+      "minimum_education": "middle_or_high_school",
+      "requires_formal_education": false,
+      "required_experience_years": 0.5,
+      "employer_name": "Simhapuri Care Clinic",
+      "employer_verified": true,
+      "village_or_city": "Nellore",
+      "district": "SPSR Nellore",
+      "state": "Andhra Pradesh",
+      "pin_code": "524001",
+      "remote_allowed": false,
+      "salary_monthly_inr": 15000.0,
+      "daily_wage_inr": null,
+      "employment_type": "full_time",
+      "working_hours": "8 AM - 5 PM",
+      "num_vacancies": 3,
+      "preferred_languages": [
+        "Telugu"
+      ],
+      "application_deadline": "2027-01-31",
+      "posted_via_voice": true,
+      "data_origin": "synthetic_gramjob_rural_v1",
+      "is_synthetic": true
+    },
+    {
+      "job_id": "STR_JOB_OF1",
+      "title": "e-Sevai & Citizen Data Entry Assistant",
+      "description": "Help villagers fill online forms and maintain Excel records.",
+      "responsibilities": "",
+      "category": "Office and administration",
+      "required_skills": [
+        "e-sevai",
+        "data entry",
+        "excel"
+      ],
+      "preferred_skills": [],
+      "canonical_required_skills": [
+        "SKILL_OFFICE_ADMIN"
+      ],
+      "minimum_education": "higher_secondary",
+      "requires_formal_education": false,
+      "required_experience_years": 0.0,
+      "employer_name": "Delta Citizen CSC",
+      "employer_verified": true,
+      "village_or_city": "Kumbakonam",
+      "district": "Thanjavur",
+      "state": "Tamil Nadu",
+      "pin_code": "612001",
+      "remote_allowed": false,
+      "salary_monthly_inr": 14500.0,
+      "daily_wage_inr": null,
+      "employment_type": "contract",
+      "working_hours": "9:30 AM - 5:30 PM",
+      "num_vacancies": 3,
+      "preferred_languages": [
+        "Tamil",
+        "English"
+      ],
+      "application_deadline": "2027-01-31",
+      "posted_via_voice": false,
+      "data_origin": "synthetic_gramjob_rural_v1",
+      "is_synthetic": true
+    },
+    {
+      "job_id": "STR_JOB_IT1",
+      "title": "Junior Backend Python Developer",
+      "description": "Build FastAPI REST services and PostgreSQL queries.",
+      "responsibilities": "",
+      "category": "IT and software",
+      "required_skills": [
+        "Python",
+        "FastAPI",
+        "SQL",
+        "backend"
+      ],
+      "preferred_skills": [],
+      "canonical_required_skills": [
+        "SKILL_IT_SOFTWARE"
+      ],
+      "minimum_education": "graduate",
+      "requires_formal_education": true,
+      "required_experience_years": 1.0,
+      "employer_name": "Chola Tech",
+      "employer_verified": true,
+      "village_or_city": "Chennai",
+      "district": "Chennai",
+      "state": "Tamil Nadu",
+      "pin_code": "600028",
+      "remote_allowed": false,
+      "salary_monthly_inr": 40000.0,
+      "daily_wage_inr": null,
+      "employment_type": "full_time",
+      "working_hours": "9:30 AM - 6:30 PM",
+      "num_vacancies": 3,
+      "preferred_languages": [
+        "English"
+      ],
+      "application_deadline": "2027-01-31",
+      "posted_via_voice": false,
+      "data_origin": "synthetic_gramjob_rural_v1",
+      "is_synthetic": true
+    }
+  ],
+  "candidates": [
+    {
+      "candidate_id": "STR_CAND_AG",
+      "education_level": "none",
+      "practical_skills": [
+        "விவசாயம்",
+        "அறுவடை",
+        "நீர்ப்பாசனம்"
+      ],
+      "professional_skills": [],
+      "transferable_skills": [],
+      "canonical_skills": [
+        "SKILL_AGRI_FARMING"
+      ],
+      "experience_years": 0.5,
+      "previous_occupation": "Farm helper",
+      "preferred_job_categories": [
+        "Agriculture and farming"
+      ],
+      "preferred_employment_types": [
+        "daily_wage"
+      ],
+      "expected_salary_monthly_inr": 14000.0,
+      "village": "Gingee",
+      "district": "Villupuram",
+      "state": "Tamil Nadu",
+      "pin_code": "604202",
+      "preferred_working_distance_km": 15.0,
+      "mobility_mode": "nearby_towns",
+      "preferred_languages": [
+        "Tamil"
+      ],
+      "availability": "immediate",
+      "willing_to_relocate": false,
+      "needs_e_sevai_assistance": true,
+      "prefers_voice": true,
+      "needs_read_aloud": true,
+      "preferred_alert_channel": "e_sevai",
+      "data_origin": "synthetic_gramjob_rural_v1",
+      "is_synthetic": true
+    },
+    {
+      "candidate_id": "STR_CAND_CO",
+      "education_level": "none",
+      "practical_skills": [
+        "கொத்தனார்",
+        "brickwork",
+        "site cleaning"
+      ],
+      "professional_skills": [],
+      "transferable_skills": [],
+      "canonical_skills": [
+        "SKILL_CONSTRUCTION_MASONRY"
+      ],
+      "experience_years": 4.0,
+      "previous_occupation": "Mason",
+      "preferred_job_categories": [
+        "Construction and daily-wage work"
+      ],
+      "preferred_employment_types": [
+        "daily_wage"
+      ],
+      "expected_salary_monthly_inr": 18000.0,
+      "village": "Kannalam",
+      "district": "Villupuram",
+      "state": "Tamil Nadu",
+      "pin_code": "604204",
+      "preferred_working_distance_km": 15.0,
+      "mobility_mode": "strictly_local",
+      "preferred_languages": [
+        "Tamil"
+      ],
+      "availability": "immediate",
+      "willing_to_relocate": false,
+      "needs_e_sevai_assistance": true,
+      "prefers_voice": true,
+      "needs_read_aloud": true,
+      "preferred_alert_channel": "sms",
+      "data_origin": "synthetic_gramjob_rural_v1",
+      "is_synthetic": true
+    },
+    {
+      "candidate_id": "STR_CAND_HO_HI",
+      "education_level": "none",
+      "practical_skills": [
+        "खाना बनाना",
+        "रसोइया"
+      ],
+      "professional_skills": [],
+      "transferable_skills": [],
+      "canonical_skills": [
+        "SKILL_COOKING_CATERING"
+      ],
+      "experience_years": 2.0,
+      "previous_occupation": "रसोइया",
+      "preferred_job_categories": [
+        "Hotel and catering"
+      ],
+      "preferred_employment_types": [
+        "full_time"
+      ],
+      "expected_salary_monthly_inr": 16000.0,
+      "village": "Dharmapuri",
+      "district": "Dharmapuri",
+      "state": "Tamil Nadu",
+      "pin_code": "636701",
+      "preferred_working_distance_km": 20.0,
+      "mobility_mode": "nearby_towns",
+      "preferred_languages": [
+        "Hindi"
+      ],
+      "availability": "immediate",
+      "willing_to_relocate": false,
+      "needs_e_sevai_assistance": true,
+      "prefers_voice": true,
+      "needs_read_aloud": true,
+      "preferred_alert_channel": "whatsapp",
+      "data_origin": "synthetic_gramjob_rural_v1",
+      "is_synthetic": true
+    },
+    {
+      "candidate_id": "STR_CAND_HO_ML",
+      "education_level": "primary",
+      "practical_skills": [
+        "പാചകം",
+        "ഹോട്ടൽ ജോലി"
+      ],
+      "professional_skills": [],
+      "transferable_skills": [],
+      "canonical_skills": [
+        "SKILL_COOKING_CATERING"
+      ],
+      "experience_years": 0.0,
+      "previous_occupation": null,
+      "preferred_job_categories": [
+        "Hotel and catering"
+      ],
+      "preferred_employment_types": [
+        "temporary"
+      ],
+      "expected_salary_monthly_inr": 12000.0,
+      "village": "Thrissur",
+      "district": "Thrissur",
+      "state": "Kerala",
+      "pin_code": "680001",
+      "preferred_working_distance_km": 15.0,
+      "mobility_mode": "nearby_towns",
+      "preferred_languages": [
+        "Malayalam"
+      ],
+      "availability": "immediate",
+      "willing_to_relocate": false,
+      "needs_e_sevai_assistance": true,
+      "prefers_voice": true,
+      "needs_read_aloud": true,
+      "preferred_alert_channel": "whatsapp",
+      "data_origin": "synthetic_gramjob_rural_v1",
+      "is_synthetic": true
+    },
+    {
+      "candidate_id": "STR_CAND_HD_GU",
+      "education_level": "none",
+      "practical_skills": [
+        "ઘરકામ",
+        "સારસંભાળ"
+      ],
+      "professional_skills": [],
+      "transferable_skills": [],
+      "canonical_skills": [
+        "SKILL_HOUSEKEEPING_DOMESTIC"
+      ],
+      "experience_years": 1.0,
+      "previous_occupation": null,
+      "preferred_job_categories": [],
+      "preferred_employment_types": [],
+      "expected_salary_monthly_inr": null,
+      "village": "Surat",
+      "district": "Surat",
+      "state": "Gujarat",
+      "pin_code": null,
+      "preferred_working_distance_km": null,
+      "mobility_mode": "strictly_local",
+      "preferred_languages": [
+        "Gujarati"
+      ],
+      "availability": "immediate",
+      "willing_to_relocate": false,
+      "needs_e_sevai_assistance": true,
+      "prefers_voice": true,
+      "needs_read_aloud": true,
+      "preferred_alert_channel": "whatsapp",
+      "data_origin": "synthetic_gramjob_rural_v1",
+      "is_synthetic": true
+    },
+    {
+      "candidate_id": "STR_CAND_FA_BN",
+      "education_level": "primary",
+      "practical_skills": [
+        "প্যাকেজিং",
+        "কারখানার কাজ"
+      ],
+      "professional_skills": [],
+      "transferable_skills": [],
+      "canonical_skills": [
+        "SKILL_FACTORY_PACKAGING_ASSEMBLY"
+      ],
+      "experience_years": 1.5,
+      "previous_occupation": "Factory packer",
+      "preferred_job_categories": [
+        "Factory and manufacturing"
+      ],
+      "preferred_employment_types": [
+        "full_time"
+      ],
+      "expected_salary_monthly_inr": 13000.0,
+      "village": "Howrah",
+      "district": "Howrah",
+      "state": "West Bengal",
+      "pin_code": "711101",
+      "preferred_working_distance_km": 15.0,
+      "mobility_mode": "nearby_towns",
+      "preferred_languages": [
+        "Bengali"
+      ],
+      "availability": "immediate",
+      "willing_to_relocate": false,
+      "needs_e_sevai_assistance": true,
+      "prefers_voice": true,
+      "needs_read_aloud": true,
+      "preferred_alert_channel": "whatsapp",
+      "data_origin": "synthetic_gramjob_rural_v1",
+      "is_synthetic": true
+    },
+    {
+      "candidate_id": "STR_CAND_CO_MR",
+      "education_level": "middle_or_high_school",
+      "practical_skills": [
+        "इलेक्ट्रिशियन",
+        "प्लंबर"
+      ],
+      "professional_skills": [],
+      "transferable_skills": [],
+      "canonical_skills": [
+        "SKILL_ELECTRICAL_PLUMBING"
+      ],
+      "experience_years": 2.0,
+      "previous_occupation": "Wireman",
+      "preferred_job_categories": [
+        "Construction and daily-wage work"
+      ],
+      "preferred_employment_types": [
+        "full_time"
+      ],
+      "expected_salary_monthly_inr": 17000.0,
+      "village": "Nagpur",
+      "district": "Nagpur",
+      "state": "Maharashtra",
+      "pin_code": "440001",
+      "preferred_working_distance_km": 20.0,
+      "mobility_mode": "nearby_towns",
+      "preferred_languages": [
+        "Marathi"
+      ],
+      "availability": "immediate",
+      "willing_to_relocate": false,
+      "needs_e_sevai_assistance": true,
+      "prefers_voice": true,
+      "needs_read_aloud": true,
+      "preferred_alert_channel": "whatsapp",
+      "data_origin": "synthetic_gramjob_rural_v1",
+      "is_synthetic": true
+    },
+    {
+      "candidate_id": "STR_CAND_DR_TA",
+      "education_level": "higher_secondary",
+      "practical_skills": [
+        "டெலிவரி",
+        "வாகனம் ஓட்டுதல்"
+      ],
+      "professional_skills": [],
+      "transferable_skills": [],
+      "canonical_skills": [
+        "SKILL_DRIVING_DELIVERY"
+      ],
+      "experience_years": 0.5,
+      "previous_occupation": null,
+      "preferred_job_categories": [
+        "Driving and delivery"
+      ],
+      "preferred_employment_types": [
+        "part_time"
+      ],
+      "expected_salary_monthly_inr": 14000.0,
+      "village": "Tirunelveli",
+      "district": "Tirunelveli",
+      "state": "Tamil Nadu",
+      "pin_code": "627001",
+      "preferred_working_distance_km": 15.0,
+      "mobility_mode": "nearby_towns",
+      "preferred_languages": [
+        "Tamil"
+      ],
+      "availability": "immediate",
+      "willing_to_relocate": false,
+      "needs_e_sevai_assistance": true,
+      "prefers_voice": true,
+      "needs_read_aloud": true,
+      "preferred_alert_channel": "whatsapp",
+      "data_origin": "synthetic_gramjob_rural_v1",
+      "is_synthetic": true
+    },
+    {
+      "candidate_id": "STR_CAND_TA_TA",
+      "education_level": "none",
+      "practical_skills": [
+        "தையல்",
+        "நெசவு"
+      ],
+      "professional_skills": [],
+      "transferable_skills": [],
+      "canonical_skills": [
+        "SKILL_TAILORING_HANDICRAFTS"
+      ],
+      "experience_years": 3.0,
+      "previous_occupation": "தையல்காரர்",
+      "preferred_job_categories": [
+        "Tailoring and handicrafts"
+      ],
+      "preferred_employment_types": [
+        "full_time",
+        "contract"
+      ],
+      "expected_salary_monthly_inr": 14000.0,
+      "village": "Tiruppur",
+      "district": "Tiruppur",
+      "state": "Tamil Nadu",
+      "pin_code": "641601",
+      "preferred_working_distance_km": 30.0,
+      "mobility_mode": "nearby_towns",
+      "preferred_languages": [
+        "Tamil"
+      ],
+      "availability": "immediate",
+      "willing_to_relocate": false,
+      "needs_e_sevai_assistance": true,
+      "prefers_voice": true,
+      "needs_read_aloud": true,
+      "preferred_alert_channel": "whatsapp",
+      "data_origin": "synthetic_gramjob_rural_v1",
+      "is_synthetic": true
+    },
+    {
+      "candidate_id": "STR_CAND_FA_KN",
+      "education_level": "iti_diploma",
+      "practical_skills": [
+        "ಯಂತ್ರ ನಿರ್ವಾಹಕ",
+        "welder"
+      ],
+      "professional_skills": [],
+      "transferable_skills": [],
+      "canonical_skills": [
+        "SKILL_FACTORY_MACHINE_WELDING"
+      ],
+      "experience_years": 3.0,
+      "previous_occupation": "Machinist",
+      "preferred_job_categories": [
+        "Factory and manufacturing"
+      ],
+      "preferred_employment_types": [
+        "permanent",
+        "full_time"
+      ],
+      "expected_salary_monthly_inr": 21000.0,
+      "village": "Hosadurga",
+      "district": "Chitradurga",
+      "state": "Karnataka",
+      "pin_code": "577527",
+      "preferred_working_distance_km": 300.0,
+      "mobility_mode": "willing_to_relocate",
+      "preferred_languages": [
+        "Kannada"
+      ],
+      "availability": "immediate",
+      "willing_to_relocate": true,
+      "needs_e_sevai_assistance": true,
+      "prefers_voice": true,
+      "needs_read_aloud": true,
+      "preferred_alert_channel": "whatsapp",
+      "data_origin": "synthetic_gramjob_rural_v1",
+      "is_synthetic": true
+    },
+    {
+      "candidate_id": "STR_CAND_HC_TE",
+      "education_level": "middle_or_high_school",
+      "practical_skills": [
+        "ఆరోగ్య సేవ",
+        "నర్సింగ్"
+      ],
+      "professional_skills": [],
+      "transferable_skills": [],
+      "canonical_skills": [
+        "SKILL_HEALTHCARE_SUPPORT"
+      ],
+      "experience_years": 1.0,
+      "previous_occupation": "Ward helper",
+      "preferred_job_categories": [
+        "Healthcare and support services"
+      ],
+      "preferred_employment_types": [
+        "full_time"
+      ],
+      "expected_salary_monthly_inr": 14500.0,
+      "village": "Nellore",
+      "district": "SPSR Nellore",
+      "state": "Andhra Pradesh",
+      "pin_code": "524001",
+      "preferred_working_distance_km": 20.0,
+      "mobility_mode": "nearby_towns",
+      "preferred_languages": [
+        "Telugu"
+      ],
+      "availability": "immediate",
+      "willing_to_relocate": false,
+      "needs_e_sevai_assistance": true,
+      "prefers_voice": true,
+      "needs_read_aloud": true,
+      "preferred_alert_channel": "whatsapp",
+      "data_origin": "synthetic_gramjob_rural_v1",
+      "is_synthetic": true
+    },
+    {
+      "candidate_id": "STR_CAND_RE",
+      "education_level": "higher_secondary",
+      "practical_skills": [
+        "shop sales",
+        "billing"
+      ],
+      "professional_skills": [],
+      "transferable_skills": [],
+      "canonical_skills": [
+        "SKILL_RETAIL_SALES"
+      ],
+      "experience_years": 0.0,
+      "previous_occupation": null,
+      "preferred_job_categories": [
+        "Retail and sales"
+      ],
+      "preferred_employment_types": [
+        "part_time"
+      ],
+      "expected_salary_monthly_inr": 10000.0,
+      "village": "Madurai",
+      "district": "Madurai",
+      "state": "Tamil Nadu",
+      "pin_code": "625001",
+      "preferred_working_distance_km": 15.0,
+      "mobility_mode": "nearby_towns",
+      "preferred_languages": [
+        "Tamil",
+        "English"
+      ],
+      "availability": "immediate",
+      "willing_to_relocate": false,
+      "needs_e_sevai_assistance": true,
+      "prefers_voice": true,
+      "needs_read_aloud": true,
+      "preferred_alert_channel": "whatsapp",
+      "data_origin": "synthetic_gramjob_rural_v1",
+      "is_synthetic": true
+    },
+    {
+      "candidate_id": "STR_CAND_OF",
+      "education_level": "higher_secondary",
+      "practical_skills": [
+        "கணினி",
+        "e-sevai",
+        "data entry"
+      ],
+      "professional_skills": [
+        "excel"
+      ],
+      "transferable_skills": [],
+      "canonical_skills": [
+        "SKILL_OFFICE_ADMIN"
+      ],
+      "experience_years": 1.0,
+      "previous_occupation": "CSC trainee",
+      "preferred_job_categories": [
+        "Office and administration"
+      ],
+      "preferred_employment_types": [
+        "contract",
+        "full_time"
+      ],
+      "expected_salary_monthly_inr": 14000.0,
+      "village": "Kumbakonam",
+      "district": "Thanjavur",
+      "state": "Tamil Nadu",
+      "pin_code": "612001",
+      "preferred_working_distance_km": 15.0,
+      "mobility_mode": "nearby_towns",
+      "preferred_languages": [
+        "Tamil",
+        "English"
+      ],
+      "availability": "immediate",
+      "willing_to_relocate": false,
+      "needs_e_sevai_assistance": true,
+      "prefers_voice": true,
+      "needs_read_aloud": true,
+      "preferred_alert_channel": "whatsapp",
+      "data_origin": "synthetic_gramjob_rural_v1",
+      "is_synthetic": true
+    },
+    {
+      "candidate_id": "STR_CAND_IT",
+      "education_level": "graduate",
+      "practical_skills": [],
+      "professional_skills": [
+        "Python",
+        "FastAPI",
+        "SQL",
+        "backend"
+      ],
+      "transferable_skills": [],
+      "canonical_skills": [
+        "SKILL_IT_SOFTWARE"
+      ],
+      "experience_years": 1.5,
+      "previous_occupation": "Junior Dev",
+      "preferred_job_categories": [
+        "IT and software"
+      ],
+      "preferred_employment_types": [
+        "full_time"
+      ],
+      "expected_salary_monthly_inr": 38000.0,
+      "village": "Chennai",
+      "district": "Chennai",
+      "state": "Tamil Nadu",
+      "pin_code": "600028",
+      "preferred_working_distance_km": 30.0,
+      "mobility_mode": "nearby_towns",
+      "preferred_languages": [
+        "English",
+        "Tamil"
+      ],
+      "availability": "immediate",
+      "willing_to_relocate": false,
+      "needs_e_sevai_assistance": false,
+      "prefers_voice": false,
+      "needs_read_aloud": false,
+      "preferred_alert_channel": "whatsapp",
+      "data_origin": "synthetic_gramjob_rural_v1",
+      "is_synthetic": true
+    }
+  ],
+  "expected_relevant": {
+    "STR_CAND_AG": [
+      "STR_JOB_AG1",
+      "STR_JOB_AG2"
+    ],
+    "STR_CAND_CO": [
+      "STR_JOB_CO1"
+    ],
+    "STR_CAND_HO_HI": [
+      "STR_JOB_HO1",
+      "STR_JOB_HO2"
+    ],
+    "STR_CAND_HO_ML": [
+      "STR_JOB_HO1",
+      "STR_JOB_HO2"
+    ],
+    "STR_CAND_HD_GU": [
+      "STR_JOB_HD1",
+      "STR_JOB_HD2"
+    ],
+    "STR_CAND_FA_BN": [
+      "STR_JOB_FA1"
+    ],
+    "STR_CAND_CO_MR": [
+      "STR_JOB_CO2"
+    ],
+    "STR_CAND_DR_TA": [
+      "STR_JOB_DR1",
+      "STR_JOB_DR2"
+    ],
+    "STR_CAND_TA_TA": [
+      "STR_JOB_TA1",
+      "STR_JOB_TA2"
+    ],
+    "STR_CAND_FA_KN": [
+      "STR_JOB_FA2"
+    ],
+    "STR_CAND_HC_TE": [
+      "STR_JOB_HC1"
+    ],
+    "STR_CAND_RE": [
+      "STR_JOB_RE1"
+    ],
+    "STR_CAND_OF": [
+      "STR_JOB_OF1"
+    ],
+    "STR_CAND_IT": [
+      "STR_JOB_IT1"
+    ]
+  }
+}
