@@ -1,0 +1,268 @@
+{
+  "dataset_provenance": {
+    "train_pairs": 2478,
+    "val_pairs": 584,
+    "test_pairs": 535,
+    "gold_eval_isolated_pairs": 89,
+    "train_val_test_label_source": "gemini-2.5-flash-lite+static (LLM + deterministic rules)",
+    "gold_label_source": "Role Radar gold_labels.json (documented human-reviewed evaluation set; zero profile/pair overlap with train/val/test)",
+    "synthetic_data_separation": "Kept strictly separate in data/synthetic/; never mixed into training or real-world metrics."
+  },
+  "semantic_encoder": {
+    "requested_sentence_transformer": false,
+    "active_backend": "tfidf",
+    "model_card": {
+      "model_id": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+      "license": "Apache-2.0",
+      "commercial_use_allowed": true,
+      "approx_parameters": "118M",
+      "embedding_dim": 384,
+      "languages": "50+ including Hindi, Tamil, Telugu, Kannada, Malayalam, Bengali, Marathi, Gujarati, English",
+      "paid_api_required": false
+    },
+    "ablation_val_tfidf_only": null,
+    "ablation_val_with_sentence_transformer": null
+  },
+  "validation_model_selection": {
+    "ridge_l2": {
+      "pearson_r": 0.5486,
+      "mae": 5.08,
+      "num_eval_groups": 55,
+      "precision_at_5": 0.5503,
+      "recall_at_5": 0.8726,
+      "ndcg_at_5": 0.8615
+    },
+    "random_forest": {
+      "pearson_r": 0.5553,
+      "mae": 5.03,
+      "num_eval_groups": 55,
+      "precision_at_5": 0.5648,
+      "recall_at_5": 0.9032,
+      "ndcg_at_5": 0.8688
+    },
+    "gradient_boosting": {
+      "pearson_r": 0.5611,
+      "mae": 4.98,
+      "num_eval_groups": 55,
+      "precision_at_5": 0.5539,
+      "recall_at_5": 0.8817,
+      "ndcg_at_5": 0.8743
+    },
+    "hist_gradient_boosting": {
+      "pearson_r": 0.5442,
+      "mae": 5.07,
+      "num_eval_groups": 55,
+      "precision_at_5": 0.5503,
+      "recall_at_5": 0.8726,
+      "ndcg_at_5": 0.8646
+    }
+  },
+  "winning_model": {
+    "name": "gradient_boosting",
+    "artifact_path": "C:\\Users\\HP\\Downloads\\gramjob\\gramjob-ai\\models\\gramjob_ml_ranker.joblib",
+    "joblib_size_kb": 94.86,
+    "feature_extraction_time_s": 27.21,
+    "batch_predict_ms_test_535": 1.755,
+    "e2e_candidate_12_jobs_ms": 29.97
+  },
+  "split_comparisons": {
+    "validation_llm_labels": {
+      "baseline_keyword": {
+        "pearson_r": 0.341,
+        "mae": 45.61,
+        "num_eval_groups": 55,
+        "precision_at_5": 0.5539,
+        "recall_at_5": 0.8811,
+        "ndcg_at_5": 0.9146
+      },
+      "hybrid_phase3": {
+        "pearson_r": 0.4725,
+        "mae": 30.23,
+        "num_eval_groups": 55,
+        "precision_at_5": 0.5212,
+        "recall_at_5": 0.8106,
+        "ndcg_at_5": 0.7889
+      },
+      "ml_ranker_phase4": {
+        "pearson_r": 0.5611,
+        "mae": 4.98,
+        "num_eval_groups": 55,
+        "precision_at_5": 0.5539,
+        "recall_at_5": 0.8817,
+        "ndcg_at_5": 0.8743
+      }
+    },
+    "test_llm_labels": {
+      "baseline_keyword": {
+        "pearson_r": 0.4394,
+        "mae": 44.18,
+        "num_eval_groups": 51,
+        "precision_at_5": 0.5781,
+        "recall_at_5": 0.8822,
+        "ndcg_at_5": 0.9001
+      },
+      "hybrid_phase3": {
+        "pearson_r": 0.5021,
+        "mae": 29.29,
+        "num_eval_groups": 51,
+        "precision_at_5": 0.531,
+        "recall_at_5": 0.8109,
+        "ndcg_at_5": 0.7328
+      },
+      "ml_ranker_phase4": {
+        "pearson_r": 0.593,
+        "mae": 4.85,
+        "num_eval_groups": 51,
+        "precision_at_5": 0.5742,
+        "recall_at_5": 0.8711,
+        "ndcg_at_5": 0.824
+      }
+    },
+    "gold_eval_human_reviewed": {
+      "baseline_keyword": {
+        "pearson_r": 0.666,
+        "mae": 36.34,
+        "num_eval_groups": 43,
+        "precision_at_5": 0.8779,
+        "recall_at_5": 1.0,
+        "ndcg_at_5": 0.9657
+      },
+      "hybrid_phase3": {
+        "pearson_r": 0.4639,
+        "mae": 27.76,
+        "num_eval_groups": 43,
+        "precision_at_5": 0.8779,
+        "recall_at_5": 1.0,
+        "ndcg_at_5": 0.961
+      },
+      "ml_ranker_phase4": {
+        "pearson_r": 0.6328,
+        "mae": 6.81,
+        "num_eval_groups": 43,
+        "precision_at_5": 0.8779,
+        "recall_at_5": 1.0,
+        "ndcg_at_5": 0.9596
+      }
+    }
+  },
+  "test_category_wise_performance": {
+    "Construction and daily-wage work": {
+      "pairs": 9,
+      "baseline_mae": 49.44,
+      "hybrid_mae": 33.04,
+      "ml_mae": 3.51,
+      "ml_pearson_r": 0.7725
+    },
+    "Driving and delivery": {
+      "pairs": 6,
+      "baseline_mae": 40.33,
+      "hybrid_mae": 32.86,
+      "ml_mae": 6.87,
+      "ml_pearson_r": -0.2784
+    },
+    "Factory and manufacturing": {
+      "pairs": 51,
+      "baseline_mae": 44.04,
+      "hybrid_mae": 34.71,
+      "ml_mae": 4.97,
+      "ml_pearson_r": 0.6006
+    },
+    "Healthcare and support services": {
+      "pairs": 23,
+      "baseline_mae": 42.48,
+      "hybrid_mae": 33.73,
+      "ml_mae": 5.03,
+      "ml_pearson_r": 0.1636
+    },
+    "Hotel and catering": {
+      "pairs": 4,
+      "baseline_mae": 42.75,
+      "hybrid_mae": 37.44,
+      "ml_mae": 4.53,
+      "ml_pearson_r": 0.2538
+    },
+    "IT and software": {
+      "pairs": 253,
+      "baseline_mae": 39.8,
+      "hybrid_mae": 26.26,
+      "ml_mae": 4.82,
+      "ml_pearson_r": 0.6479
+    },
+    "Office and administration": {
+      "pairs": 122,
+      "baseline_mae": 48.84,
+      "hybrid_mae": 29.65,
+      "ml_mae": 4.78,
+      "ml_pearson_r": 0.4437
+    },
+    "Retail and sales": {
+      "pairs": 67,
+      "baseline_mae": 52.64,
+      "hybrid_mae": 33.15,
+      "ml_mae": 4.95,
+      "ml_pearson_r": 0.3892
+    }
+  },
+  "synthetic_fairness_and_multilingual_eval": {
+    "baseline_keyword": {
+      "all_synthetic_scenarios": {
+        "num_candidates": 10,
+        "precision_at_5": 0.16,
+        "recall_at_5": 0.8,
+        "ndcg_at_5": 0.75
+      },
+      "no_formal_education_subset": {
+        "num_candidates": 3,
+        "precision_at_5": 0.0667,
+        "recall_at_5": 0.3333,
+        "ndcg_at_5": 0.3333
+      },
+      "non_english_multilingual_subset": {
+        "num_candidates": 7,
+        "precision_at_5": 0.1429,
+        "recall_at_5": 0.7143,
+        "ndcg_at_5": 0.6429
+      }
+    },
+    "hybrid_phase3": {
+      "all_synthetic_scenarios": {
+        "num_candidates": 10,
+        "precision_at_5": 1.0,
+        "recall_at_5": 1.0,
+        "ndcg_at_5": 1.0
+      },
+      "no_formal_education_subset": {
+        "num_candidates": 3,
+        "precision_at_5": 1.0,
+        "recall_at_5": 1.0,
+        "ndcg_at_5": 1.0
+      },
+      "non_english_multilingual_subset": {
+        "num_candidates": 7,
+        "precision_at_5": 1.0,
+        "recall_at_5": 1.0,
+        "ndcg_at_5": 1.0
+      }
+    },
+    "ml_ranker_phase4": {
+      "all_synthetic_scenarios": {
+        "num_candidates": 10,
+        "precision_at_5": 0.95,
+        "recall_at_5": 1.0,
+        "ndcg_at_5": 1.0
+      },
+      "no_formal_education_subset": {
+        "num_candidates": 3,
+        "precision_at_5": 1.0,
+        "recall_at_5": 1.0,
+        "ndcg_at_5": 1.0
+      },
+      "non_english_multilingual_subset": {
+        "num_candidates": 7,
+        "precision_at_5": 1.0,
+        "recall_at_5": 1.0,
+        "ndcg_at_5": 1.0
+      }
+    }
+  }
+}
