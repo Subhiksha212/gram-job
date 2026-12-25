@@ -1,0 +1,896 @@
+{
+  "is_synthetic": true,
+  "data_origin": "synthetic_gramjob_negatives_v1",
+  "negative_pairs": [
+    {
+      "case_id": "NEG_LOC_01",
+      "negative_type": "same_location_unrelated_skills",
+      "candidate": {
+        "candidate_id": "NC_LOC_1",
+        "education_level": "none",
+        "practical_skills": [
+          "கொத்தனார்",
+          "brickwork"
+        ],
+        "professional_skills": [],
+        "transferable_skills": [],
+        "canonical_skills": [
+          "SKILL_CONSTRUCTION_MASONRY"
+        ],
+        "experience_years": 5.0,
+        "previous_occupation": "Mason",
+        "preferred_job_categories": [
+          "Construction and daily-wage work"
+        ],
+        "preferred_employment_types": [
+          "daily_wage"
+        ],
+        "expected_salary_monthly_inr": 16000.0,
+        "village": "Kannalam",
+        "district": "Villupuram",
+        "state": "Tamil Nadu",
+        "pin_code": "604204",
+        "preferred_working_distance_km": 15.0,
+        "mobility_mode": "strictly_local",
+        "preferred_languages": [
+          "Tamil"
+        ],
+        "availability": "immediate",
+        "willing_to_relocate": false,
+        "needs_e_sevai_assistance": true,
+        "prefers_voice": true,
+        "needs_read_aloud": true,
+        "preferred_alert_channel": "whatsapp",
+        "data_origin": "synthetic_gramjob_rural_v1",
+        "is_synthetic": true
+      },
+      "job": {
+        "job_id": "NJ_LOC_1",
+        "title": "Village e-Sevai Data Entry Operator",
+        "description": "Computer typing and Excel citizen form entry.",
+        "responsibilities": "",
+        "category": "Office and administration",
+        "required_skills": [
+          "e-sevai",
+          "data entry",
+          "excel"
+        ],
+        "preferred_skills": [],
+        "canonical_required_skills": [
+          "SKILL_OFFICE_ADMIN"
+        ],
+        "minimum_education": "higher_secondary",
+        "requires_formal_education": false,
+        "required_experience_years": 0.0,
+        "employer_name": "Kannalam CSC",
+        "employer_verified": true,
+        "village_or_city": "Kannalam",
+        "district": "Villupuram",
+        "state": "Tamil Nadu",
+        "pin_code": "604204",
+        "remote_allowed": false,
+        "salary_monthly_inr": 14000.0,
+        "daily_wage_inr": null,
+        "employment_type": "full_time",
+        "working_hours": "9 AM - 5 PM",
+        "num_vacancies": 3,
+        "preferred_languages": [
+          "Tamil"
+        ],
+        "application_deadline": "2027-01-31",
+        "posted_via_voice": true,
+        "data_origin": "synthetic_gramjob_rural_v1",
+        "is_synthetic": true
+      }
+    },
+    {
+      "case_id": "NEG_LOC_02",
+      "negative_type": "same_location_unrelated_skills",
+      "candidate": {
+        "candidate_id": "NC_LOC_2",
+        "education_level": "none",
+        "practical_skills": [
+          "தையல்",
+          "stitching"
+        ],
+        "professional_skills": [],
+        "transferable_skills": [],
+        "canonical_skills": [
+          "SKILL_TAILORING_HANDICRAFTS"
+        ],
+        "experience_years": 3.0,
+        "previous_occupation": "Tailor",
+        "preferred_job_categories": [
+          "Tailoring and handicrafts"
+        ],
+        "preferred_employment_types": [
+          "full_time"
+        ],
+        "expected_salary_monthly_inr": 14000.0,
+        "village": "Tiruppur",
+        "district": "Tiruppur",
+        "state": "Tamil Nadu",
+        "pin_code": "641601",
+        "preferred_working_distance_km": 20.0,
+        "mobility_mode": "nearby_towns",
+        "preferred_languages": [
+          "Tamil"
+        ],
+        "availability": "immediate",
+        "willing_to_relocate": false,
+        "needs_e_sevai_assistance": true,
+        "prefers_voice": true,
+        "needs_read_aloud": true,
+        "preferred_alert_channel": "whatsapp",
+        "data_origin": "synthetic_gramjob_rural_v1",
+        "is_synthetic": true
+      },
+      "job": {
+        "job_id": "NJ_LOC_2",
+        "title": "Light Commercial Van Driver",
+        "description": "Local shop transport and van delivery driving.",
+        "responsibilities": "",
+        "category": "Driving and delivery",
+        "required_skills": [
+          "van driver",
+          "delivery"
+        ],
+        "preferred_skills": [],
+        "canonical_required_skills": [
+          "SKILL_DRIVING_DELIVERY"
+        ],
+        "minimum_education": "none",
+        "requires_formal_education": false,
+        "required_experience_years": 1.0,
+        "employer_name": "Tiruppur Logistics",
+        "employer_verified": true,
+        "village_or_city": "Tiruppur",
+        "district": "Tiruppur",
+        "state": "Tamil Nadu",
+        "pin_code": "641601",
+        "remote_allowed": false,
+        "salary_monthly_inr": 17000.0,
+        "daily_wage_inr": null,
+        "employment_type": "full_time",
+        "working_hours": "8 AM - 6 PM",
+        "num_vacancies": 3,
+        "preferred_languages": [
+          "Tamil"
+        ],
+        "application_deadline": "2027-01-31",
+        "posted_via_voice": true,
+        "data_origin": "synthetic_gramjob_rural_v1",
+        "is_synthetic": true
+      }
+    },
+    {
+      "case_id": "NEG_EMP_01",
+      "negative_type": "same_employment_type_unrelated_skills",
+      "candidate": {
+        "candidate_id": "NC_EMP_1",
+        "education_level": "none",
+        "practical_skills": [
+          "கொத்தனார்",
+          "brickwork"
+        ],
+        "professional_skills": [],
+        "transferable_skills": [],
+        "canonical_skills": [
+          "SKILL_CONSTRUCTION_MASONRY"
+        ],
+        "experience_years": 4.0,
+        "previous_occupation": "Mason",
+        "preferred_job_categories": [
+          "Construction and daily-wage work"
+        ],
+        "preferred_employment_types": [
+          "daily_wage"
+        ],
+        "expected_salary_monthly_inr": 16000.0,
+        "village": "Kannalam",
+        "district": "Villupuram",
+        "state": "Tamil Nadu",
+        "pin_code": "604204",
+        "preferred_working_distance_km": 15.0,
+        "mobility_mode": "nearby_towns",
+        "preferred_languages": [
+          "Tamil"
+        ],
+        "availability": "immediate",
+        "willing_to_relocate": false,
+        "needs_e_sevai_assistance": true,
+        "prefers_voice": true,
+        "needs_read_aloud": true,
+        "preferred_alert_channel": "whatsapp",
+        "data_origin": "synthetic_gramjob_rural_v1",
+        "is_synthetic": true
+      },
+      "job": {
+        "job_id": "NJ_EMP_1",
+        "title": "Paddy Harvesting & Irrigation Worker",
+        "description": "Daily wage farm worker for paddy harvesting and irrigation.",
+        "responsibilities": "",
+        "category": "Agriculture and farming",
+        "required_skills": [
+          "harvesting",
+          "irrigation",
+          "farming"
+        ],
+        "preferred_skills": [],
+        "canonical_required_skills": [
+          "SKILL_AGRI_FARMING"
+        ],
+        "minimum_education": "none",
+        "requires_formal_education": false,
+        "required_experience_years": 0.0,
+        "employer_name": "Gingee Farms",
+        "employer_verified": true,
+        "village_or_city": "Gingee",
+        "district": "Villupuram",
+        "state": "Tamil Nadu",
+        "pin_code": "604202",
+        "remote_allowed": false,
+        "salary_monthly_inr": null,
+        "daily_wage_inr": 650.0,
+        "employment_type": "daily_wage",
+        "working_hours": "6 AM - 2 PM",
+        "num_vacancies": 3,
+        "preferred_languages": [
+          "Tamil"
+        ],
+        "application_deadline": "2027-01-31",
+        "posted_via_voice": true,
+        "data_origin": "synthetic_gramjob_rural_v1",
+        "is_synthetic": true
+      }
+    },
+    {
+      "case_id": "NEG_EMP_02",
+      "negative_type": "same_employment_type_unrelated_skills",
+      "candidate": {
+        "candidate_id": "NC_EMP_2",
+        "education_level": "higher_secondary",
+        "practical_skills": [
+          "shop sales",
+          "billing"
+        ],
+        "professional_skills": [],
+        "transferable_skills": [],
+        "canonical_skills": [
+          "SKILL_RETAIL_SALES"
+        ],
+        "experience_years": 1.0,
+        "previous_occupation": "Cashier",
+        "preferred_job_categories": [
+          "Retail and sales"
+        ],
+        "preferred_employment_types": [
+          "part_time"
+        ],
+        "expected_salary_monthly_inr": 10000.0,
+        "village": "Madurai",
+        "district": "Madurai",
+        "state": "Tamil Nadu",
+        "pin_code": "625001",
+        "preferred_working_distance_km": 15.0,
+        "mobility_mode": "nearby_towns",
+        "preferred_languages": [
+          "Tamil"
+        ],
+        "availability": "immediate",
+        "willing_to_relocate": false,
+        "needs_e_sevai_assistance": true,
+        "prefers_voice": true,
+        "needs_read_aloud": true,
+        "preferred_alert_channel": "whatsapp",
+        "data_origin": "synthetic_gramjob_rural_v1",
+        "is_synthetic": true
+      },
+      "job": {
+        "job_id": "NJ_EMP_2",
+        "title": "Two-Wheeler Parcel Delivery Rider",
+        "description": "Part-time parcel delivery riding in Madurai.",
+        "responsibilities": "",
+        "category": "Driving and delivery",
+        "required_skills": [
+          "delivery",
+          "two wheeler",
+          "driving"
+        ],
+        "preferred_skills": [],
+        "canonical_required_skills": [
+          "SKILL_DRIVING_DELIVERY"
+        ],
+        "minimum_education": "none",
+        "requires_formal_education": false,
+        "required_experience_years": 0.0,
+        "employer_name": "Madurai Express",
+        "employer_verified": true,
+        "village_or_city": "Madurai",
+        "district": "Madurai",
+        "state": "Tamil Nadu",
+        "pin_code": "625001",
+        "remote_allowed": false,
+        "salary_monthly_inr": 11000.0,
+        "daily_wage_inr": null,
+        "employment_type": "part_time",
+        "working_hours": "5 PM - 9 PM",
+        "num_vacancies": 3,
+        "preferred_languages": [
+          "Tamil"
+        ],
+        "application_deadline": "2027-01-31",
+        "posted_via_voice": true,
+        "data_origin": "synthetic_gramjob_rural_v1",
+        "is_synthetic": true
+      }
+    },
+    {
+      "case_id": "NEG_CAT_01",
+      "negative_type": "same_category_unrelated_practical_skills",
+      "candidate": {
+        "candidate_id": "NC_CAT_1",
+        "education_level": "primary",
+        "practical_skills": [
+          "প্যাকেজিং",
+          "কারখানার কাজ"
+        ],
+        "professional_skills": [],
+        "transferable_skills": [],
+        "canonical_skills": [
+          "SKILL_FACTORY_PACKAGING_ASSEMBLY"
+        ],
+        "experience_years": 1.5,
+        "previous_occupation": "Factory packer",
+        "preferred_job_categories": [
+          "Factory and manufacturing"
+        ],
+        "preferred_employment_types": [
+          "full_time"
+        ],
+        "expected_salary_monthly_inr": 13000.0,
+        "village": "Howrah",
+        "district": "Howrah",
+        "state": "West Bengal",
+        "pin_code": "711101",
+        "preferred_working_distance_km": 15.0,
+        "mobility_mode": "nearby_towns",
+        "preferred_languages": [
+          "Bengali"
+        ],
+        "availability": "immediate",
+        "willing_to_relocate": false,
+        "needs_e_sevai_assistance": true,
+        "prefers_voice": true,
+        "needs_read_aloud": true,
+        "preferred_alert_channel": "whatsapp",
+        "data_origin": "synthetic_gramjob_rural_v1",
+        "is_synthetic": true
+      },
+      "job": {
+        "job_id": "NJ_CAT_1",
+        "title": "CNC & Machine Operator",
+        "description": "Operate CNC lathe and metal welding workshop machine.",
+        "responsibilities": "",
+        "category": "Factory and manufacturing",
+        "required_skills": [
+          "machine operator",
+          "cnc",
+          "welder"
+        ],
+        "preferred_skills": [],
+        "canonical_required_skills": [
+          "SKILL_FACTORY_MACHINE_WELDING"
+        ],
+        "minimum_education": "iti_diploma",
+        "requires_formal_education": false,
+        "required_experience_years": 2.0,
+        "employer_name": "Howrah Engineering",
+        "employer_verified": true,
+        "village_or_city": "Howrah",
+        "district": "Howrah",
+        "state": "West Bengal",
+        "pin_code": "711101",
+        "remote_allowed": false,
+        "salary_monthly_inr": 22000.0,
+        "daily_wage_inr": null,
+        "employment_type": "full_time",
+        "working_hours": "8 AM - 5 PM",
+        "num_vacancies": 3,
+        "preferred_languages": [
+          "Bengali"
+        ],
+        "application_deadline": "2027-01-31",
+        "posted_via_voice": true,
+        "data_origin": "synthetic_gramjob_rural_v1",
+        "is_synthetic": true
+      }
+    },
+    {
+      "case_id": "NEG_CAT_02",
+      "negative_type": "same_category_unrelated_practical_skills",
+      "candidate": {
+        "candidate_id": "NC_CAT_2",
+        "education_level": "iti_diploma",
+        "practical_skills": [
+          "ಯಂತ್ರ ನಿರ್ವಾಹಕ",
+          "welder"
+        ],
+        "professional_skills": [],
+        "transferable_skills": [],
+        "canonical_skills": [
+          "SKILL_FACTORY_MACHINE_WELDING"
+        ],
+        "experience_years": 3.0,
+        "previous_occupation": "Machinist",
+        "preferred_job_categories": [
+          "Factory and manufacturing"
+        ],
+        "preferred_employment_types": [
+          "full_time"
+        ],
+        "expected_salary_monthly_inr": 20000.0,
+        "village": "Bengaluru",
+        "district": "Bengaluru Urban",
+        "state": "Karnataka",
+        "pin_code": "560058",
+        "preferred_working_distance_km": 25.0,
+        "mobility_mode": "nearby_towns",
+        "preferred_languages": [
+          "Kannada"
+        ],
+        "availability": "immediate",
+        "willing_to_relocate": false,
+        "needs_e_sevai_assistance": true,
+        "prefers_voice": true,
+        "needs_read_aloud": true,
+        "preferred_alert_channel": "whatsapp",
+        "data_origin": "synthetic_gramjob_rural_v1",
+        "is_synthetic": true
+      },
+      "job": {
+        "job_id": "NJ_CAT_2",
+        "title": "Garment Factory Packaging & QC Helper",
+        "description": "Fold, inspect, and pack finished cotton shirts.",
+        "responsibilities": "",
+        "category": "Factory and manufacturing",
+        "required_skills": [
+          "packaging",
+          "quality check"
+        ],
+        "preferred_skills": [],
+        "canonical_required_skills": [
+          "SKILL_FACTORY_PACKAGING_ASSEMBLY"
+        ],
+        "minimum_education": "none",
+        "requires_formal_education": false,
+        "required_experience_years": 0.0,
+        "employer_name": "Peenya Garment Unit",
+        "employer_verified": true,
+        "village_or_city": "Bengaluru",
+        "district": "Bengaluru Urban",
+        "state": "Karnataka",
+        "pin_code": "560058",
+        "remote_allowed": false,
+        "salary_monthly_inr": 13500.0,
+        "daily_wage_inr": null,
+        "employment_type": "full_time",
+        "working_hours": "9 AM - 6 PM",
+        "num_vacancies": 3,
+        "preferred_languages": [
+          "Kannada"
+        ],
+        "application_deadline": "2027-01-31",
+        "posted_via_voice": true,
+        "data_origin": "synthetic_gramjob_rural_v1",
+        "is_synthetic": true
+      }
+    },
+    {
+      "case_id": "NEG_CAT_03",
+      "negative_type": "same_category_unrelated_practical_skills",
+      "candidate": {
+        "candidate_id": "NC_CAT_3",
+        "education_level": "middle_or_high_school",
+        "practical_skills": [
+          "इलेक्ट्रिशियन",
+          "प्लंबर"
+        ],
+        "professional_skills": [],
+        "transferable_skills": [],
+        "canonical_skills": [
+          "SKILL_ELECTRICAL_PLUMBING"
+        ],
+        "experience_years": 2.0,
+        "previous_occupation": "Electrician",
+        "preferred_job_categories": [
+          "Construction and daily-wage work"
+        ],
+        "preferred_employment_types": [
+          "full_time"
+        ],
+        "expected_salary_monthly_inr": 17000.0,
+        "village": "Nagpur",
+        "district": "Nagpur",
+        "state": "Maharashtra",
+        "pin_code": "440001",
+        "preferred_working_distance_km": 20.0,
+        "mobility_mode": "nearby_towns",
+        "preferred_languages": [
+          "Marathi"
+        ],
+        "availability": "immediate",
+        "willing_to_relocate": false,
+        "needs_e_sevai_assistance": true,
+        "prefers_voice": true,
+        "needs_read_aloud": true,
+        "preferred_alert_channel": "whatsapp",
+        "data_origin": "synthetic_gramjob_rural_v1",
+        "is_synthetic": true
+      },
+      "job": {
+        "job_id": "NJ_CAT_3",
+        "title": "Building Mason & Plastering Worker",
+        "description": "Brickwork, mortar mixing, and wall plastering.",
+        "responsibilities": "",
+        "category": "Construction and daily-wage work",
+        "required_skills": [
+          "mason",
+          "brickwork",
+          "plastering"
+        ],
+        "preferred_skills": [],
+        "canonical_required_skills": [
+          "SKILL_CONSTRUCTION_MASONRY"
+        ],
+        "minimum_education": "none",
+        "requires_formal_education": false,
+        "required_experience_years": 1.0,
+        "employer_name": "Nagpur Civil Works",
+        "employer_verified": true,
+        "village_or_city": "Nagpur",
+        "district": "Nagpur",
+        "state": "Maharashtra",
+        "pin_code": "440001",
+        "remote_allowed": false,
+        "salary_monthly_inr": 18000.0,
+        "daily_wage_inr": null,
+        "employment_type": "full_time",
+        "working_hours": "8 AM - 5 PM",
+        "num_vacancies": 3,
+        "preferred_languages": [
+          "Marathi"
+        ],
+        "application_deadline": "2027-01-31",
+        "posted_via_voice": true,
+        "data_origin": "synthetic_gramjob_rural_v1",
+        "is_synthetic": true
+      }
+    },
+    {
+      "case_id": "NEG_WORD_01",
+      "negative_type": "similar_wording_different_responsibilities",
+      "candidate": {
+        "candidate_id": "NC_WORD_1",
+        "education_level": "none",
+        "practical_skills": [
+          "தையல்",
+          "நெசவு"
+        ],
+        "professional_skills": [],
+        "transferable_skills": [],
+        "canonical_skills": [
+          "SKILL_TAILORING_HANDICRAFTS"
+        ],
+        "experience_years": 3.0,
+        "previous_occupation": "தையல்காரர்",
+        "preferred_job_categories": [
+          "Tailoring and handicrafts"
+        ],
+        "preferred_employment_types": [
+          "full_time"
+        ],
+        "expected_salary_monthly_inr": 14000.0,
+        "village": "Tiruppur",
+        "district": "Tiruppur",
+        "state": "Tamil Nadu",
+        "pin_code": "641601",
+        "preferred_working_distance_km": 25.0,
+        "mobility_mode": "nearby_towns",
+        "preferred_languages": [
+          "Tamil"
+        ],
+        "availability": "immediate",
+        "willing_to_relocate": false,
+        "needs_e_sevai_assistance": true,
+        "prefers_voice": true,
+        "needs_read_aloud": true,
+        "preferred_alert_channel": "whatsapp",
+        "data_origin": "synthetic_gramjob_rural_v1",
+        "is_synthetic": true
+      },
+      "job": {
+        "job_id": "NJ_WORD_1",
+        "title": "Garment Factory Packaging & Dispatch Helper",
+        "description": "Fold, tag, and pack garment cartons for dispatch.",
+        "responsibilities": "",
+        "category": "Factory and manufacturing",
+        "required_skills": [
+          "packaging",
+          "quality check",
+          "dispatch"
+        ],
+        "preferred_skills": [],
+        "canonical_required_skills": [
+          "SKILL_FACTORY_PACKAGING_ASSEMBLY"
+        ],
+        "minimum_education": "none",
+        "requires_formal_education": false,
+        "required_experience_years": 0.0,
+        "employer_name": "Tiruppur Export Packing",
+        "employer_verified": true,
+        "village_or_city": "Tiruppur",
+        "district": "Tiruppur",
+        "state": "Tamil Nadu",
+        "pin_code": "641601",
+        "remote_allowed": false,
+        "salary_monthly_inr": 13000.0,
+        "daily_wage_inr": null,
+        "employment_type": "full_time",
+        "working_hours": "9 AM - 6 PM",
+        "num_vacancies": 3,
+        "preferred_languages": [
+          "Tamil"
+        ],
+        "application_deadline": "2027-01-31",
+        "posted_via_voice": true,
+        "data_origin": "synthetic_gramjob_rural_v1",
+        "is_synthetic": true
+      }
+    },
+    {
+      "case_id": "NEG_WORD_02",
+      "negative_type": "similar_wording_different_responsibilities",
+      "candidate": {
+        "candidate_id": "NC_WORD_2",
+        "education_level": "graduate",
+        "practical_skills": [],
+        "professional_skills": [
+          "Python",
+          "FastAPI",
+          "SQL",
+          "backend"
+        ],
+        "transferable_skills": [],
+        "canonical_skills": [
+          "SKILL_IT_SOFTWARE"
+        ],
+        "experience_years": 2.0,
+        "previous_occupation": "Software Engineer",
+        "preferred_job_categories": [
+          "IT and software"
+        ],
+        "preferred_employment_types": [
+          "full_time"
+        ],
+        "expected_salary_monthly_inr": 40000.0,
+        "village": "Chennai",
+        "district": "Chennai",
+        "state": "Tamil Nadu",
+        "pin_code": "600028",
+        "preferred_working_distance_km": 25.0,
+        "mobility_mode": "nearby_towns",
+        "preferred_languages": [
+          "English"
+        ],
+        "availability": "immediate",
+        "willing_to_relocate": false,
+        "needs_e_sevai_assistance": true,
+        "prefers_voice": true,
+        "needs_read_aloud": true,
+        "preferred_alert_channel": "whatsapp",
+        "data_origin": "synthetic_gramjob_rural_v1",
+        "is_synthetic": true
+      },
+      "job": {
+        "job_id": "NJ_WORD_2",
+        "title": "Transport Logistics Delivery Van Driver",
+        "description": "Drive delivery van for logistics parcel transport.",
+        "responsibilities": "",
+        "category": "Driving and delivery",
+        "required_skills": [
+          "van driver",
+          "delivery",
+          "delivery logistics"
+        ],
+        "preferred_skills": [],
+        "canonical_required_skills": [
+          "SKILL_DRIVING_DELIVERY"
+        ],
+        "minimum_education": "none",
+        "requires_formal_education": false,
+        "required_experience_years": 1.0,
+        "employer_name": "Chennai Logistics",
+        "employer_verified": true,
+        "village_or_city": "Chennai",
+        "district": "Chennai",
+        "state": "Tamil Nadu",
+        "pin_code": "600028",
+        "remote_allowed": false,
+        "salary_monthly_inr": 18000.0,
+        "daily_wage_inr": null,
+        "employment_type": "full_time",
+        "working_hours": "8 AM - 6 PM",
+        "num_vacancies": 3,
+        "preferred_languages": [
+          "Tamil"
+        ],
+        "application_deadline": "2027-01-31",
+        "posted_via_voice": true,
+        "data_origin": "synthetic_gramjob_rural_v1",
+        "is_synthetic": true
+      }
+    },
+    {
+      "case_id": "NEG_WORD_03",
+      "negative_type": "similar_wording_different_responsibilities",
+      "candidate": {
+        "candidate_id": "NC_WORD_3",
+        "education_level": "higher_secondary",
+        "practical_skills": [
+          "hospital",
+          "patient care",
+          "nursing"
+        ],
+        "professional_skills": [],
+        "transferable_skills": [],
+        "canonical_skills": [
+          "SKILL_HEALTHCARE_SUPPORT"
+        ],
+        "experience_years": 2.0,
+        "previous_occupation": "Ward assistant",
+        "preferred_job_categories": [
+          "Healthcare and support services"
+        ],
+        "preferred_employment_types": [
+          "full_time"
+        ],
+        "expected_salary_monthly_inr": 15000.0,
+        "village": "Nellore",
+        "district": "SPSR Nellore",
+        "state": "Andhra Pradesh",
+        "pin_code": "524001",
+        "preferred_working_distance_km": 20.0,
+        "mobility_mode": "nearby_towns",
+        "preferred_languages": [
+          "Telugu"
+        ],
+        "availability": "immediate",
+        "willing_to_relocate": false,
+        "needs_e_sevai_assistance": true,
+        "prefers_voice": true,
+        "needs_read_aloud": true,
+        "preferred_alert_channel": "whatsapp",
+        "data_origin": "synthetic_gramjob_rural_v1",
+        "is_synthetic": true
+      },
+      "job": {
+        "job_id": "NJ_WORD_3",
+        "title": "Hospital Front Desk Billing & Excel Clerk",
+        "description": "Hospital counter billing, Excel reports, and computer data entry.",
+        "responsibilities": "",
+        "category": "Office and administration",
+        "required_skills": [
+          "billing",
+          "excel",
+          "data entry"
+        ],
+        "preferred_skills": [],
+        "canonical_required_skills": [
+          "SKILL_HEALTHCARE_SUPPORT",
+          "SKILL_RETAIL_SALES",
+          "SKILL_OFFICE_ADMIN"
+        ],
+        "minimum_education": "higher_secondary",
+        "requires_formal_education": false,
+        "required_experience_years": 1.0,
+        "employer_name": "Nellore Multi-Care Hospital",
+        "employer_verified": true,
+        "village_or_city": "Nellore",
+        "district": "SPSR Nellore",
+        "state": "Andhra Pradesh",
+        "pin_code": "524001",
+        "remote_allowed": false,
+        "salary_monthly_inr": 15000.0,
+        "daily_wage_inr": null,
+        "employment_type": "full_time",
+        "working_hours": "9 AM - 5 PM",
+        "num_vacancies": 3,
+        "preferred_languages": [
+          "Telugu",
+          "English"
+        ],
+        "application_deadline": "2027-01-31",
+        "posted_via_voice": true,
+        "data_origin": "synthetic_gramjob_rural_v1",
+        "is_synthetic": true
+      }
+    }
+  ],
+  "no_match_candidates": [
+    {
+      "candidate_id": "NM_POTTERY",
+      "education_level": "none",
+      "practical_skills": [
+        "pottery",
+        "clay craft"
+      ],
+      "professional_skills": [],
+      "transferable_skills": [],
+      "canonical_skills": [],
+      "experience_years": 5.0,
+      "previous_occupation": "Potter",
+      "preferred_job_categories": [
+        "Tailoring and handicrafts"
+      ],
+      "preferred_employment_types": [
+        "full_time"
+      ],
+      "expected_salary_monthly_inr": 12000.0,
+      "village": "Villupuram",
+      "district": "Villupuram",
+      "state": "Tamil Nadu",
+      "pin_code": "605602",
+      "preferred_working_distance_km": 20.0,
+      "mobility_mode": "nearby_towns",
+      "preferred_languages": [
+        "Tamil"
+      ],
+      "availability": "immediate",
+      "willing_to_relocate": false,
+      "needs_e_sevai_assistance": true,
+      "prefers_voice": true,
+      "needs_read_aloud": true,
+      "preferred_alert_channel": "whatsapp",
+      "data_origin": "synthetic_gramjob_rural_v1",
+      "is_synthetic": true
+    },
+    {
+      "candidate_id": "NM_FISHING",
+      "education_level": "none",
+      "practical_skills": [
+        "deep sea fishing",
+        "net mending"
+      ],
+      "professional_skills": [],
+      "transferable_skills": [],
+      "canonical_skills": [],
+      "experience_years": 6.0,
+      "previous_occupation": "Fisherman",
+      "preferred_job_categories": [
+        "Agriculture and farming"
+      ],
+      "preferred_employment_types": [
+        "daily_wage"
+      ],
+      "expected_salary_monthly_inr": 15000.0,
+      "village": "Nagapattinam",
+      "district": "Nagapattinam",
+      "state": "Tamil Nadu",
+      "pin_code": "611001",
+      "preferred_working_distance_km": 15.0,
+      "mobility_mode": "strictly_local",
+      "preferred_languages": [
+        "Tamil"
+      ],
+      "availability": "immediate",
+      "willing_to_relocate": false,
+      "needs_e_sevai_assistance": true,
+      "prefers_voice": true,
+      "needs_read_aloud": true,
+      "preferred_alert_channel": "whatsapp",
+      "data_origin": "synthetic_gramjob_rural_v1",
+      "is_synthetic": true
+    }
+  ]
+}
