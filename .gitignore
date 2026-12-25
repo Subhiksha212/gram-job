@@ -1,0 +1,32 @@
+# Python & testing caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.venv/
+venv/
+.env
+
+# Hugging Face & local caches
+**/.cache/
+*.lock
+*.metadata
+
+# Raw survey data (may contain personal information; keep local only)
+gramjob-ai/data/raw/surveys/
+
+# Large pretrained model weights (exceed GitHub 100 MB limit; re-download via scripts)
+gramjob-ai/models/paraphrase-multilingual-MiniLM-L12-v2/
+gramjob-ai/models/voice/
+
+# Temporary audio / media recordings
+*.wav
+*.mp3
+*.m4a
+*.flac
+*.ogg
+*.webm
+
+# OS files
+.DS_Store
+Thumbs.db
