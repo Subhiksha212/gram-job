@@ -1,0 +1,1048 @@
+{
+  "workbook_inspection": {
+    "source_file": "survey_raw_from_attachment.json",
+    "source_mode": "attachment_snapshot_json",
+    "sheet_names": [
+      "Form Responses 1"
+    ],
+    "total_columns": 38,
+    "column_names": [
+      "Timestamp",
+      "Do you agree to participate in this survey?",
+      "Who is filling out this form?",
+      "Which group best describes you?",
+      "Age group",
+      "Gender (Optional)",
+      "Highest educational qualification",
+      "Village / Town / Panchayat name",
+      "What is your current employment status?",
+      "If you are unemployed or seeking work, how long have you been looking?",
+      "What difficulties do you face when searching for a job?",
+      "Are you interested in working locally (in or near your village)?",
+      "What skills do you currently have?",
+      "What type of job do you prefer?",
+      "Which job sector do you prefer?",
+      "Are you interested in free or low-cost skill-development training?",
+      "Do you have access to a smartphone?",
+      "How is the internet connection in your area?",
+      "How easily can you read and understand information on a mobile phone?",
+      "Can you use a smartphone on your own?",
+      "Would you need help from a family member, volunteer, or e-Sevai centre to register for jobs on an app?",
+      "Which language do you prefer for job information?",
+      "Do you prefer speaking (voice) instead of typing when using a phone?",
+      "Would you like the app to read job details aloud to you?",
+      "Would you use a voice-based job search feature (speaking what job you want)?",
+      "Would large, picture-based buttons (icons for jobs like driving, farming, tailoring) help you use the app easily?",
+      "Would simple step-by-step audio instructions make the app easier to use?",
+      "How do you currently hear about job openings?",
+      "How would you prefer to receive new job alerts?",
+      "Are you interested in receiving personalised job alerts matched to your skills and village?",
+      "Do you think a platform like GramJob would be useful for your village?",
+      "What extra support do you need to find a good job?",
+      "Do you have any suggestions to make GramJob better?",
+      "Type of business / work",
+      "What difficulties do you face when hiring local workers?",
+      "What types of workers do you currently need (or regularly hire)?",
+      "How would you prefer to post a job vacancy on GramJob?",
+      "Any suggestions for how GramJob can help local employers?"
+    ],
+    "total_raw_responses": 85,
+    "missing_values_per_column": {
+      "Timestamp": 0,
+      "Do you agree to participate in this survey?": 0,
+      "Who is filling out this form?": 0,
+      "Which group best describes you?": 0,
+      "Age group": 15,
+      "Gender (Optional)": 15,
+      "Highest educational qualification": 15,
+      "Village / Town / Panchayat name": 15,
+      "What is your current employment status?": 15,
+      "If you are unemployed or seeking work, how long have you been looking?": 23,
+      "What difficulties do you face when searching for a job?": 24,
+      "Are you interested in working locally (in or near your village)?": 15,
+      "What skills do you currently have?": 18,
+      "What type of job do you prefer?": 15,
+      "Which job sector do you prefer?": 20,
+      "Are you interested in free or low-cost skill-development training?": 16,
+      "Do you have access to a smartphone?": 15,
+      "How is the internet connection in your area?": 15,
+      "How easily can you read and understand information on a mobile phone?": 15,
+      "Can you use a smartphone on your own?": 15,
+      "Would you need help from a family member, volunteer, or e-Sevai centre to register for jobs on an app?": 17,
+      "Which language do you prefer for job information?": 15,
+      "Do you prefer speaking (voice) instead of typing when using a phone?": 15,
+      "Would you like the app to read job details aloud to you?": 15,
+      "Would you use a voice-based job search feature (speaking what job you want)?": 15,
+      "Would large, picture-based buttons (icons for jobs like driving, farming, tailoring) help you use the app easily?": 15,
+      "Would simple step-by-step audio instructions make the app easier to use?": 15,
+      "How do you currently hear about job openings?": 19,
+      "How would you prefer to receive new job alerts?": 15,
+      "Are you interested in receiving personalised job alerts matched to your skills and village?": 17,
+      "Do you think a platform like GramJob would be useful for your village?": 15,
+      "What extra support do you need to find a good job?": 20,
+      "Do you have any suggestions to make GramJob better?": 56,
+      "Type of business / work": 70,
+      "What difficulties do you face when hiring local workers?": 70,
+      "What types of workers do you currently need (or regularly hire)?": 71,
+      "How would you prefer to post a job vacancy on GramJob?": 70,
+      "Any suggestions for how GramJob can help local employers?": 72
+    }
+  },
+  "counts": {
+    "total_raw": 85,
+    "excluded_non_consent": 2,
+    "total_consenting": 83,
+    "consenting_job_seekers": 70,
+    "consenting_employers": 13
+  },
+  "governance": {
+    "pii_anonymised": true,
+    "mixed_into_training_labels": false,
+    "note": "Survey findings inform schema design, skill taxonomy, accessibility, and alert channels only. Not used as ground-truth model training labels."
+  },
+  "job_seeker_analysis": {
+    "n": 70,
+    "filled_by": [
+      {
+        "label": "I am answering for myself",
+        "count": 67,
+        "pct": 95.7
+      },
+      {
+        "label": "A volunteer / e-Sevai staff member is helping me answer",
+        "count": 3,
+        "pct": 4.3
+      }
+    ],
+    "age_group": [
+      {
+        "label": "18 – 25 years",
+        "count": 63,
+        "pct": 90.0
+      },
+      {
+        "label": "Above 50 years",
+        "count": 2,
+        "pct": 2.9
+      },
+      {
+        "label": "36 – 50 years",
+        "count": 2,
+        "pct": 2.9
+      },
+      {
+        "label": "26 – 35 years",
+        "count": 2,
+        "pct": 2.9
+      },
+      {
+        "label": "Below 18 years",
+        "count": 1,
+        "pct": 1.4
+      }
+    ],
+    "gender": [
+      {
+        "label": "Male",
+        "count": 40,
+        "pct": 57.1
+      },
+      {
+        "label": "Female",
+        "count": 30,
+        "pct": 42.9
+      }
+    ],
+    "education_level": [
+      {
+        "label": "College graduate or above",
+        "count": 38,
+        "pct": 54.3
+      },
+      {
+        "label": "Higher secondary (11th – 12th standard)",
+        "count": 27,
+        "pct": 38.6
+      },
+      {
+        "label": "ITI / Diploma",
+        "count": 4,
+        "pct": 5.7
+      },
+      {
+        "label": "Middle or High school (6th – 10th standard)",
+        "count": 1,
+        "pct": 1.4
+      }
+    ],
+    "employment_status": [
+      {
+        "label": "Student",
+        "count": 47,
+        "pct": 67.1
+      },
+      {
+        "label": "Full-time worker (looking for a better job)",
+        "count": 11,
+        "pct": 15.7
+      },
+      {
+        "label": "Currently unemployed and looking for work",
+        "count": 8,
+        "pct": 11.4
+      },
+      {
+        "label": "Part-time worker",
+        "count": 2,
+        "pct": 2.9
+      },
+      {
+        "label": "Self-employed / Homemaker looking for extra income",
+        "count": 1,
+        "pct": 1.4
+      },
+      {
+        "label": "Daily wage / Seasonal worker",
+        "count": 1,
+        "pct": 1.4
+      }
+    ],
+    "search_duration": [
+      {
+        "label": "Not applicable (currently working / not actively searching)",
+        "count": 34,
+        "pct": 48.6
+      },
+      {
+        "label": "Less than 3 months",
+        "count": 13,
+        "pct": 18.6
+      },
+      {
+        "label": "Missing / Not Answered",
+        "count": 8,
+        "pct": 11.4
+      },
+      {
+        "label": "3 – 6 months",
+        "count": 8,
+        "pct": 11.4
+      },
+      {
+        "label": "More than 1 year",
+        "count": 5,
+        "pct": 7.1
+      },
+      {
+        "label": "6 months – 1 year",
+        "count": 2,
+        "pct": 2.9
+      }
+    ],
+    "local_work_preference": [
+      {
+        "label": "Yes, but willing to travel to nearby towns",
+        "count": 35,
+        "pct": 50.0
+      },
+      {
+        "label": "Yes, strictly near my village",
+        "count": 18,
+        "pct": 25.7
+      },
+      {
+        "label": "No, willing to relocate to a city",
+        "count": 17,
+        "pct": 24.3
+      }
+    ],
+    "preferred_job_type": [
+      {
+        "label": "Full-time job",
+        "count": 43,
+        "pct": 61.4
+      },
+      {
+        "label": "Work from home / Village-based self-employment",
+        "count": 12,
+        "pct": 17.1
+      },
+      {
+        "label": "Part-time job",
+        "count": 10,
+        "pct": 14.3
+      },
+      {
+        "label": "Daily wage work",
+        "count": 5,
+        "pct": 7.1
+      }
+    ],
+    "preferred_language": [
+      {
+        "label": "English",
+        "count": 50,
+        "pct": 71.4
+      },
+      {
+        "label": "Tamil",
+        "count": 19,
+        "pct": 27.1
+      },
+      {
+        "label": "Kannada",
+        "count": 1,
+        "pct": 1.4
+      }
+    ],
+    "location_regions": [
+      {
+        "label": "Chennai / Metro Surroundings",
+        "count": 17,
+        "pct": 24.3
+      },
+      {
+        "label": "Villupuram / Gingee / Melmalaiyanur Region",
+        "count": 8,
+        "pct": 11.4
+      },
+      {
+        "label": "Southern Tamil Nadu (Madurai/Tirunelveli/Kanyakumari/Sivaganga/Ramnad)",
+        "count": 8,
+        "pct": 11.4
+      },
+      {
+        "label": "Generic/Placeholder entry",
+        "count": 7,
+        "pct": 10.0
+      },
+      {
+        "label": "Dharmapuri / Krishnagiri Region",
+        "count": 6,
+        "pct": 8.6
+      },
+      {
+        "label": "Cauvery Delta (Thanjavur/Tiruvarur/Kumbakonam)",
+        "count": 5,
+        "pct": 7.1
+      },
+      {
+        "label": "Vellore / Tirupattur Region",
+        "count": 4,
+        "pct": 5.7
+      },
+      {
+        "label": "Kanchipuram / Chengalpattu Region",
+        "count": 4,
+        "pct": 5.7
+      },
+      {
+        "label": "Karnataka (Mangalore / Hosadurga)",
+        "count": 2,
+        "pct": 2.9
+      },
+      {
+        "label": "Other (Oosikalmedu village)",
+        "count": 1,
+        "pct": 1.4
+      },
+      {
+        "label": "Other (Mullipattu)",
+        "count": 1,
+        "pct": 1.4
+      },
+      {
+        "label": "Other (SUNDAKAPATTY)",
+        "count": 1,
+        "pct": 1.4
+      },
+      {
+        "label": "Kallakurichi",
+        "count": 1,
+        "pct": 1.4
+      },
+      {
+        "label": "Other (Pudhupattinam)",
+        "count": 1,
+        "pct": 1.4
+      },
+      {
+        "label": "Other (Dusi)",
+        "count": 1,
+        "pct": 1.4
+      },
+      {
+        "label": "Coimbatore",
+        "count": 1,
+        "pct": 1.4
+      },
+      {
+        "label": "Other (Kodiyalam)",
+        "count": 1,
+        "pct": 1.4
+      },
+      {
+        "label": "Andhra Pradesh (Nellore)",
+        "count": 1,
+        "pct": 1.4
+      }
+    ],
+    "smartphone_access": [
+      {
+        "label": "Yes, I own a smartphone",
+        "count": 64,
+        "pct": 91.4
+      },
+      {
+        "label": "Yes, I share a family member's smartphone",
+        "count": 4,
+        "pct": 5.7
+      },
+      {
+        "label": "No, I do not have a phone",
+        "count": 1,
+        "pct": 1.4
+      },
+      {
+        "label": "No, I only have a basic keypad phone",
+        "count": 1,
+        "pct": 1.4
+      }
+    ],
+    "internet_quality": [
+      {
+        "label": "Good and regularly available",
+        "count": 50,
+        "pct": 71.4
+      },
+      {
+        "label": "Available, but slow or weak signal",
+        "count": 15,
+        "pct": 21.4
+      },
+      {
+        "label": "Only available sometimes (e.g., when buying data packs)",
+        "count": 3,
+        "pct": 4.3
+      },
+      {
+        "label": "No internet access",
+        "count": 2,
+        "pct": 2.9
+      }
+    ],
+    "mobile_reading_ease": [
+      {
+        "label": "Easily",
+        "count": 56,
+        "pct": 80.0
+      },
+      {
+        "label": "With some difficulty",
+        "count": 9,
+        "pct": 12.9
+      },
+      {
+        "label": "Only if it is in my local language (e.g., Tamil)",
+        "count": 4,
+        "pct": 5.7
+      },
+      {
+        "label": "I cannot read mobile text",
+        "count": 1,
+        "pct": 1.4
+      }
+    ],
+    "smartphone_independence": [
+      {
+        "label": "Yes, completely independently",
+        "count": 62,
+        "pct": 88.6
+      },
+      {
+        "label": "Only for basic tasks (calls, WhatsApp)",
+        "count": 6,
+        "pct": 8.6
+      },
+      {
+        "label": "No, I need help from someone else",
+        "count": 2,
+        "pct": 2.9
+      }
+    ],
+    "needs_registration_help": [
+      {
+        "label": "No, I can register on my own",
+        "count": 30,
+        "pct": 42.9
+      },
+      {
+        "label": "Maybe, only the first time",
+        "count": 19,
+        "pct": 27.1
+      },
+      {
+        "label": "Yes, I would need help",
+        "count": 19,
+        "pct": 27.1
+      },
+      {
+        "label": "Missing / Not Answered",
+        "count": 2,
+        "pct": 2.9
+      }
+    ],
+    "prefers_voice_over_typing": [
+      {
+        "label": "Yes, I prefer speaking",
+        "count": 33,
+        "pct": 47.1
+      },
+      {
+        "label": "Both are fine",
+        "count": 23,
+        "pct": 32.9
+      },
+      {
+        "label": "No, I prefer typing",
+        "count": 14,
+        "pct": 20.0
+      }
+    ],
+    "wants_read_aloud": [
+      {
+        "label": "Yes, that would be very helpful",
+        "count": 42,
+        "pct": 60.0
+      },
+      {
+        "label": "Maybe / Sometimes",
+        "count": 18,
+        "pct": 25.7
+      },
+      {
+        "label": "No, I prefer reading",
+        "count": 10,
+        "pct": 14.3
+      }
+    ],
+    "wants_voice_search": [
+      {
+        "label": "Yes",
+        "count": 35,
+        "pct": 50.0
+      },
+      {
+        "label": "Maybe",
+        "count": 25,
+        "pct": 35.7
+      },
+      {
+        "label": "No",
+        "count": 10,
+        "pct": 14.3
+      }
+    ],
+    "wants_icon_buttons": [
+      {
+        "label": "Yes, very helpful",
+        "count": 36,
+        "pct": 51.4
+      },
+      {
+        "label": "Somewhat helpful",
+        "count": 26,
+        "pct": 37.1
+      },
+      {
+        "label": "Not necessary",
+        "count": 8,
+        "pct": 11.4
+      }
+    ],
+    "wants_audio_instructions": [
+      {
+        "label": "Yes, very helpful",
+        "count": 50,
+        "pct": 71.4
+      },
+      {
+        "label": "Somewhat helpful",
+        "count": 12,
+        "pct": 17.1
+      },
+      {
+        "label": "Not needed",
+        "count": 8,
+        "pct": 11.4
+      }
+    ],
+    "training_interest": [
+      {
+        "label": "Yes, definitely",
+        "count": 38,
+        "pct": 54.3
+      },
+      {
+        "label": "Maybe, if it is held nearby",
+        "count": 25,
+        "pct": 35.7
+      },
+      {
+        "label": "No",
+        "count": 6,
+        "pct": 8.6
+      },
+      {
+        "label": "Missing / Not Answered",
+        "count": 1,
+        "pct": 1.4
+      }
+    ],
+    "wants_personalised_alerts": [
+      {
+        "label": "Yes",
+        "count": 50,
+        "pct": 71.4
+      },
+      {
+        "label": "Maybe",
+        "count": 15,
+        "pct": 21.4
+      },
+      {
+        "label": "No",
+        "count": 3,
+        "pct": 4.3
+      },
+      {
+        "label": "Missing / Not Answered",
+        "count": 2,
+        "pct": 2.9
+      }
+    ],
+    "gramjob_usefulness": [
+      {
+        "label": "Yes, very useful",
+        "count": 46,
+        "pct": 65.7
+      },
+      {
+        "label": "Somewhat useful",
+        "count": 18,
+        "pct": 25.7
+      },
+      {
+        "label": "Not sure",
+        "count": 5,
+        "pct": 7.1
+      },
+      {
+        "label": "Not useful",
+        "count": 1,
+        "pct": 1.4
+      }
+    ],
+    "skills": [
+      {
+        "label": "Computer / Office work",
+        "count": 42,
+        "pct": 60.0
+      },
+      {
+        "label": "Cooking / Catering / Household work",
+        "count": 23,
+        "pct": 32.9
+      },
+      {
+        "label": "Electrical / Plumbing / Repair work",
+        "count": 12,
+        "pct": 17.1
+      },
+      {
+        "label": "Tailoring / Handicrafts / Weaving",
+        "count": 12,
+        "pct": 17.1
+      },
+      {
+        "label": "Farming / Agriculture",
+        "count": 10,
+        "pct": 14.3
+      },
+      {
+        "label": "Driving (auto, car, lorry, tractor)",
+        "count": 9,
+        "pct": 12.9
+      },
+      {
+        "label": "Shop sales / Delivery",
+        "count": 8,
+        "pct": 11.4
+      },
+      {
+        "label": "Construction / Masonry / Painting",
+        "count": 5,
+        "pct": 7.1
+      },
+      {
+        "label": "No specific skill yet",
+        "count": 4,
+        "pct": 5.7
+      },
+      {
+        "label": "Other: It and core engineer",
+        "count": 1,
+        "pct": 1.4
+      },
+      {
+        "label": "Other: Software developer engineer",
+        "count": 1,
+        "pct": 1.4
+      },
+      {
+        "label": "Other: Dancing",
+        "count": 1,
+        "pct": 1.4
+      },
+      {
+        "label": "Other: singing",
+        "count": 1,
+        "pct": 1.4
+      },
+      {
+        "label": "Other: hosting",
+        "count": 1,
+        "pct": 1.4
+      },
+      {
+        "label": "Other: Medical field",
+        "count": 1,
+        "pct": 1.4
+      },
+      {
+        "label": "Other: Hoteliers",
+        "count": 1,
+        "pct": 1.4
+      },
+      {
+        "label": "Other: I have done master in physics",
+        "count": 1,
+        "pct": 1.4
+      }
+    ],
+    "preferred_sectors": [
+      {
+        "label": "Office / Computer / e-Sevai related work",
+        "count": 43,
+        "pct": 61.4
+      },
+      {
+        "label": "Local shops, markets, and delivery",
+        "count": 11,
+        "pct": 15.7
+      },
+      {
+        "label": "Any available local job",
+        "count": 9,
+        "pct": 12.9
+      },
+      {
+        "label": "Agriculture and dairy",
+        "count": 8,
+        "pct": 11.4
+      },
+      {
+        "label": "Manufacturing / Factory work",
+        "count": 8,
+        "pct": 11.4
+      },
+      {
+        "label": "Domestic help and care work",
+        "count": 6,
+        "pct": 8.6
+      },
+      {
+        "label": "Construction and skilled trades",
+        "count": 5,
+        "pct": 7.1
+      },
+      {
+        "label": "Tailoring and small cottage industries",
+        "count": 5,
+        "pct": 7.1
+      }
+    ],
+    "search_difficulties": [
+      {
+        "label": "I do not know where to find local job vacancies",
+        "count": 37,
+        "pct": 52.9
+      },
+      {
+        "label": "Jobs are too far from my village",
+        "count": 18,
+        "pct": 25.7
+      },
+      {
+        "label": "Lack of required skills or training",
+        "count": 17,
+        "pct": 24.3
+      },
+      {
+        "label": "Difficulty reading job notices or filling online forms",
+        "count": 10,
+        "pct": 14.3
+      },
+      {
+        "label": "No major difficulties",
+        "count": 7,
+        "pct": 10.0
+      },
+      {
+        "label": "Low wages or irregular work",
+        "count": 6,
+        "pct": 8.6
+      },
+      {
+        "label": "No smartphone or internet access",
+        "count": 3,
+        "pct": 4.3
+      }
+    ],
+    "current_job_channels": [
+      {
+        "label": "Friends, family, or neighbours",
+        "count": 47,
+        "pct": 67.1
+      },
+      {
+        "label": "Job portals or social media (Facebook, YouTube, etc.)",
+        "count": 21,
+        "pct": 30.0
+      },
+      {
+        "label": "WhatsApp groups",
+        "count": 19,
+        "pct": 27.1
+      },
+      {
+        "label": "Newspapers / Notice boards / Posters",
+        "count": 9,
+        "pct": 12.9
+      },
+      {
+        "label": "Local contractors / employers directly",
+        "count": 7,
+        "pct": 10.0
+      },
+      {
+        "label": "I rarely get job information",
+        "count": 6,
+        "pct": 8.6
+      },
+      {
+        "label": "e-Sevai centres / Panchayat office",
+        "count": 4,
+        "pct": 5.7
+      }
+    ],
+    "preferred_alert_channels": [
+      {
+        "label": "WhatsApp message (text or voice note)",
+        "count": 47,
+        "pct": 67.1
+      },
+      {
+        "label": "SMS text message",
+        "count": 34,
+        "pct": 48.6
+      },
+      {
+        "label": "Direct phone call",
+        "count": 29,
+        "pct": 41.4
+      },
+      {
+        "label": "Help / notice through e-Sevai centre or volunteer",
+        "count": 9,
+        "pct": 12.9
+      }
+    ],
+    "extra_support_needed": [
+      {
+        "label": "Verified local job listings (no fake jobs)",
+        "count": 50,
+        "pct": 71.4
+      },
+      {
+        "label": "Help preparing simple job profiles / applications",
+        "count": 24,
+        "pct": 34.3
+      },
+      {
+        "label": "Short skill-training programs",
+        "count": 14,
+        "pct": 20.0
+      },
+      {
+        "label": "Guidance on fair wages",
+        "count": 12,
+        "pct": 17.1
+      },
+      {
+        "label": "Transport information to workplaces",
+        "count": 12,
+        "pct": 17.1
+      }
+    ],
+    "accessibility_highlights": {
+      "needs_registration_help_yes_or_first_time": 38,
+      "mobile_reading_difficulty_or_local_only": 14,
+      "prefers_voice_or_both": 56,
+      "prefers_voice_only": 33,
+      "read_aloud_helpful_or_maybe": 60,
+      "voice_search_yes_or_maybe": 60,
+      "icon_buttons_helpful": 62,
+      "audio_instructions_very_helpful": 50,
+      "weak_or_no_internet": 20,
+      "shared_or_basic_or_no_phone": 6
+    }
+  },
+  "employer_analysis": {
+    "n": 13,
+    "filled_by": [
+      {
+        "label": "I am answering for myself",
+        "count": 12,
+        "pct": 92.3
+      },
+      {
+        "label": "A volunteer / e-Sevai staff member is helping me answer",
+        "count": 1,
+        "pct": 7.7
+      }
+    ],
+    "business_type": [
+      {
+        "label": "Agriculture / Farm",
+        "count": 3,
+        "pct": 23.1
+      },
+      {
+        "label": "Shop / Retail / Delivery",
+        "count": 3,
+        "pct": 23.1
+      },
+      {
+        "label": "Small factory / Workshop / Tailoring",
+        "count": 3,
+        "pct": 23.1
+      },
+      {
+        "label": "Hotel / Catering / Household services",
+        "count": 2,
+        "pct": 15.4
+      },
+      {
+        "label": "Construction / Contracting",
+        "count": 2,
+        "pct": 15.4
+      }
+    ],
+    "hiring_difficulties": [
+      {
+        "label": "Finding workers quickly when needed",
+        "count": 10,
+        "pct": 76.9
+      },
+      {
+        "label": "Finding workers with the right skills",
+        "count": 9,
+        "pct": 69.2
+      },
+      {
+        "label": "Workers dropping out or irregular attendance",
+        "count": 7,
+        "pct": 53.8
+      },
+      {
+        "label": "Reaching people outside my personal contacts",
+        "count": 3,
+        "pct": 23.1
+      },
+      {
+        "label": "No major difficulties",
+        "count": 1,
+        "pct": 7.7
+      }
+    ],
+    "posting_preference": [
+      {
+        "label": "Through a simple voice message in Tamil / local language",
+        "count": 9,
+        "pct": 69.2
+      },
+      {
+        "label": "Through an easy mobile app form",
+        "count": 3,
+        "pct": 23.1
+      },
+      {
+        "label": "Through a WhatsApp message or phone call",
+        "count": 1,
+        "pct": 7.7
+      }
+    ],
+    "worker_categories_needed_themes": [
+      {
+        "label": "Retail / Delivery / Store & Loading helpers",
+        "count": 5,
+        "pct": 38.5
+      },
+      {
+        "label": "Agriculture / Farm labour & tractor operators",
+        "count": 4,
+        "pct": 30.8
+      },
+      {
+        "label": "Factory / Workshop / Tailoring / Packaging",
+        "count": 4,
+        "pct": 30.8
+      },
+      {
+        "label": "Hotel / Catering / Kitchen / Housekeeping",
+        "count": 3,
+        "pct": 23.1
+      },
+      {
+        "label": "Construction & skilled trades (mason/carpenter/plumber/electrician/welder)",
+        "count": 2,
+        "pct": 15.4
+      },
+      {
+        "label": "Unspecified / General (Honest man)",
+        "count": 1,
+        "pct": 7.7
+      },
+      {
+        "label": "Unspecified / General (Yes)",
+        "count": 1,
+        "pct": 7.7
+      },
+      {
+        "label": "Unspecified / General (Any work)",
+        "count": 1,
+        "pct": 7.7
+      }
+    ]
+  },
+  "visualisations": [
+    "01_consent_and_respondent_groups.png",
+    "02_job_seeker_education_and_status.png",
+    "03_job_seeker_skills.png",
+    "04_job_seeker_preferred_sectors.png",
+    "05_accessibility_and_voice_needs.png",
+    "06_preferred_alert_channels.png",
+    "07_employer_hiring_and_posting.png"
+  ]
+}
