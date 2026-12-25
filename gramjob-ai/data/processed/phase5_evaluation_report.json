@@ -1,0 +1,443 @@
+{
+  "leakage_and_parity_audit": {
+    "zero_train_val_profile_overlap": true,
+    "zero_train_test_profile_overlap": true,
+    "zero_val_test_profile_overlap": true,
+    "zero_gold_profile_overlap_with_splits": true,
+    "zero_target_leakage_in_features": true,
+    "zero_protected_attributes_in_features": true,
+    "reproducibility_max_abs_diff": 0.0,
+    "train_inference_feature_parity_max_diff": 0.0,
+    "feature_importances": {
+      "dense_semantic_similarity": 0.4375,
+      "tfidf_similarity": 0.2683,
+      "granular_token_overlap": 0.1318,
+      "skill_x_semantic": 0.0853,
+      "category_match": 0.038,
+      "effective_skill_score": 0.0333,
+      "canonical_skill_recall": 0.0053,
+      "location_compatibility": 0.0004,
+      "experience_match": 0.0,
+      "education_compatibility": 0.0,
+      "salary_compatibility": 0.0,
+      "employment_type_compatibility": 0.0
+    }
+  },
+  "role_radar_test_llm_labels": {
+    "baseline_keyword": {
+      "pearson_r": 0.4394,
+      "mae": 44.18,
+      "num_eval_groups": 51,
+      "precision_at_1": 0.8824,
+      "precision_at_3": 0.7124,
+      "precision_at_5": 0.5781,
+      "recall_at_5": 0.8822,
+      "ndcg_at_5": 0.9001
+    },
+    "hybrid_phase3": {
+      "pearson_r": 0.5021,
+      "mae": 29.29,
+      "num_eval_groups": 51,
+      "precision_at_1": 0.549,
+      "precision_at_3": 0.5817,
+      "precision_at_5": 0.531,
+      "recall_at_5": 0.8109,
+      "ndcg_at_5": 0.7328
+    },
+    "ml_ranker_phase4": {
+      "pearson_r": 0.593,
+      "mae": 4.85,
+      "num_eval_groups": 51,
+      "precision_at_1": 0.6863,
+      "precision_at_3": 0.6667,
+      "precision_at_5": 0.5742,
+      "recall_at_5": 0.8711,
+      "ndcg_at_5": 0.824
+    }
+  },
+  "role_radar_gold_human_reviewed": {
+    "baseline_keyword": {
+      "pearson_r": 0.666,
+      "mae": 36.34,
+      "num_eval_groups": 43,
+      "precision_at_1": 0.907,
+      "precision_at_3": 0.8798,
+      "precision_at_5": 0.8779,
+      "recall_at_5": 1.0,
+      "ndcg_at_5": 0.9657
+    },
+    "hybrid_phase3": {
+      "pearson_r": 0.4639,
+      "mae": 27.76,
+      "num_eval_groups": 43,
+      "precision_at_1": 0.907,
+      "precision_at_3": 0.8721,
+      "precision_at_5": 0.8779,
+      "recall_at_5": 1.0,
+      "ndcg_at_5": 0.961
+    },
+    "ml_ranker_phase4": {
+      "pearson_r": 0.6328,
+      "mae": 6.81,
+      "num_eval_groups": 43,
+      "precision_at_1": 0.907,
+      "precision_at_3": 0.8798,
+      "precision_at_5": 0.8779,
+      "recall_at_5": 1.0,
+      "ndcg_at_5": 0.9596
+    }
+  },
+  "synthetic_rural_stress_eval": {
+    "baseline_keyword": {
+      "overall_14_rural_and_urban_profiles": {
+        "n": 14,
+        "precision_at_1": 0.4286,
+        "precision_at_3": 0.1667,
+        "precision_at_5": 0.1429,
+        "recall_at_5": 0.5714,
+        "ndcg_at_5": 0.5146
+      },
+      "no_formal_education": {
+        "n": 5,
+        "precision_at_1": 0.4,
+        "precision_at_3": 0.2,
+        "precision_at_5": 0.16,
+        "recall_at_5": 0.5,
+        "ndcg_at_5": 0.4774
+      },
+      "limited_experience_le_0_5_yrs": {
+        "n": 4,
+        "precision_at_1": 0.5,
+        "precision_at_3": 0.25,
+        "precision_at_5": 0.2,
+        "recall_at_5": 0.625,
+        "ndcg_at_5": 0.5967
+      },
+      "regional_indian_languages_8_langs": {
+        "n": 12,
+        "precision_at_1": 0.3333,
+        "precision_at_3": 0.1389,
+        "precision_at_5": 0.1333,
+        "recall_at_5": 0.5,
+        "ndcg_at_5": 0.4337
+      },
+      "non_smartphone_e_sevai_assisted": {
+        "n": 13,
+        "precision_at_1": 0.3846,
+        "precision_at_3": 0.1538,
+        "precision_at_5": 0.1385,
+        "recall_at_5": 0.5385,
+        "ndcg_at_5": 0.4773
+      },
+      "incomplete_profile": {
+        "n": 1,
+        "precision_at_1": 0.0,
+        "precision_at_3": 0.0,
+        "precision_at_5": 0.0,
+        "recall_at_5": 0.0,
+        "ndcg_at_5": 0.0
+      }
+    },
+    "hybrid_phase3": {
+      "overall_14_rural_and_urban_profiles": {
+        "n": 14,
+        "precision_at_1": 0.9286,
+        "precision_at_3": 0.8929,
+        "precision_at_5": 0.8929,
+        "recall_at_5": 1.0,
+        "ndcg_at_5": 0.9736
+      },
+      "no_formal_education": {
+        "n": 5,
+        "precision_at_1": 1.0,
+        "precision_at_3": 0.9,
+        "precision_at_5": 0.9,
+        "recall_at_5": 1.0,
+        "ndcg_at_5": 1.0
+      },
+      "limited_experience_le_0_5_yrs": {
+        "n": 4,
+        "precision_at_1": 1.0,
+        "precision_at_3": 1.0,
+        "precision_at_5": 1.0,
+        "recall_at_5": 1.0,
+        "ndcg_at_5": 1.0
+      },
+      "regional_indian_languages_8_langs": {
+        "n": 12,
+        "precision_at_1": 0.9167,
+        "precision_at_3": 0.875,
+        "precision_at_5": 0.875,
+        "recall_at_5": 1.0,
+        "ndcg_at_5": 0.9692
+      },
+      "non_smartphone_e_sevai_assisted": {
+        "n": 13,
+        "precision_at_1": 0.9231,
+        "precision_at_3": 0.8846,
+        "precision_at_5": 0.8846,
+        "recall_at_5": 1.0,
+        "ndcg_at_5": 0.9716
+      },
+      "incomplete_profile": {
+        "n": 1,
+        "precision_at_1": 1.0,
+        "precision_at_3": 1.0,
+        "precision_at_5": 1.0,
+        "recall_at_5": 1.0,
+        "ndcg_at_5": 1.0
+      }
+    },
+    "ml_ranker_phase4": {
+      "overall_14_rural_and_urban_profiles": {
+        "n": 14,
+        "precision_at_1": 1.0,
+        "precision_at_3": 0.8214,
+        "precision_at_5": 0.8214,
+        "recall_at_5": 1.0,
+        "ndcg_at_5": 1.0
+      },
+      "no_formal_education": {
+        "n": 5,
+        "precision_at_1": 1.0,
+        "precision_at_3": 0.8,
+        "precision_at_5": 0.8,
+        "recall_at_5": 1.0,
+        "ndcg_at_5": 1.0
+      },
+      "limited_experience_le_0_5_yrs": {
+        "n": 4,
+        "precision_at_1": 1.0,
+        "precision_at_3": 1.0,
+        "precision_at_5": 1.0,
+        "recall_at_5": 1.0,
+        "ndcg_at_5": 1.0
+      },
+      "regional_indian_languages_8_langs": {
+        "n": 12,
+        "precision_at_1": 1.0,
+        "precision_at_3": 0.7917,
+        "precision_at_5": 0.7917,
+        "recall_at_5": 1.0,
+        "ndcg_at_5": 1.0
+      },
+      "non_smartphone_e_sevai_assisted": {
+        "n": 13,
+        "precision_at_1": 1.0,
+        "precision_at_3": 0.8077,
+        "precision_at_5": 0.8077,
+        "recall_at_5": 1.0,
+        "ndcg_at_5": 1.0
+      },
+      "incomplete_profile": {
+        "n": 1,
+        "precision_at_1": 1.0,
+        "precision_at_3": 1.0,
+        "precision_at_5": 1.0,
+        "recall_at_5": 1.0,
+        "ndcg_at_5": 1.0
+      }
+    },
+    "government_guidance_check": {
+      "empty_feed_status": "no_verified_notifications_loaded",
+      "official_portals_count": 5,
+      "rejected_non_gov_domain": true
+    }
+  },
+  "error_analysis": {
+    "worst_test_errors": [
+      {
+        "pair_id": "637_linkedin_4399991658",
+        "category": "Retail and sales",
+        "actual_composite": 59.0,
+        "ml_pred": 82.08,
+        "hybrid_pred": 32.56,
+        "abs_error_ml": 23.08,
+        "cand_skills": [
+          "Legal Research",
+          "Document Review",
+          "Case Management Support",
+          "Litigation Support"
+        ],
+        "job_title": "Legal Counsel - Dispute Resolution",
+        "cand_city": null,
+        "job_city": "Bengaluru"
+      },
+      {
+        "pair_id": "207_linkedin_4404913844",
+        "category": "Retail and sales",
+        "actual_composite": 88.0,
+        "ml_pred": 66.54,
+        "hybrid_pred": 28.62,
+        "abs_error_ml": 21.46,
+        "cand_skills": [
+          "Client Retention",
+          "Relationship Building",
+          "Strategic Account Planning",
+          "Conflict Resolution",
+          "Data Analysis"
+        ],
+        "job_title": "Area Sales Manager in Surat, Noida, Chandigarh, Bangalore, Ahmedabad, Dehradun, Delhi, Gurgaon (Hybrid)",
+        "cand_city": null,
+        "job_city": "Bengaluru"
+      },
+      {
+        "pair_id": "117_linkedin_4404738960",
+        "category": "IT and software",
+        "actual_composite": 64.0,
+        "ml_pred": 83.63,
+        "hybrid_pred": 71.5,
+        "abs_error_ml": 19.63,
+        "cand_skills": [
+          "AWS",
+          "Kubernetes",
+          "Terraform",
+          "Go",
+          "Prometheus"
+        ],
+        "job_title": "SRE - intern",
+        "cand_city": null,
+        "job_city": "Bengaluru"
+      },
+      {
+        "pair_id": "512_linkedin_4406543085",
+        "category": "IT and software",
+        "actual_composite": 62.0,
+        "ml_pred": 80.79,
+        "hybrid_pred": 62.06,
+        "abs_error_ml": 18.79,
+        "cand_skills": [
+          "Python",
+          "Django",
+          "PostgreSQL",
+          "Celery",
+          "AWS"
+        ],
+        "job_title": "Software Development Engineer in Test",
+        "cand_city": null,
+        "job_city": "Hyderabad"
+      },
+      {
+        "pair_id": "157_linkedin_4402534425",
+        "category": "IT and software",
+        "actual_composite": 94.0,
+        "ml_pred": 76.15,
+        "hybrid_pred": 46.86,
+        "abs_error_ml": 17.85,
+        "cand_skills": [
+          "Product Strategy",
+          "SQL",
+          "A/B Testing",
+          "Python",
+          "Amplitude"
+        ],
+        "job_title": "Product Manager - Personalization &amp; Data Platforms",
+        "cand_city": null,
+        "job_city": "Bengaluru"
+      }
+    ],
+    "worst_gold_errors": [
+      {
+        "pair_id": "18_linkedin_4383134067",
+        "category": "IT and software",
+        "actual_composite": 96.0,
+        "ml_pred": 70.72,
+        "hybrid_pred": 45.83,
+        "abs_error_ml": 25.28,
+        "cand_skills": [
+          "TypeScript",
+          "Node.js",
+          "PostgreSQL",
+          "AWS",
+          "Redis"
+        ],
+        "job_title": "Software Engineer",
+        "cand_city": null,
+        "job_city": "Bengaluru"
+      },
+      {
+        "pair_id": "7_linkedin_4398675342",
+        "category": "IT and software",
+        "actual_composite": 94.0,
+        "ml_pred": 73.05,
+        "hybrid_pred": 56.84,
+        "abs_error_ml": 20.95,
+        "cand_skills": [
+          "TypeScript",
+          "Node.js",
+          "PostgreSQL",
+          "Docker",
+          "Kubernetes"
+        ],
+        "job_title": "Full Stack Engineer",
+        "cand_city": null,
+        "job_city": "Bengaluru"
+      },
+      {
+        "pair_id": "21_linkedin_4139842127",
+        "category": "IT and software",
+        "actual_composite": 94.0,
+        "ml_pred": 74.48,
+        "hybrid_pred": 57.45,
+        "abs_error_ml": 19.52,
+        "cand_skills": [
+          "Java",
+          "Spring Boot",
+          "PostgreSQL",
+          "Python",
+          "Redis"
+        ],
+        "job_title": "Software Development Engineer - Backend",
+        "cand_city": null,
+        "job_city": "Mumbai"
+      },
+      {
+        "pair_id": "188_linkedin_4320363437",
+        "category": "Office and administration",
+        "actual_composite": 88.0,
+        "ml_pred": 70.05,
+        "hybrid_pred": 46.66,
+        "abs_error_ml": 17.95,
+        "cand_skills": [
+          "Digital Marketing",
+          "SEO",
+          "Content Strategy",
+          "SQL",
+          "Google Ads"
+        ],
+        "job_title": "Manager - Brand Activation",
+        "cand_city": null,
+        "job_city": "Bengaluru"
+      },
+      {
+        "pair_id": "43_linkedin_4238704831",
+        "category": "Factory and manufacturing",
+        "actual_composite": 87.0,
+        "ml_pred": 70.3,
+        "hybrid_pred": 47.65,
+        "abs_error_ml": 16.7,
+        "cand_skills": [
+          "React",
+          "TypeScript",
+          "GraphQL",
+          "Node.js",
+          "PostgreSQL"
+        ],
+        "job_title": "Frontend Software Engineer",
+        "cand_city": null,
+        "job_city": "Mumbai"
+      }
+    ]
+  },
+  "performance_and_scaling": {
+    "single_candidate_latency_ms": {
+      "jobs_12": 166.47,
+      "jobs_100": 734.35,
+      "jobs_1000": 10568.81,
+      "jobs_2208": 14729.63
+    },
+    "batch_50_cands_x_500_jobs_seconds": 35.458,
+    "avg_ms_per_candidate_in_500_job_batch": 709.16,
+    "scaling_estimate_note": "Measured locally on CPU only. Scaling to 100,000 registered users requires district/category pre-filtering in SQL/Oracle before scoring, cached canonical skill indexes, and async job-alert queues so each vacancy only scores nearby/matching-category candidates."
+  }
+}
