@@ -1,0 +1,442 @@
+/* ==========================================================================
+   GramJob Theme File
+   All colours, fonts, borders, and sizes live here so they are easy to change.
+   ========================================================================== */
+
+:root {
+  /* Main colour (earthy green pan-India theme matching the redesigned Login page) */
+  --gj-primary: #16a34a;
+  --gj-primary-hover: #15803d;
+  --gj-primary-deep: #14532d;
+  --gj-primary-soft: #dcfce7;
+  --gj-primary-border: #86efac;
+  --gj-primary-rgb: 22, 163, 74;
+
+  /* Warm off-white / cream page background and soft sand section areas */
+  --gj-bg-page: #fffdf7;
+  --gj-bg-section: #f8f6ee;
+  --gj-bg-card: #ffffff;
+
+  /* High-contrast charcoal text for easy reading */
+  --gj-text-main: #1f2937;
+  --gj-text-muted: #4b5563;
+  --gj-text-on-primary: #ffffff;
+
+  /* Soft warm borders and friendly rounded corners */
+  --gj-border-color: #e7e5da;
+  --gj-border-width: 1.5px;
+  --gj-radius-sm: 12px;
+  --gj-radius-md: 20px;
+  --gj-shadow-card: 0 12px 30px rgba(20, 83, 45, 0.06);
+
+  /* Standard system fonts first, with the active language Noto font dynamically loaded */
+  --gj-active-noto-font: 'Noto Sans Tamil';
+  --gj-font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue',
+    Arial, var(--gj-active-noto-font), sans-serif;
+
+  /* Readable sizes and large easy-to-tap buttons */
+  --gj-font-size-base: 18px;
+  --gj-line-height: 1.65;
+  --gj-btn-min-height: 50px;
+  --gj-nav-min-height: 46px;
+  --gj-btn-font-size: 1.02rem;
+  --gj-card-title-size: 1.25rem;
+  --gj-focus-ring: 3px solid var(--gj-primary);
+
+  /* Connect theme values to Bootstrap defaults */
+  --bs-primary: var(--gj-primary);
+  --bs-primary-rgb: var(--gj-primary-rgb);
+  --bs-link-color: var(--gj-primary);
+  --bs-link-color-rgb: var(--gj-primary-rgb);
+  --bs-link-hover-color: var(--gj-primary-hover);
+  --bs-body-font-family: var(--gj-font-family);
+  --bs-font-sans-serif: var(--gj-font-family);
+  --bs-body-font-size: var(--gj-font-size-base);
+  --bs-body-line-height: var(--gj-line-height);
+  --bs-body-bg: var(--gj-bg-page);
+  --bs-body-color: var(--gj-text-main);
+  --bs-border-color: var(--gj-border-color);
+  --bs-border-radius: var(--gj-radius-sm);
+}
+
+html,
+body {
+  font-family: var(--gj-font-family);
+  background-color: var(--gj-bg-page);
+  color: var(--gj-text-main);
+  font-size: var(--gj-font-size-base);
+  line-height: var(--gj-line-height);
+}
+
+h1,
+h2,
+h3 {
+  color: var(--gj-primary-deep);
+}
+
+/* Clear focus outline for keyboard users */
+*:focus-visible {
+  outline: var(--gj-focus-ring) !important;
+  outline-offset: 2px;
+}
+
+/* Connect Bootstrap primary buttons and links to --gj-primary */
+.btn-primary {
+  --bs-btn-color: var(--gj-text-on-primary);
+  --bs-btn-bg: var(--gj-primary);
+  --bs-btn-border-color: var(--gj-primary);
+  --bs-btn-hover-color: var(--gj-text-on-primary);
+  --bs-btn-hover-bg: var(--gj-primary-hover);
+  --bs-btn-hover-border-color: var(--gj-primary-hover);
+  --bs-btn-active-color: var(--gj-text-on-primary);
+  --bs-btn-active-bg: var(--gj-primary-hover);
+  --bs-btn-active-border-color: var(--gj-primary-hover);
+  --bs-btn-focus-shadow-rgb: var(--gj-primary-rgb);
+}
+
+.btn-outline-primary {
+  --bs-btn-color: var(--gj-primary);
+  --bs-btn-border-color: var(--gj-primary);
+  --bs-btn-hover-color: var(--gj-text-on-primary);
+  --bs-btn-hover-bg: var(--gj-primary);
+  --bs-btn-hover-border-color: var(--gj-primary);
+  --bs-btn-active-color: var(--gj-text-on-primary);
+  --bs-btn-active-bg: var(--gj-primary-hover);
+  --bs-btn-active-border-color: var(--gj-primary-hover);
+}
+
+.btn-outline-secondary {
+  --bs-btn-color: var(--gj-text-main);
+  --bs-btn-border-color: var(--gj-border-color);
+  --bs-btn-hover-color: var(--gj-text-main);
+  --bs-btn-hover-bg: var(--gj-bg-section);
+  --bs-btn-hover-border-color: var(--gj-text-muted);
+  --bs-btn-active-color: var(--gj-text-main);
+  --bs-btn-active-bg: var(--gj-bg-section);
+}
+
+.text-primary {
+  color: var(--gj-primary) !important;
+}
+
+/* Large, easy-to-tap buttons with icon and text */
+.gj-btn {
+  min-height: var(--gj-btn-min-height);
+  padding: 0.6rem 1.1rem;
+  font-size: var(--gj-btn-font-size);
+  font-weight: 600;
+  border-radius: var(--gj-radius-sm);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  line-height: 1.35;
+  text-align: center;
+}
+
+/* Warm sticky navigation bar matching the redesigned Login page */
+.gj-navbar {
+  background-color: #ffffff;
+  border-bottom: 1.5px solid var(--gj-border-color);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.gj-brand-badge {
+  width: 42px;
+  height: 42px;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #16a34a, #15803d);
+  color: #ffffff;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.25rem;
+  flex-shrink: 0;
+}
+
+.gj-brand-title {
+  font-size: 1.22rem;
+  font-weight: 800;
+  line-height: 1.1;
+  color: var(--gj-primary-deep);
+}
+
+.gj-brand-sub {
+  font-size: 0.72rem;
+  font-weight: 500;
+  color: var(--gj-text-muted);
+  line-height: 1.15;
+}
+
+.gj-nav-link {
+  min-height: 42px;
+  padding: 0.38rem 0.55rem !important;
+  border-radius: 10px;
+  font-size: 0.88rem;
+  font-weight: 600;
+  white-space: nowrap;
+  color: #374151 !important;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.gj-nav-link:hover {
+  background-color: #f0fdf4;
+  color: var(--gj-primary-hover) !important;
+}
+
+.gj-nav-link.active {
+  background-color: var(--gj-primary);
+  color: var(--gj-text-on-primary) !important;
+}
+
+.gj-voice-toggle {
+  min-height: 42px;
+  border-radius: 10px;
+  padding: 0.4rem 0.8rem;
+  font-weight: 700;
+  font-size: 0.86rem;
+  border: 1.5px solid #d6d3c4;
+  background-color: #ffffff;
+  color: #374151;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.38rem;
+  white-space: nowrap;
+}
+
+.gj-voice-toggle.active {
+  background-color: var(--gj-primary-soft);
+  border-color: var(--gj-primary);
+  color: var(--gj-primary-deep);
+}
+
+.gj-lang-btn {
+  min-height: var(--gj-nav-min-height);
+  padding: 0.45rem 0.85rem;
+  font-size: 0.98rem;
+  font-weight: 600;
+  white-space: nowrap;
+  border-radius: var(--gj-radius-sm);
+}
+
+/* Language dropdown list for 10+ languages */
+.gj-lang-menu {
+  min-width: 210px;
+  max-height: 360px;
+  overflow-y: auto;
+  border: var(--gj-border-width) solid var(--gj-border-color);
+  border-radius: var(--gj-radius-md);
+  box-shadow: none;
+}
+
+.gj-lang-option {
+  min-height: 46px;
+  font-size: 1rem;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  color: var(--gj-text-main);
+}
+
+.gj-lang-option.active,
+.gj-lang-option:active {
+  background-color: var(--gj-primary);
+  color: var(--gj-text-on-primary);
+}
+
+/* Large readable form inputs and selects */
+.gj-input,
+.gj-select {
+  min-height: var(--gj-btn-min-height);
+  font-size: 1.02rem;
+  border: var(--gj-border-width) solid var(--gj-border-color);
+  border-radius: var(--gj-radius-sm);
+  color: var(--gj-text-main);
+  background-color: var(--gj-bg-page);
+}
+
+.gj-select {
+  padding: 0.55rem 2.5rem 0.55rem 0.75rem;
+  line-height: 1.4;
+}
+
+.form-select.gj-select.is-invalid:not([multiple]):not([size]) {
+  --bs-form-select-bg-icon: none;
+  background-image: var(--bs-form-select-bg-img);
+  background-position: right 0.75rem center;
+  background-size: 16px 12px;
+  padding-right: 2.5rem;
+}
+
+.gj-break-word {
+  min-width: 0;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+
+.form-check-input {
+  width: 1.35em;
+  height: 1.35em;
+}
+
+.form-switch .form-check-input {
+  width: 2.6em;
+  height: 1.4em;
+}
+
+/* Distinct role badges for Job Seeker, Employer, and Admin / e-Sevai */
+.gj-role-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.4rem 0.85rem;
+  font-size: 0.96rem;
+  font-weight: 700;
+  border-radius: var(--gj-radius-sm);
+  border: var(--gj-border-width) solid var(--gj-border-color);
+}
+
+.gj-role-jobseeker {
+  background-color: #dcfce7;
+  color: #166534;
+  border-color: #86efac;
+}
+
+.gj-role-employer {
+  background-color: #fef3c7;
+  color: #92400e;
+  border-color: #fcd34d;
+}
+
+.gj-role-admin {
+  background-color: #f3eefc;
+  color: #5b21b6;
+  border-color: #d8c7f7;
+}
+
+[dir='rtl'] .gj-select {
+  background-position: left 0.85rem center;
+  padding-left: 2.5rem;
+  padding-right: 0.75rem;
+}
+
+[dir='rtl'] .form-select.gj-select.is-invalid:not([multiple]):not([size]) {
+  background-position: left 0.75rem center;
+  padding-left: 2.5rem;
+  padding-right: 0.75rem;
+}
+
+/* Warm rounded section areas */
+.gj-section-box {
+  background-color: var(--gj-bg-section);
+  border: var(--gj-border-width) solid var(--gj-border-color);
+  border-radius: var(--gj-radius-md);
+}
+
+.gj-footer {
+  background-color: #ffffff;
+  border-top: var(--gj-border-width) solid var(--gj-border-color);
+}
+
+/* Soft rounded white cards matching the Login card */
+.gj-card {
+  background-color: var(--gj-bg-card);
+  border: var(--gj-border-width) solid var(--gj-border-color);
+  border-radius: var(--gj-radius-md);
+  box-shadow: var(--gj-shadow-card);
+}
+
+.gj-card-title {
+  font-size: var(--gj-card-title-size);
+  line-height: 1.4;
+  overflow-wrap: break-word;
+}
+
+.gj-info-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.65rem;
+  font-size: 1.05rem;
+  margin-bottom: 0.55rem;
+}
+
+.gj-info-icon {
+  color: var(--gj-primary);
+  font-size: 1.2rem;
+  flex-shrink: 0;
+  margin-top: 0.1rem;
+}
+
+/* Plain skill and match/distance badges */
+.gj-skill-badge {
+  background-color: var(--gj-bg-section);
+  color: var(--gj-text-main);
+  border: var(--gj-border-width) solid var(--gj-border-color);
+  font-size: 0.95rem;
+  font-weight: 600;
+  padding: 0.35rem 0.7rem;
+  border-radius: var(--gj-radius-sm);
+  display: inline-block;
+}
+
+.gj-match-badge {
+  background-color: var(--gj-primary-soft);
+  color: var(--gj-primary);
+  border: var(--gj-border-width) solid var(--gj-primary-border);
+  font-size: 0.96rem;
+  font-weight: 700;
+  padding: 0.35rem 0.75rem;
+  border-radius: var(--gj-radius-sm);
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.gj-distance-badge {
+  background-color: var(--gj-bg-section);
+  color: var(--gj-text-main);
+  border: var(--gj-border-width) solid var(--gj-border-color);
+  font-size: 0.95rem;
+  font-weight: 600;
+  padding: 0.3rem 0.7rem;
+  border-radius: var(--gj-radius-sm);
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+/* Simple light-grey notice box (uses logical border so RTL flips cleanly) */
+.gj-notice-box {
+  background-color: var(--gj-bg-section);
+  color: var(--gj-text-main);
+  border: var(--gj-border-width) solid var(--gj-border-color);
+  border-inline-start: 4px solid var(--gj-primary);
+  border-radius: var(--gj-radius-sm);
+}
+
+.gj-modal-content {
+  background-color: var(--gj-bg-card);
+  border: var(--gj-border-width) solid var(--gj-border-color);
+  border-radius: var(--gj-radius-md);
+}
+
+.gj-text-muted {
+  color: var(--gj-text-muted);
+}
+
+/* Right-to-left (RTL) adjustments for languages such as Urdu */
+[dir='rtl'] .dropdown-menu-end {
+  right: auto;
+  left: 0;
+}
+
+[dir='rtl'] .gj-lang-option {
+  text-align: right;
+}

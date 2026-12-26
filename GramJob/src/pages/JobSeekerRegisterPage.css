@@ -1,0 +1,426 @@
+/* Pan-India 2-Step Job Seeker Registration Wizard Styles */
+
+.gjw-wrap {
+  max-width: 820px;
+  margin: 0 auto;
+}
+
+.gjw-card {
+  background-color: #ffffff;
+  border: 1.5px solid #e7e5da;
+  border-radius: 24px;
+  box-shadow: 0 14px 36px rgba(20, 83, 45, 0.07);
+  padding: 1.5rem;
+}
+
+@media (min-width: 768px) {
+  .gjw-card {
+    padding: 2.25rem;
+  }
+}
+
+/* 5-step progress bar */
+.gjw-stepper {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 0.45rem;
+  margin-bottom: 1rem;
+}
+
+@media (max-width: 767px) {
+  .gjw-stepper {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 0.3rem;
+  }
+  .gjw-step-label {
+    display: none;
+  }
+}
+
+.gjw-step-pill {
+  background-color: #f8f6ee;
+  border: 1.5px solid #e7e5da;
+  border-radius: 14px;
+  padding: 0.55rem 0.5rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  gap: 0.25rem;
+  color: #4b5563;
+  font-weight: 700;
+  font-size: 0.78rem;
+  line-height: 1.15;
+}
+
+.gjw-step-pill.active {
+  background-color: #f0fdf4;
+  border-color: #16a34a;
+  color: #14532d;
+}
+
+.gjw-step-pill.done {
+  background-color: #dcfce7;
+  border-color: #16a34a;
+  color: #166534;
+}
+
+.gjw-step-num {
+  width: 30px;
+  height: 30px;
+  border-radius: 999px;
+  background-color: #e5e7eb;
+  color: #374151;
+  font-weight: 800;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.gjw-step-pill.active .gjw-step-num,
+.gjw-step-pill.done .gjw-step-num {
+  background-color: #16a34a;
+  color: #ffffff;
+}
+
+.gjw-progress-track {
+  height: 8px;
+  border-radius: 999px;
+  background-color: #ece9dc;
+  overflow: hidden;
+  margin-bottom: 1.5rem;
+}
+
+.gjw-progress-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #16a34a, #22c55e);
+  transition: width 0.25s ease;
+}
+
+/* Read aloud button */
+.gjw-read-btn {
+  background-color: #f0fdf4;
+  border: 1.5px solid #86efac;
+  color: #15803d;
+  border-radius: 999px;
+  padding: 0.5rem 1rem;
+  font-weight: 700;
+  font-size: 0.92rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+}
+
+.gjw-read-btn.speaking,
+.gjw-read-btn:hover {
+  background-color: #16a34a;
+  border-color: #16a34a;
+  color: #ffffff;
+}
+
+/* Operator toggle card */
+.gjw-operator-box {
+  background-color: #f8f6ee;
+  border: 1.5px solid #d6d3c4;
+  border-radius: 16px;
+  padding: 1rem 1.15rem;
+}
+
+.gjw-operator-box.active {
+  background-color: #f0fdf4;
+  border-color: #16a34a;
+}
+
+/* Age stepper */
+.gjw-age-btn {
+  width: 52px;
+  height: 52px;
+  border-radius: 14px;
+  border: 2px solid #d6d3c4;
+  background-color: #fffdf7;
+  color: #14532d;
+  font-size: 1.5rem;
+  font-weight: 800;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.gjw-age-btn:hover {
+  background-color: #dcfce7;
+  border-color: #16a34a;
+}
+
+/* Large gender & education tap pills */
+.gjw-pill-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+}
+
+.gjw-pill-btn {
+  border: 2px solid #d6d3c4;
+  background-color: #fffdf7;
+  color: #1f2937;
+  border-radius: 14px;
+  padding: 0.65rem 1.05rem;
+  font-weight: 700;
+  font-size: 0.95rem;
+  min-height: 50px;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  transition: all 0.15s ease;
+}
+
+.gjw-pill-btn:hover {
+  border-color: #86efac;
+  background-color: #f0fdf4;
+}
+
+.gjw-pill-btn.active {
+  border-color: #16a34a;
+  background-color: #dcfce7;
+  color: #14532d;
+  box-shadow: 0 3px 10px rgba(22, 163, 74, 0.15);
+}
+
+/* Colorful 10-skill picture grid */
+.gjw-skill-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0.75rem;
+}
+
+@media (min-width: 768px) {
+  .gjw-skill-grid {
+    grid-template-columns: repeat(5, 1fr);
+  }
+}
+
+.gjw-skill-card {
+  position: relative;
+  border: 2px solid #e5e7eb;
+  border-radius: 16px;
+  padding: 0.9rem 0.5rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  gap: 0.3rem;
+  min-height: 112px;
+  cursor: pointer;
+  transition: transform 0.1s ease, border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.gjw-skill-card:hover {
+  transform: translateY(-2px);
+  border-color: #16a34a;
+}
+
+.gjw-skill-card.selected {
+  border-color: #16a34a;
+  box-shadow: 0 0 0 3px rgba(22, 163, 74, 0.2);
+}
+
+.gjw-skill-check {
+  position: absolute;
+  top: 7px;
+  right: 7px;
+  width: 22px;
+  height: 22px;
+  border-radius: 999px;
+  background-color: #16a34a;
+  color: #ffffff;
+  font-size: 0.8rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.gjw-skill-emoji {
+  font-size: 2rem;
+  line-height: 1;
+}
+
+.gjw-skill-label {
+  font-size: 0.82rem;
+  font-weight: 800;
+  color: #1f2937;
+  line-height: 1.2;
+}
+
+.gjw-skill-sub {
+  font-size: 0.72rem;
+  font-weight: 600;
+  color: #4b5563;
+  line-height: 1.15;
+}
+
+/* QR Trust Card on success */
+.gjw-trust-card {
+  max-width: 440px;
+  margin: 0 auto;
+  background: linear-gradient(160deg, #f0fdf4 0%, #ffffff 55%, #fffdf7 100%);
+  border: 2px solid #16a34a;
+  border-radius: 22px;
+  padding: 1.5rem;
+  box-shadow: 0 14px 32px rgba(20, 83, 45, 0.12);
+  text-align: left;
+}
+
+/* 2-Column Split Layout matching /login */
+.gjw-split-page {
+  min-height: calc(100vh - 68px);
+  background-color: #fffdf7;
+  display: flex;
+  flex-direction: column;
+}
+
+.gjw-split-main {
+  flex: 1 1 0%;
+  min-height: 0;
+  max-width: 72rem;
+  width: 100%;
+  margin: 0 auto;
+  padding: 1rem 1.5rem;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2rem;
+  align-items: center;
+}
+
+.gjw-split-left {
+  display: none;
+}
+
+.gjw-split-right {
+  width: 100%;
+}
+
+@media (min-width: 992px) {
+  .gjw-split-page {
+    height: 100%;
+    min-height: 0;
+    overflow: hidden;
+  }
+
+  .gjw-split-main {
+    overflow: hidden;
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+    justify-items: center;
+  }
+
+  .gjw-split-left {
+    grid-column: span 5 / span 5;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    height: 100%;
+    min-height: 0;
+    max-width: 28rem;
+    overflow: hidden;
+  }
+
+  .gjw-split-right {
+    grid-column: span 7 / span 7;
+    height: 100%;
+    max-height: 100%;
+    min-height: 0;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+
+  .gjw-split-right .gjw-card {
+    max-height: 100%;
+    padding: 1.5rem 1.75rem;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+  }
+
+  .gjw-split-right .gjw-card::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+.gjw-hero-title {
+  font-size: clamp(1.25rem, 1.9vw, 1.6rem);
+  font-weight: 800;
+  color: #14532d;
+  line-height: 1.25;
+  margin-bottom: 0.35rem;
+  flex-shrink: 0;
+}
+
+.gjw-hero-title-regional {
+  font-size: clamp(0.95rem, 1.3vw, 1.1rem);
+  font-weight: 700;
+  color: #166534;
+  line-height: 1.3;
+  margin-bottom: 0.45rem;
+  flex-shrink: 0;
+}
+
+.gjw-hero-features {
+  font-size: 0.84rem;
+  font-weight: 600;
+  color: #4b5563;
+  margin-bottom: 0.75rem;
+  flex-shrink: 0;
+}
+
+.gjw-hero-img-wrap {
+  flex: 1 1 0%;
+  min-height: 0;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.gjw-hero-img {
+  max-height: 100%;
+  max-width: 100%;
+  object-fit: contain;
+  border-radius: 1rem;
+  border: 1px solid #fef3c7;
+}
+
+/* Keep Step 1 mobile placeholder fully visible */
+.gjw-split-right .gjl-phone-wrap {
+  padding: 0.15rem 0.55rem;
+}
+
+.gjw-split-right .gjl-phone-prefix {
+  padding-right: 0.45rem;
+  margin-right: 0.45rem;
+  font-size: 0.95rem;
+}
+
+.gjw-split-right .gjl-phone-input {
+  font-size: 0.95rem;
+  letter-spacing: 0.01em;
+  padding: 0.45rem 0;
+}
+
+.wz-sub {
+  color: #15803d;
+}
+
+.btn-primary .wz-sub,
+.gjw-read-btn.speaking .wz-sub,
+.gjw-read-btn:hover .wz-sub {
+  color: #ffffff;
+  opacity: 0.92;
+}
